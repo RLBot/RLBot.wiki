@@ -1,28 +1,48 @@
-Install python 3.x (tested in 3.5.2 and 3.5.3) 64 bit
+# One Time Setup
+## Install Python
+Versions known to work:
+* 3.5.2 64 bit
+* 3.5.3 64 bit
+* 3.5.4 64 bit
 
-Download this repository
+Versions known to NOT work:
+* 3.4.3
 
-Download pyvjoy, put the repo file in your Python/Lib/site-packages
+## Download this repository
+Use git clone.
 
-[Download and install the latest version of VJoy ]
-(https://sourceforge.net/projects/vjoystick/files/latest/download)
+## Download pyvjoy
+https://github.com/tidzo/pyvjoy
 
-Copy "vJoyInterface.dll" from your vjoy install folder into the pyvjoy folder
+You need to make pyvjoy accessible to RLBot. You have to copy the files to a folder, and you have two options:
+* Your Python/Lib/site-packages folder (exact location varies by OS)
+* Any folder inside the RLBot directory
 
-Install x360ce, 32bit
+## Install VJoy
+https://sourceforge.net/projects/vjoystick/files/latest/download
 
-Run "configreVjoy" and make sure 2 devices are green, if not, switch to tab 2 and add it as a new device
+Copy "vJoyInterface.dll" from your vjoy install folder into the pyvjoy folder. The 64 bit version works best for most people.
 
-Run vJoyList if you want to check the previous step, 2 rows should be active and by running p2join (or any of the p2 button presses) you should see a row 2 turn red on the vJoyList
+## Install x360ce
+
+The 32bit version works best for most people.
+
+## Configure VJoy
+
+1. Run "configreVjoy" which should now be an installed program searchable in your start menu.
+2. Make sure there there are two green tabs, if not, switch to tab 2 and click "Add Device".
+
+To confirm that this worked, run vJoy Device List (which should also be searchable in your start menu), 2 rows should be active and by running p2PressStart (or any of the p2 button presses) you should see a row 2 turn red on the vJoyList
+
+## Set up x360ce
 
 Run x360 as administrator from the rocketleague binary directory, make sure 2 controllers are active
 
-Run Rocket League (window mode is useful if you want to switch to that)
+# Running Bots
 
-Create an exhibition match
-
-On the team select screen, run p2join.py (or p2start + p2 press a) and tab back into the game to get into split screen/have a car join in join the opposite team as yourself, but pause during the countdown to match start
-
-Run runner.py and tab back into the game
-
-Unpause
+1. Run Rocket League (window mode is useful if you want to switch to that)
+2. Run p2PressStart.py, and quickly tab into the game. Player 2 should now be listed in-game.
+3. Create an exhibition match. DFH works well, some arenas do not.
+4. Use the keyboard to join blue team
+5. Run p2PressA.py, and quickly tab into the game. Player 2 should press A, causing them to auto-join orange. The game will start, but you can hit Esc to pause it if you want.
+6. Run runner.py and tab back into the game
