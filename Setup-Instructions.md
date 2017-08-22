@@ -74,3 +74,6 @@ This happens every once in a while. Fix it by exiting runner.py, restarting the 
     OverflowError: Python int too large to convert to C long
 
 This happens consistently on certain stadiums. Try using DFH Stadium for now to avoid this.
+
+## Known Issues
+The way values are obtained from memory is unreliable which leads to the overflow errors and incorrect values people have seen.  A fix is currently being worked on.
