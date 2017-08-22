@@ -52,3 +52,19 @@ To confirm that this worked, run vJoy Device List (which should also be searchab
 4. Use the keyboard to join blue team
 5. Run p2PressA.py, and quickly tab into the game. Player 2 should press A, causing them to auto-join orange. The game will start, but you can hit Esc to pause it if you want.
 6. Run runner.py and tab back into the game
+
+# Troubleshooting
+
+## Bots are unexpectedly driving in circles
+The most common cause is that the script which reads the game's memory starts getting the addresses wrong, and sending the bot bad input data. For example, it might mix up the ball location with the orange car location, and the AI will get very confused. You can eyeball the data coming out of the runner UI and probably see something wrong.
+
+This happens every once in a while. Fix it by exiting runner.py, restarting the match in RL, and launching runner.py again.
+
+## Known Error Messages
+
+    File "c:\Users\Tyler\Code\RLBot\PlayHelper.py", line 67, in GetAddressVector
+      addressList[40] = self.rwm.GetFinalAddress(processHandle, rocketLeagueBaseAddress, [0x0192F0A4, 0x688, 0x8, 0x30C]) # 
+    Orange Boost address
+    OverflowError: Python int too large to convert to C long
+
+This happens consistently on certain stadiums. Try using DFH Stadium for now to avoid this.
