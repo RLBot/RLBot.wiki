@@ -36,6 +36,10 @@ To confirm that this worked, run vJoy Device List (which should also be searchab
 
 ## Set up x360ce
 
+1. Copy the x360ce application to the Rocket League binary directory:
+   E:\Programs\Steam\steamapps\common\rocketleague\Binaries\Win32
+
+
 Run x360 as administrator from the rocketleague binary directory, make sure 2 controllers are active
 
 # Running Bots
