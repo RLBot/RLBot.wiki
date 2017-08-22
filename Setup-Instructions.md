@@ -38,7 +38,7 @@ To confirm that this worked, run vJoy Device List (which should also be searchab
 
 1. Copy the x360ce application to the Rocket League binary directory:
 
-   **E:\Programs\Steam\steamapps\common\rocketleague\Binaries\Win32**
+   **...\Steam\steamapps\common\rocketleague\Binaries\Win32**
 
    (Note that it is inside the **Win32** folder, with **RocketLeague.exe**)
 
