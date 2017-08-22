@@ -53,6 +53,12 @@ To confirm that this worked, run vJoy Device List (which should also be searchab
 5. Run p2PressA.py, and quickly tab into the game. Player 2 should press A, causing them to auto-join orange. The game will start, but you can hit Esc to pause it if you want.
 6. Run runner.py and tab back into the game
 
+### Post-game
+
+After a game ends, the bots will likely still be spamming joystick tilts, making it impossible to navigate the game menu. You can run resetDevices.py to make them calm down.
+
+If you start a new game, you should close and re-launch runner.py.
+
 # Troubleshooting
 
 ## Bots are unexpectedly driving in circles
