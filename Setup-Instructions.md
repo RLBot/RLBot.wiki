@@ -74,11 +74,15 @@ This happens every once in a while. Fix it by exiting runner.py, restarting the 
     Orange Boost address
     OverflowError: Python int too large to convert to C long
 
-This happens consistently on certain stadiums. Try using DFH Stadium for now to avoid this.
+This happens consistently on certain stadiums. Try using Beckwith Park for now to avoid this.
 
     OSError: exception: access violation writing 0x00000002
 
-This is one of the consequences of not following the instructions quite right, possibly mixing up 64 bit and 32 bit somewhere. See https://github.com/drssoccer55/RLBot/issues/2
+This is one of the consequences of not following the instructions quite right, possibly mixing up 64 bit and 32 bit somewhere. Are you trying to use 32 bit python? Try 64 bit. See https://github.com/drssoccer55/RLBot/issues/2
+
+    Unable to load vJoy SDK DLL.  Ensure that vJoyInterface.dll is present
+
+Make sure you copied in the dll. If you did and you still get this, try switching to the other bit version. If you're using the one from the x64 folder, use the one from the x86 folder instead.
 
 ## Known Issues
 The way values are obtained from memory is unreliable which leads to the overflow errors and incorrect values people have seen.  A fix is currently being worked on.
