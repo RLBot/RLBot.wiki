@@ -4,6 +4,7 @@ Versions known to work:
 * 3.5.2 64 bit
 * 3.5.3 64 bit
 * 3.5.4 64 bit
+* 3.6.2 64 bit
 
 Versions known to NOT work:
 * 3.4.3
@@ -74,6 +75,10 @@ This happens every once in a while. Fix it by exiting runner.py, restarting the 
     OverflowError: Python int too large to convert to C long
 
 This happens consistently on certain stadiums. Try using DFH Stadium for now to avoid this.
+
+    OSError: exception: access violation writing 0x00000002
+
+This is one of the consequences of not following the instructions quite right, possibly mixing up 64 bit and 32 bit somewhere. See https://github.com/drssoccer55/RLBot/issues/2
 
 ## Known Issues
 The way values are obtained from memory is unreliable which leads to the overflow errors and incorrect values people have seen.  A fix is currently being worked on.
