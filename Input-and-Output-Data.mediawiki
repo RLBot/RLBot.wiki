@@ -122,5 +122,5 @@ I will pass in input which holds two vectors, one for all player information, an
 * <code>Output[2] - Range [0,32767]. 0 no forward acceleration, 32767 full forward acceleration.</code>
 * <code>Output[3] - Range [0,32767]. 0 no backwards acceleration, 32767 full backwards acceleration.</code>
 * <code>Output[4] - [0 or 1]. 0 A Button / Jump off. 1 A Button / Jump on.</code>
-* <code>Output[5] - [0 or 1]. 0 B Button / Boost off. 1 B Button / Bump on.</code>
+* <code>Output[5] - [0 or 1]. 0 B Button / Boost off. 1 B Button / Boost on.</code>
 * <code>Output[6] - [0 or 1]. 0 X Button / Powerslide off. 1 X Button / Powerslide on.</code>
