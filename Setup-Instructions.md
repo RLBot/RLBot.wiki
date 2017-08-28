@@ -37,6 +37,8 @@ To confirm that this worked, run vJoy Device List (which should also be searchab
 
 ## Set up x360ce
 
+Before configuring x360ce, make sure Steam is not set to modify your controller input. This is the case when you have changed your circular deadzone into a square deadzone for example. If you did make modifications to your controller through Steam, make sure to disable this first. Otherwise, input sent with VJoy might not work in-game.
+
 1. Copy the x360ce application to the Rocket League binary directory:
 
    **...\Steam\steamapps\common\rocketleague\Binaries\Win32**
