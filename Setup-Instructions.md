@@ -22,7 +22,7 @@ For example, you should end up with a file located at site-packages/pyvjoy/vjoyd
 ## Install VJoy
 https://sourceforge.net/projects/vjoystick/files/latest/download
 
-Copy "vJoyInterface.dll" from your vjoy install folder into the pyvjoy folder. The 64 bit version works best for most people.
+Copy "vJoyInterface.dll" from your vjoy install folder into the pyvjoy folder. The 64 bit version works best for most people. If you guess wrong you'll later get an error message containing "ensure that vJoyInterface.dll is present", and you can try the other version instead.
 
 ## Install x360ce
 
