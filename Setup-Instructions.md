@@ -69,6 +69,11 @@ The most common cause is that the script which reads the game's memory starts ge
 
 This happens every once in a while. Fix it by exiting runner.py, restarting the match in RL, and launching runner.py again.
 
+## Rocket League doesn't recognize any controller input
+Its possible you need to use a different Xinput dll with x360ce. Go to the `Game Settings` tab and in the right sidebar check all of the 32-bit boxes. That will add all versions of Xinput dll to the directory. Then save, restart rocket league, and try again.
+
+![Checking all 32-Bit boxes](http://i.imgur.com/4fsybSz.png)
+
 ## Known Error Messages
 
     File "c:\Users\Tyler\Code\RLBot\PlayHelper.py", line 67, in GetAddressVector
