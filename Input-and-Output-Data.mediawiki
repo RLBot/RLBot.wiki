@@ -118,7 +118,7 @@ I will pass in input which holds two vectors, one for all player information, an
 
 = Output =
 * <code>Output[0] - Range [0,32767]. 0 for max left, 32767 for max right, straight at 16383.  In midair, if x/powerslide is held these will also rotate the car sideways.</code>
-* <code>Output[1] - Range [0,32767]. 0 for rotate car backwards, 32767 rotate forwards, 16383 no rotate. Useful for double jump and midair directions.</code>
+* <code>Output[1] - Range [0,32767]. 0 for rotate car forwards, 32767 rotate backwards, 16383 no rotate. Useful for double jump and midair directions.</code>
 * <code>Output[2] - Range [0,32767]. 0 no forward acceleration, 32767 full forward acceleration.</code>
 * <code>Output[3] - Range [0,32767]. 0 no backwards acceleration, 32767 full backwards acceleration.</code>
 * <code>Output[4] - [0 or 1]. 0 A Button / Jump off. 1 A Button / Jump on.</code>
