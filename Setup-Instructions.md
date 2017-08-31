@@ -70,9 +70,20 @@ The most common cause is that the script which reads the game's memory starts ge
 This happens every once in a while. Fix it by exiting runner.py, restarting the match in RL, and launching runner.py again.
 
 ## Rocket League doesn't recognize any controller input
-Its possible you need to use a different Xinput dll with x360ce. Go to the `Game Settings` tab and in the right sidebar check all of the 32-bit boxes. That will add all versions of Xinput dll to the directory. Then save, restart rocket league, and try again.
+It's possible you need to use a different Xinput dll with x360ce. Go to the `Game Settings` tab and in the right sidebar check all of the 32-bit boxes. That will add all versions of Xinput dll to the directory. Then save, restart rocket league, and try again.
 
 ![Checking all 32-Bit boxes](http://i.imgur.com/4fsybSz.png)
+
+## USB controller doesn't function properly after installing x360ce
+You might be missing controller vibration, or Rocket League might not pick up controller input after installing x360ce. Steps to solve it (note that this might only work for controllers that don't already rely on x360ce):
+
+1. Move x360ce files from your Rocket League executable to somewhere else (or just delete them if you don't intend to use x360ce anymore).
+2. Make sure your controller is plugged in.
+3. Open Windows Device Manager.
+4. Find your device, right click it and click "Uninstall device". [Image](http://i.imgur.com/02rc7o7.png)
+5. Unplug your controller.
+6. Replug your controller.
+7. Update driver if necessary. [Image](http://i.imgur.com/E24dPfS.png)
 
 ## Known Error Messages
 
