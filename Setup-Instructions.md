@@ -50,15 +50,15 @@ Before configuring x360ce, make sure Steam is not set to modify your controller 
 # Running Bots
 
 1. Run Rocket League (window mode is useful if you want to switch to that)
-2. Run p2PressStart.py, and quickly tab into the game. Player 2 should now be listed in-game.
+2. Run `python p2PressStart.py1` in a command prompt, and quickly tab into the game. Player 2 should now be listed in-game.
 3. Create an exhibition match. DFH works well, some arenas do not.
 4. Use the keyboard to join **blue** team (player 1 must be blue, or the bots will get the wrong inputs)
-5. Run p2PressA.py, and quickly tab into the game. Player 2 should press A, causing them to auto-join orange. The game will start, but you can hit Esc to pause it if you want.
-6. Run runner.py and tab back into the game
+5. Run `python p2PressA.py`, and quickly tab into the game. Player 2 should press A, causing them to auto-join orange. The game will start, but you can hit Esc to pause it if you want.
+6. Run `python runner.py` and tab back into the game
 
 ### Post-game
 
-After a game ends, the bots will likely still be spamming joystick tilts, making it impossible to navigate the game menu. You can run resetDevices.py to make them calm down.
+After a game ends, the bots will likely still be spamming joystick tilts, making it impossible to navigate the game menu. You can run `python resetDevices.py` to make them calm down.
 
 If you start a new game, you should close and re-launch runner.py.
 
