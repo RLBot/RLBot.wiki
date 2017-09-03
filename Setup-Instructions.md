@@ -25,8 +25,9 @@ https://sourceforge.net/projects/vjoystick/files/latest/download
 Copy "vJoyInterface.dll" from your vjoy install folder into the pyvjoy folder. The 64 bit version works best for most people. If you guess wrong you'll later get an error message containing "ensure that vJoyInterface.dll is present", and you can try the other version instead.
 
 ## Install x360ce
+http://www.x360ce.com/
 
-The 32bit version works best for most people.  RocketLeague only plays as 32 bit so these have to be compatible.
+The 32bit version works best for most people.  RocketLeague only plays as 32 bit so these have to be compatible. [(Direct Link)](https://github.com/x360ce/x360ce/blob/master/x360ce.Web/Files/x360ce.zip?raw=true)
 
 ## Configure VJoy
 
