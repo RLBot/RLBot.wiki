@@ -34,7 +34,7 @@ The 32bit version works best for most people.  RocketLeague only plays as 32 bit
 1. Run "configureVjoy" which should now be an installed program searchable in your start menu.
 2. Make sure there there are two green tabs, if not, switch to tab 2 and click "Add Device".
 
-To confirm that this worked, run vJoy Device List (which should also be searchable in your start menu), 2 rows should be active and by running p2PressStart (or any of the p2 button presses) you should see a row 2 turn red on the vJoyList
+To confirm that this worked, run vJoy Device List (which should also be searchable in your start menu), 2 rows should be active and by running `python p2PressStart.py` on the command line in your RLBot directory (or any of the p2 button presses) you should see a row 2 turn red on the vJoyList
 
 ## Set up x360ce
 
