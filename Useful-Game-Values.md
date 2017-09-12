@@ -12,6 +12,9 @@ The center of the field is (0, 0) so mirror these coordinates to get all 6:
 * Midfield: (71.5, 0)
 * Corner: (61.5, 82)
 
+Below is a map of all of the boost locations. The locations are based on the dimensions of the field and the 2-dimensional locations. Each coordinate pair represents (z, x)-coordinates.
+![Boost locations](https://cdn.discordapp.com/attachments/348661571297214465/353275397397544960/boost_locations.png)
+
 ### Elevation of Objects at Rest
 * Ball: 1.8555
 * Octane: 0.33
