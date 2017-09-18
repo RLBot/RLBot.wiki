@@ -22,6 +22,9 @@ For now I am giving instructions to inject the DLL using CheatEngine.  In the fu
 ![](https://i.imgur.com/GzDietr.png)
 
 6. Right click the address you added and select "Browse this memory region" or highlight the address with a single left click and press ctrl+b
+
+![](https://i.imgur.com/pYD4gBA.png)
+
 7. In the memory viewer select Tools -> Inject DLL
 
 ![](https://i.imgur.com/DlnRzFm.png)
