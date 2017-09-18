@@ -6,13 +6,13 @@ For now I am giving instructions to inject the DLL using CheatEngine.  In the fu
 # Injecting DLL
 1. Run CheatEngine (I have been able to use both 32 and 64 bit)
 2. Click the computer with the magnifying glass:
-[Image](http://i.imgur.com/DlnRzFm.png)
+![](https://i.imgur.com/MiWFDm9.png)
 3. Select Rocket League and "Open":
-[Image](https://imgur.com/a/FZwrf)
+![](https://i.imgur.com/KhAXZEq.png)
 4. Click "Add Address Manually":
-[Image](https://imgur.com/a/6IScr)
+![](https://i.imgur.com/dBJUQGl.png)
 5. Press "Ok". I don't care if you type anything here:
-[Image](https://imgur.com/a/YorOY)
+![](https://i.imgur.com/GzDietr.png)
 6. Right click the address you added and select "Browse this memory region" or highlight the address with a single left click and press ctrl+b
 7. In the memory viewer select Tools -> Inject DLL
 ![](https://i.imgur.com/DlnRzFm.png)
