@@ -5,7 +5,7 @@ For now I am giving instructions to inject the DLL using CheatEngine.  In the fu
 
 # Injecting DLL
 1. Run CheatEngine (I have been able to use both 32 and 64 bit)
-2. Click the computer with the magnifying glass: [Image](http://imgur.com/a/DbjKZ)
+2. Click the computer with the magnifying glass: [Image](http://i.imgur.com/a/DbjKZ.png)
 3. Select Rocket League and "Open": [Image](https://imgur.com/a/FZwrf)
 4. Click "Add Address Manually": [Image](https://imgur.com/a/6IScr)
 5. Press "Ok". I don't care if you type anything here: [Image](https://imgur.com/a/YorOY)
