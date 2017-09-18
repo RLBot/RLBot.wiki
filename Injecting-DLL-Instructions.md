@@ -15,8 +15,8 @@ For now I am giving instructions to inject the DLL using CheatEngine.  In the fu
 [Image](https://imgur.com/a/YorOY)
 6. Right click the address you added and select "Browse this memory region" or highlight the address with a single left click and press ctrl+b
 7. In the memory viewer select Tools -> Inject DLL
-[Image](https://imgur.com/a/e2l5K)
+![](https://i.imgur.com/DlnRzFm.png)
 8. Select the RLBot.dll from this directory press open.  Might need to agree to a couple more dialogs as well.
 
-![](https://i.imgur.com/DlnRzFm.png)
+
 
