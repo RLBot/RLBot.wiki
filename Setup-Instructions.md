@@ -51,7 +51,7 @@ Before configuring x360ce, make sure Steam is not set to modify your controller 
 # Running Bots
 
 1. Run Rocket League (window mode is useful if you want to switch to that)
-2. Inject DLL into rocket league [(Direct Link)](https://github.com/drssoccer55/RLBot/wiki/Injecting-DLL-Instructions)
+2. Inject DLL into rocket league [(Wiki Link)](https://github.com/drssoccer55/RLBot/wiki/Injecting-DLL-Instructions)
 3. Run `python p2PressStart.py` in a command prompt, and quickly tab into the game. Player 2 should now be listed in-game.
 4. Create an exhibition match.
 5. Use the keyboard to join **blue** team (player 1 must be blue, or the bots will get the wrong inputs)
