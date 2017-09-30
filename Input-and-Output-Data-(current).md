@@ -63,6 +63,8 @@ The current input is a cstruct which looks like this.  I think this is a nice wa
         class SharedInputs(ctypes.Structure):
 	        _fields_ = [("GameTickPacket", GameTickPacket)]
 
+== Player Information ==
+
 {|
 | Value || Value Description
 |-
@@ -74,6 +76,8 @@ The current input is a cstruct which looks like this.  I think this is a nice wa
 |-
 | Yaw || 16384 facing orange goal, -16384 facing blue goal, if facing orange goal, 0 is left and 32768 is right.
 |}
+
+== Player Information ==
 
 {|
 | Index || Name || Value Description
