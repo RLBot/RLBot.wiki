@@ -108,4 +108,10 @@ Then you can access it by doing:
 | bActive || if the boost is currently active and able to be picked up.
 |-
 | Timer || Counts down to 0 for when the boost will respawn in milliseconds.  When the boost is active this will stay fixed at either 4000 or 10000 (depending on small or big boosts)
+|-
+| TimeSeconds || GameEngine clock which an be helpful for calculations.  Counts up from beginning of game.
+|-
+| GameTimeRemaining || Counts down to 0 before overtime (in seconds but with a lot of precision).  Counts up in overtime.
+|-
+| bOverTime || True if it is overtime. False if it is not overtime.
 |}
