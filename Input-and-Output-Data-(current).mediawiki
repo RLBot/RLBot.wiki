@@ -81,5 +81,5 @@ The current input is a cstruct which looks like this.  I think this is a nice wa
 |-
 | Team || 0 when blue, 1 when orange.
 |-
-| PlayerID || Only player characters (not bots) have a player ID.  Not useful for 1v1s but potentially useful in the future.
+| PlayerID || Only player characters (not bots) have a player ID.  Not useful for 1v1s but potentially useful in the future for keeping track of players.
 |}
