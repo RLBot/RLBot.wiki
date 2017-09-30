@@ -82,4 +82,16 @@ The current input is a cstruct which looks like this.  I think this is a nice wa
 | Team || 0 when blue, 1 when orange.
 |-
 | PlayerID || Only player characters (not bots) have a player ID.  Not useful for 1v1s but potentially useful in the future for keeping track of players.
+|-
+| Boost || The boost we know and love from 0-100
+|-
+| bDemolished || Is demolished. True if the car is currently demolished and waiting for respawn.
+|-
+| bSuperSonic || If true, car is currently supersonic and able to demolish other players.
+|-
+| bBot || Is the player a bot?  True if so. Not useful for player 1v1s but can be useful in the future.
+|-
+| bActive || if the boost is currently active and able to be picked up.
+|-
+| Timer || Counts down to 0 for when the boost will respawn in milliseconds.  When the boost is active this will stay fixed at either 4000 or 10000 (depending on small or big boosts)
 |}
