@@ -63,7 +63,7 @@ The current input is a cstruct which looks like this.  I think this is a nice wa
     class SharedInputs(ctypes.Structure):
         _fields_ = [("GameTickPacket", GameTickPacket)]
 
-== Player Information ==
+== Further Information ==
 {|
 | Value || Value Description
 |-
