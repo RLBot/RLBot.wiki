@@ -1,4 +1,4 @@
-The current input is a cstruct which looks like this.  I think this is a nice way to understand it but I will explain the values in english below as well.
+The current input is a cstruct which looks like this.  I think this is a nice way to understand it but I will explain the values in English below as well.
 
 	maxBoosts = 50
 	maxCars = 10
