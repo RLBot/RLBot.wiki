@@ -78,6 +78,7 @@ Then you can access it by doing:
     player_x = sharedValue.gameTickPacket.gamecars[blueIndex].Location.X
 
 == Further Information ==
+This is a list to clarify values that are not self-explanatory.  I have not tested angular acceleration so I am not sure how it works.
 {|
 | Value || Value Description
 |-
@@ -114,4 +115,6 @@ Then you can access it by doing:
 | GameTimeRemaining || Counts down to 0 before overtime (in seconds but with a lot of precision).  Counts up in overtime.
 |-
 | bOverTime || True if it is overtime. False if it is not overtime.
+|- 
+| Score || This is the total points you get for every action, not the game score. Ex. +10 first touch. +30 center ball, etc.
 |}
