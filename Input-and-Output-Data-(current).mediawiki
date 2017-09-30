@@ -71,7 +71,7 @@ The current input is a cstruct which looks like this.  I think this is a nice wa
 |-
 | Y || axis that goes through the goals.  +x is towards orange goal.  -x is towards blue goal.  Midfield is 0.  Walls are +/- 5940
 |-
-| Z || up/down axis
+| Z || up/down axis.  Appears to be 16.66 at rest. 2026 on ceiling.
 |-
 | Yaw || 16384 facing orange goal, -16384 facing blue goal, if facing orange goal, 0 is left and 32768 is right.
 |}
