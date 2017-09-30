@@ -78,4 +78,8 @@ The current input is a cstruct which looks like this.  I think this is a nice wa
 | Pitch || -56 (basically 0) car at rest. 16384 nose of car facing up. -16384 car nose facing down. 0 when upside down.
 |-
 | Roll || 0 at rest. -32768 bottom of wheels facing ceiling. -16384 bottom of wheels facing side wall with right wheels higher than left wheels and 16384 bottom of wheels facing side wall with left wheels higher than right wheels (from 3rd person perspective behind car).
+|-
+| Team || 0 when blue, 1 when orange.
+|-
+| PlayerID || Only player characters (not bots) have a player ID.  Not useful for 1v1s but potentially useful in the future.
 |}
