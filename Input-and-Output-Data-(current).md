@@ -1,3 +1,5 @@
+The current input is a cstruct which looks like this.  I think this is a nice way to understand it but I will explain the values in english below as well.
+
 	maxBoosts = 50
 	maxCars = 10
 
@@ -50,7 +52,6 @@
 					("GameTimeRemaining", ctypes.c_float),
 					("bOverTime", ctypes.c_bool)]
 
-	# On the c++ side this struct has a long at the beginning for locking.  This flag is removed from this struct so it isn't visible to users.
 	class GameTickPacket(ctypes.Structure):
 		_fields_ = [("gamecars", PlayerInfo * maxCars),
 					("numCars", ctypes.c_int),
@@ -58,3 +59,6 @@
 					("numBoosts", ctypes.c_int),
 					("gameball", BallInfo),
 					("gameInfo", GameInfo)]
+
+        class SharedInputs(ctypes.Structure):
+	        _fields_ = [("GameTickPacket", GameTickPacket)]
