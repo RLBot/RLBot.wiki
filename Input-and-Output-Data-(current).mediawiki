@@ -63,6 +63,20 @@ The current input is a cstruct which looks like this.  I think this is a nice wa
     class SharedInputs(ctypes.Structure):
         _fields_ = [("GameTickPacket", GameTickPacket)]
 
+== Accessing car information example == 
+I recommend putting this in your code to be able to index bots.
+
+    team1Blue = (sharedValue.gameTickPacket.gamecars[0].Team == 0)
+        if team1Blue:
+            blueIndex = 0
+            orngIndex = 1
+        else:
+            blueIndex = 1
+            orngIndex = 0
+
+Then you can access it by doing:
+    player_x = sharedValue.gameTickPacket.gamecars[blueIndex].Location.X
+
 == Further Information ==
 {|
 | Value || Value Description
