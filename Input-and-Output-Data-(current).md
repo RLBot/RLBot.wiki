@@ -63,7 +63,19 @@ The current input is a cstruct which looks like this.  I think this is a nice wa
         class SharedInputs(ctypes.Structure):
 	        _fields_ = [("GameTickPacket", GameTickPacket)]
 
-x - axis that is parallel with midfield line.  When facing orange goal, left is +x and and right is -x.  Middle is 0.  Walls are about +/-4080
+{|
+| Value || Value Description
+|-
+| X || axis that is parallel with midfield line.  When facing orange goal, left is +x and and right is -x.  Middle is 0.  Walls are about +/-4080
+|-
+| Y || axis that goes through the goals.  +x is towards orange goal.  -x is towards blue goal.  Midfield is 0.  Walls are +/- 5940
+|-
+| Z || up/down axis
+|-
+| Yaw || 16384 facing orange goal, -16384 facing blue goal, if facing orange goal, 0 is left and 32768 is right.
+|}
+
+ - axis that is parallel with midfield line.  When facing orange goal, left is +x and and right is -x.  Middle is 0.  Walls are about +/-4080
 y - axis that goes through the goals.  +x is towards orange goal.  -x is towards blue goal.  Midfield is 0.  Walls are +/- 5940
 z - up/down axis
 Yaw is 16384 facing orange goal, -16384 facing blue goal, if facing orange goal, 0 is left and 32768 is right.
