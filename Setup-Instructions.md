@@ -15,7 +15,7 @@ Use git clone.
 ## Download pyvjoy
 https://github.com/tidzo/pyvjoy
 
-You need to make pyvjoy accessible to RLBot. The best way is to copy pyvjoy to your Python/Lib/site-packages folder (exact location varies by OS).
+You need to make pyvjoy accessible to RLBot. The best way is to copy pyvjoy to your Python/Lib/site-packages folder. If that doesn't work, try placing the pyvjoy folder in your Python/Lib folder instead (exact location varies by OS).
 
 For example, you should end up with a file located at site-packages/pyvjoy/vjoydevice.py, among others.
 
