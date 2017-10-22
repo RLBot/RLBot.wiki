@@ -1,4 +1,4 @@
-For now I am giving instructions to inject the DLL using CheatEngine.  In the future it should either be moved to injecting from a python script or from some sort of launcher executable.
+These are the instructions for using Cheat Engine.  Cheat Engine is good because it doesn't trip any anti-virus software for me.  If you don't want to use cheat engine, check out the pinned "RLBot_Injector.exe" in the faq channel of the discord.  This could trigger your anti-virus software because dll injection is a tool used by viruses.  It is a false positive though and safe to use.  You can also find other software to do dll injection online.
 
 # Install CheatEngine
 [Download CheatEngine](http://www.cheatengine.org/downloads.php)
