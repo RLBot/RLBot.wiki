@@ -129,7 +129,7 @@ This is the structure that is sent back to the game.
                     ("bBoost", ctypes.c_bool),
                     ("bHandbrake", ctypes.c_bool)]
 
-You do not need to worry about locking but you control all the other values. All floats are values between -1.0 and 1.0.
+You do not need to worry about locking but you control all the other values. All floats are values between -1.0 and 1.0.  You should return a tuple of these values (but anything that can be iterated through should work)
 
 {|
 | Value || Value Description
