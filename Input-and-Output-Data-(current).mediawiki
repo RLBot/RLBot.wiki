@@ -115,3 +115,38 @@ This is a list to clarify values that are not self-explanatory.  I have not test
 |- 
 | Score || This is the total points you get for every action, not the game score. Ex. +10 first touch. +30 center ball, etc.
 |}
+
+== Values To Game ==
+This is the structure that is sent back to the game.
+    class PlayerInput(ctypes.Structure):
+        _fields_ = [("lock", ctypes.c_long),
+                    ("fThrottle", ctypes.c_float),
+                    ("fSteer", ctypes.c_float),
+                    ("fPitch", ctypes.c_float),
+                    ("fYaw", ctypes.c_float),
+                    ("fRoll", ctypes.c_float),
+                    ("bJump", ctypes.c_bool),
+                    ("bBoost", ctypes.c_bool),
+                    ("bHandbrake", ctypes.c_bool)]
+
+You do not need to worry about locking but you control all the other values. All floats are values between -1.0 and 1.0.
+
+{|
+| Value || Value Description
+|-
+| fThrottle || -1.0 backwards, 1.0 forwards, 0.0 not moving.
+|-
+| fSteer || -1.0 left, 1.0 right, 0.0 no turn.
+|-
+| fPitch || Like a forward or backward dodge. 0.0 not rotating.
+|-
+| fYaw || Like steering but while in midair. 0.0 not rotating.
+|-
+| fRoll || Like a side dodge. 0.0 not rotating.
+|-
+| bJump || True means jump is held.
+|-
+| bBoost || True means boost is held.
+|-
+| bHandbrake || True means handbrake is held.
+|}
