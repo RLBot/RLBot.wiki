@@ -1,5 +1,10 @@
 These are the instructions for using Cheat Engine.  Cheat Engine is good because it doesn't trip any anti-virus software for me.  If you don't want to use cheat engine, check out the pinned "RLBot_Injector.exe" in the faq channel of the discord.  This could trigger your anti-virus software because dll injection is a tool used by viruses.  It is a false positive though and safe to use.  You can also find other software to do dll injection online.
 
+# CCMan's RLBot_Injector.exe
+This one might trigger your anti-virus so it is up to you if you want to use it.  In order to use it you can obtain it from the pinned messages in the faq channel in the discord.  If this does not trigger default windows anti-virus it could be added to the repository.
+
+Just place exe in same folder as the dll and either double click or run from command line.  There is no GUI.
+
 # CheatEngine Method
 [Download CheatEngine](http://www.cheatengine.org/downloads.php)
 
