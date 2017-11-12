@@ -1,7 +1,8 @@
 The current input is a cstruct which looks like this.  I think this is a nice way to understand it but I will explain the values in English below as well.  You will receive one instance of the SharedInputs class.
     
-    maxBoosts = 50
-    maxCars = 10
+    MAX_PLAYERS = 10
+    MAX_NAME_LENGTH = 32
+    MAX_BOOSTS = 50
     
     class Vector3(ctypes.Structure):
         _fields_ = [("X", ctypes.c_float),
@@ -29,9 +30,12 @@ The current input is a cstruct which looks like this.  I think this is a nice wa
                     ("AngularVelocity", Vector3),
                     ("Score", ScoreInfo),
                     ("bDemolished", ctypes.c_bool),
+                    ("bOnGround", ctypes.c_bool),
                     ("bSuperSonic", ctypes.c_bool),
                     ("bBot", ctypes.c_bool),
-                    ("PlayerID", ctypes.c_int),
+                    ("bJumped", ctypes.c_bool),
+                    ("bDoubleJumped", ctypes.c_bool),
+                    ("wName", ctypes.c_wchar * MAX_NAME_LENGTH),
                     ("Team", ctypes.c_ubyte),
                     ("Boost", ctypes.c_int)]
     
@@ -50,32 +54,24 @@ The current input is a cstruct which looks like this.  I think this is a nice wa
     class GameInfo(ctypes.Structure):
         _fields_ = [("TimeSeconds", ctypes.c_float),
                     ("GameTimeRemaining", ctypes.c_float),
-                    ("bOverTime", ctypes.c_bool)]
+                    ("bOverTime", ctypes.c_bool),
+                    ("bRoundActive", ctypes.c_bool),
+                    ("bBallHasBeenHit", ctypes.c_bool),
+                    ("bMatchEnded", ctypes.c_bool)]
     
     class GameTickPacket(ctypes.Structure):
-        _fields_ = [("gamecars", PlayerInfo * maxCars),
+        _fields_ = [("gamecars", PlayerInfo * MAX_PLAYERS),
                     ("numCars", ctypes.c_int),
-                    ("gameBoosts", BoostInfo * maxBoosts),
+                    ("gameBoosts", BoostInfo * MAX_BOOSTS),
                     ("numBoosts", ctypes.c_int),
                     ("gameball", BallInfo),
                     ("gameInfo", GameInfo)]
-    
-    class SharedInputs(ctypes.Structure):
-        _fields_ = [("GameTickPacket", GameTickPacket)]
 
-== Accessing car information example == 
-I recommend putting this in your code to be able to index bots.
+== Accessing car information example ==
+Check atba.py for the best example for accessing values and writing a bot.
 
-    team1Blue = (sharedValue.gameTickPacket.gamecars[0].Team == 0)
-        if team1Blue:
-            blueIndex = 0
-            orngIndex = 1
-        else:
-            blueIndex = 1
-            orngIndex = 0
-
-Then you can access it by doing:
-    player_x = sharedValue.gameTickPacket.gamecars[blueIndex].Location.X
+Access example:
+car_0_team = gameTickPacket.gamecars[0].Team
 
 == Further Information ==
 This is a list to clarify values that are not self-explanatory.  I have not tested angular acceleration so I am not sure how it works.
