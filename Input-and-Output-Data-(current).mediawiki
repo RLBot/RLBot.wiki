@@ -1,4 +1,4 @@
-# Values From Game
+== Values From Game ==
 The current input is a cstruct which looks like this.  I think this is a nice way to understand it but I will explain the values in English below as well.  You will receive one instance of the SharedInputs class.
     
     MAX_PLAYERS = 10
