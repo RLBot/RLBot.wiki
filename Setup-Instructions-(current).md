@@ -35,9 +35,3 @@ You can run your bot in training mode, e.g. free play, aerial training, custom t
 1. Run runner.py. Your car should respawn as the bot and be under RLBot control.
 
 I bet you're clever enough to do some of those steps out of order if you feel like it.
-
-# Troubleshooting
-
-    OSError: exception: access violation writing 0x00000002
-
-Python 32 bit support has been added so update your local repository to the latest version.  If you still have issues try using 64 bit python.
