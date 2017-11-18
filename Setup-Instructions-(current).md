@@ -40,4 +40,4 @@ I bet you're clever enough to do some of those steps out of order if you feel li
 
     OSError: exception: access violation writing 0x00000002
 
-Are you trying to use 32 bit python? Try 64 bit.
+Python 32 bit support has been added so update your local repository to the latest version.  If you still have issues try using 64 bit python.
