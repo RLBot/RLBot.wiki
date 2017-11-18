@@ -4,6 +4,7 @@ Versions known to work:
 * 3.5.2 64 bit
 * 3.5.3 64 bit
 * 3.5.4 64 bit
+* 3.6.2 32 bit
 * 3.6.2 64 bit [(Direct Link)](https://www.python.org/ftp/python/3.6.2/python-3.6.2-amd64.exe)
 
 Versions known to NOT work:
