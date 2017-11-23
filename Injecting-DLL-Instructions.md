@@ -4,6 +4,7 @@ These are the instructions for using Cheat Engine.  Cheat Engine is good because
 This one might trigger your anti-virus so it is up to you if you want to use it.  In order to use it you can obtain it from the pinned messages in the faq channel in the discord.  If this does not trigger default windows anti-virus it could be added to the repository.
 
 Just place exe in same folder as the dll and either double click or run from command line.  There is no GUI.  You should also run it from the same directory that the dll is in to get it to work.
+Make sure rocket league is running before you run the exe
 
 # CheatEngine Method
 [Download CheatEngine](http://www.cheatengine.org/downloads.php)
