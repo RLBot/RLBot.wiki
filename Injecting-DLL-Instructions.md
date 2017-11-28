@@ -1,11 +1,15 @@
-These are the instructions for using Cheat Engine.  Cheat Engine is good because it doesn't trip any anti-virus software for me.  If you don't want to use cheat engine, check out the pinned "RLBot_Injector.exe" in the faq channel of the discord.  This could trigger your anti-virus software because dll injection is a tool used by viruses.  It is a false positive though and safe to use.  You can also find other software to do dll injection online.
-
 # CCMan's RLBot_Injector.exe
-This executable is now in the repository! It can trip some anti-virus programs but it works fine with windows defender on Windows 10.  Here is the virustotal: [https://www.virustotal.com/#/file/c659c3c98f19e7c49db1767f548c773b08a72a1d8ca990557bc1d6883661aa6c/detection](https://www.virustotal.com/#/file/c659c3c98f19e7c49db1767f548c773b08a72a1d8ca990557bc1d6883661aa6c/detection)
+You can find RLBot_Injector.exe in the root folder of this repository. 
 
-Just place exe in same folder as the dll and either double click or run from command line. You should also run it from the same directory that the dll is in to get it to work. The executable will have an audio clip of "Activated" and close itself on success.
+Just launch the double click the exe or run from command line. Make sure you keep it in the same directory as RLBot_Core.dll. The executable will have an audio clip of "Activated" and close itself on success.
+
+## Antivirus
+
 
 # CheatEngine Method
+
+These are the instructions for using Cheat Engine.  Cheat Engine is good because it's less likely to trip anti-virus software.
+
 [Download CheatEngine](http://www.cheatengine.org/downloads.php)
 
 ## Injecting DLL
@@ -34,7 +38,7 @@ Just place exe in same folder as the dll and either double click or run from com
 
 ![](https://i.imgur.com/DlnRzFm.png)
 
-8. Select the RLBot.dll from this directory press open.  Might need to agree to a couple more dialogs as well.
+8. Select the RLBot_Core.dll from this directory press open.  Might need to agree to a couple more dialogs as well.
 
 
 
