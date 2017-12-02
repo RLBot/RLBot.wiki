@@ -121,6 +121,7 @@ This is a list to clarify values that are not self-explanatory.  I have not test
 | bOverTime || True if it is overtime. False if it is not overtime.
 |- 
 | Score || This is the total points you get for every action, not the game score. Ex. +10 first touch. +30 center ball, etc.
+|-
 | Touch || This is the data of the last touch on the ball.  If the ball has not been touched wPlayerName is an empty string, and all other values are zero.
 |}
 
