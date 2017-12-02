@@ -40,12 +40,19 @@ The current input is a cstruct which looks like this.  I think this is a nice wa
                     ("Team", ctypes.c_ubyte),
                     ("Boost", ctypes.c_int)]
     
+    class Touch(ctypes.Structure):
+        _fields_ = [("wPlayerName", ctypes.c_wchar * MAX_NAME_LENGTH),
+                    ("fTimeSeconds", ctypes.c_float),
+                    ("sHitLocation", Vector3),
+                    ("sHitNormal", Vector3)]
+
     class BallInfo(ctypes.Structure):
         _fields_ = [("Location", Vector3),
                     ("Rotation", Rotator),
                     ("Velocity", Vector3),
                     ("AngularVelocity", Vector3),
-                    ("Acceleration", Vector3)]
+                    ("Acceleration", Vector3),
+                    ("LatestTouch", Touch)]
     
     class BoostInfo(ctypes.Structure):
         _fields_ = [("Location", Vector3),
