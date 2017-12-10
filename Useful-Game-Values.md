@@ -1,3 +1,8 @@
+## WARNING: Values based on old data format
+
+To translate into the new format, you need to multiply by 50. Also note that in the current format, the X axis is backwards from what you see here (i.e. it's not the normal cartesian layout)
+
+
 ### Basic Dimensions
 * Floor: 0
 * Center field: (0, 0)
