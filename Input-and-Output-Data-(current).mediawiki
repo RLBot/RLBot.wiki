@@ -128,8 +128,7 @@ This is a list to clarify values that are not self-explanatory.  I have not test
 == Values To Game ==
 This is the structure that is sent back to the game.
     class PlayerInput(ctypes.Structure):
-        _fields_ = [("lock", ctypes.c_long),
-                    ("fThrottle", ctypes.c_float),
+        _fields_ = [("fThrottle", ctypes.c_float),
                     ("fSteer", ctypes.c_float),
                     ("fPitch", ctypes.c_float),
                     ("fYaw", ctypes.c_float),
@@ -138,7 +137,7 @@ This is the structure that is sent back to the game.
                     ("bBoost", ctypes.c_bool),
                     ("bHandbrake", ctypes.c_bool)]
 
-You do not need to worry about locking but you control all the other values. All floats are values between -1.0 and 1.0.  You should return a tuple or array of these values (but anything that can be iterated through should work)
+All floats are values between -1.0 and 1.0.  You should return a tuple or array of these values (but anything that can be iterated through should work)
 
 {|
 | Value || Value Description
