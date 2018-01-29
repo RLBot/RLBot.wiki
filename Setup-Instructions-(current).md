@@ -5,7 +5,8 @@ Versions known to work:
 * 3.5.3 64 bit
 * 3.5.4 64 bit
 * 3.6.2 32 bit
-* 3.6.2 64 bit [(Direct Link)](https://www.python.org/ftp/python/3.6.2/python-3.6.2-amd64.exe)
+* 3.6.2 64 bit
+* 3.6.4 64 bit [(Direct Link)](https://www.python.org/ftp/python/3.6.4/python-3.6.4-amd64.exe)
 
 Versions known to NOT work:
 * 3.4.3
@@ -16,7 +17,7 @@ Use git clone.
 # Running Bots
 ## Exhibition Match
 1. Run Rocket League (window mode is useful if you want to switch to that)
-2. Inject DLL into rocket league [(Wiki Link)](https://github.com/drssoccer55/RLBot/wiki/Injecting-DLL-Instructions)
+2. Inject the DLL into rocket league by double-clicking RLBot_Injector.exe. For more info / troubleshooting, see the [wiki](https://github.com/drssoccer55/RLBot/wiki/Injecting-DLL-Instructions).
 4. Create an exhibition match with no bots and get to team selection screen
 5. Specify configuration in rlbot.cfg for which bots and players you want to use.
 6. Run runner.py and put Rocket League back in focus. Game should start automatically.
@@ -26,7 +27,7 @@ Use git clone.
 You can run your bot in training mode, e.g. free play, aerial training, custom training, etc.
 
 1. Run Rocket League
-1. Inject DLL into rocket league [(Wiki Link)](https://github.com/drssoccer55/RLBot/wiki/Injecting-DLL-Instructions)
+1. Inject the DLL
 1. Make sure your car is on blue mode (does it have the blue color scheme in the main menu?). If not, go to garage and choose "view blue car".
 1. Start the training mode of your choice. Go ahead and spawn in.
 1. Specify the following configuration in rlbot.cfg:
