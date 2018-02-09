@@ -6,6 +6,9 @@ For a video guide which goes from nothing installed to running a bot check out [
 For a text guide, read below!
 
 ## Install Python
+
+When installing, be sure to click the "Add Python to PATH" checkbox.
+
 Versions known to work:
 * 3.5.2 64 bit
 * 3.5.3 64 bit
@@ -16,6 +19,8 @@ Versions known to work:
 
 Versions known to NOT work:
 * 3.4.3
+
+When you're done, you should be able to open up a command prompt and enter `python --version` to verify that you installed it successfully. It will output something like `Python 3.6.4`.
 
 ## Download this repository
 Use git clone.
