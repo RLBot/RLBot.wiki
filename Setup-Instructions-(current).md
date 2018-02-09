@@ -1,4 +1,10 @@
 # One Time Setup
+
+## Guides
+For a video guide which goes from nothing installed to running a bot checkout [(this link)](https://www.youtube.com/watch?v=mPY1NxSAUZ0)
+
+For a text guide, read below!
+
 ## Install Python
 Versions known to work:
 * 3.5.2 64 bit
