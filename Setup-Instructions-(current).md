@@ -1,7 +1,7 @@
 # One Time Setup
 
 ## Guides
-For a video guide which goes from nothing installed to running a bot checkout [(this link)](https://www.youtube.com/watch?v=mPY1NxSAUZ0)
+For a video guide which goes from nothing installed to running a bot check out [(this link)](https://www.youtube.com/watch?v=mPY1NxSAUZ0)
 
 For a text guide, read below!
 
