@@ -1,10 +1,9 @@
 # One Time Setup
 
 ## Guides
+Here's a [video guide](https://www.youtube.com/watch?v=Xn8amOA0cMA) that will get you started from scratch:
 
-Here's a [video guide](https://www.youtube.com/watch?v=mPY1NxSAUZ0) that will get you started from scratch:
-
-[![Tutorial Video](https://img.youtube.com/vi/mPY1NxSAUZ0/0.jpg)](https://www.youtube.com/watch?v=mPY1NxSAUZ0)
+[![Tutorial Video](https://img.youtube.com/vi/Xn8amOA0cMA/0.jpg)](https://www.youtube.com/watch?v=Xn8amOA0cMA)
 
 
 For a text guide, read below!
