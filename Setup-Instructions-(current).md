@@ -1,10 +1,8 @@
 # One Time Setup
 
-## Guides
 Here's a [video guide](https://www.youtube.com/watch?v=Xn8amOA0cMA) that will get you started from scratch:
 
 [![Tutorial Video](https://img.youtube.com/vi/Xn8amOA0cMA/0.jpg)](https://www.youtube.com/watch?v=Xn8amOA0cMA)
-
 
 For a text guide, read below!
 
@@ -29,48 +27,50 @@ When you're done, you should be able to open up a command prompt and enter `pyth
 Use git clone.
 
 # Running Bots
-## Exhibition Match
 1. Run Rocket League (window mode is useful if you want to switch to that)
 2. Inject the DLL into rocket league by double-clicking RLBot_Injector.exe. For more info / troubleshooting, see the [wiki](https://github.com/drssoccer55/RLBot/wiki/Injecting-DLL-Instructions).
-4. Create an exhibition match with no bots and get to team selection screen
-5. Specify configuration in rlbot.cfg for which bots and players you want to use.
-6. Run runner.py and put Rocket League back in focus. Game should start automatically.
-7. Press any key to terminate runner.py
+3. Execute `python runner.py`. Game should start automatically. **You did it!**
+
+When you're done, press any key to terminate `runner.py`
+
+## Changing which bots are used
+There's a file called [`rlbot.cfg`](https://github.com/RLBot/RLBot/blob/master/rlbot.cfg) which controls what bots (or humans) are on what team. Change it and save it before executing `python runner.py`.
+
+Read the comments in each section to understand how it works. One thing to note is that RLBot can always possess a player, regardless of whether the game considers it to be a human or a bot.
+
+## Changing the arena and mutators
+
+You can customize your games if you load up an exhibition match before running runner.py.
+
+1. Run Rocket League
+2. Inject the DLL
+3. In the Rocket League menu, go to Play -> Play Local -> Exhibition
+4. Choose the arena and mutators you want
+5. Create match
+6. Execute `python runner.py`.
+
+# Other Game Modes
 
 ## Training Mode
 You can run your bot in training mode, e.g. free play, aerial training, custom training, etc.
 
-1. Run Rocket League
-1. Inject the DLL
 1. Make sure your car is on blue mode (does it have the blue color scheme in the main menu?). If not, go to garage and choose "view blue car".
 1. Start the training mode of your choice. Go ahead and spawn in.
 1. Specify the following configuration in rlbot.cfg:
    - `num_participants = 1`
    - `participant_is_bot_0 = no`
    - `participant_is_rlbot_controlled_0 = yes`
-1. Run runner.py. Your car should respawn as the bot and be under RLBot control.
+1. Run runner.py. Your car should respawn and be under RLBot control.
 
-I bet you're clever enough to do some of those steps out of order if you feel like it.
+## Human vs Bots
 
+Humans should have the following configuration in rlbot.cfg:
+   - `participant_config_0 = ./agents/atba/atba.cfg`  (doesn't matter except for appearance)
+   - `participant_is_bot_0 = no`
+   - `participant_is_rlbot_controlled_0 = no`
 
-# Sample Config Files
+(substitute different numbers instead of _0 as necessary)
 
-These sample files are edited down to show the important parts for each configuration. Don't delete any lines in your config file.
-
-## Human vs Bot
-    [RLBot Configuration]
-    num_participants = 2
-    
-    [Participant Configuration]
-    participant_config_0 = atba.cfg
-    participant_config_1 = your_bot.cfg
-    
-    participant_team_0 = 0
-    participant_team_1 = 1
-    
-    participant_is_bot_0 = no
-    participant_is_bot_1 = yes
-    
-    participant_is_rlbot_controlled_0 = no
-    participant_is_rlbot_controlled_1 = yes
-   
+# Other Programming Languages
+## Java
+See the instructions here: https://github.com/RLBot/RLBot/tree/master/agents/java_demo
