@@ -73,4 +73,9 @@ Humans should have the following configuration in rlbot.cfg:
 
 # Other Programming Languages
 ## Java
+
 See the instructions here: https://github.com/RLBot/RLBot/tree/master/agents/java_demo
+
+Plus a [video guide](https://www.youtube.com/watch?v=3ezF6gMpfn8) to take you through it:
+
+[![Java Tutorial](https://img.youtube.com/vi/3ezF6gMpfn8/0.jpg)](https://www.youtube.com/watch?v=3ezF6gMpfn8)
