@@ -88,7 +88,7 @@ This is a list to clarify values that are not self-explanatory.  I have not test
 |-
 | X || axis that is parallel with midfield line.  When facing orange goal, left is +x and and right is -x.  Middle is 0.  Walls are about +/-4080
 |-
-| Y || axis that goes through the goals.  +x is towards orange goal.  -x is towards blue goal.  Midfield is 0.  Walls are +/- 5940.  Goals are at +/-5120.
+| Y || axis that goes through the goals.  +y is towards orange goal.  -y is towards blue goal.  Midfield is 0.  Walls are +/- 5940.  Goals are at +/-5120.
 |-
 | Z || up/down axis.  Appears to be 16.66 at rest. 2026 on ceiling.
 |-
