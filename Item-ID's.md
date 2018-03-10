@@ -609,397 +609,397 @@ count = 2898
 
 ### Decals
 ```
-288  - flames - backfire
-289  - lightning - backfire
-290  - skulls - backfire
-291  - stars - backfire
-292  - stripes - backfire
-293  - tech - backfire
-294  - wings - backfire
-295  - flames - force
-296  - lightning - force
-297  - skulls - force
-298  - stars - force
-299  - stripes - force
-300  - tech - force
-301  - wings - force
-302  - flames - octane
-303  - lightning - octane
-304  - skulls - octane
-305  - stars - octane
-306  - stripes - octane
-307  - tech - octane
-308  - wings - octane
-309  - flames - orion
-310  - lightning - orion
-311  - skulls - orion
-312  - stars - orion
-313  - stripes - orion
-314  - tech - orion
-315  - wings - orion
-316  - flames - rhino
-317  - lightning - rhino
-318  - skulls - rhino
-319  - stars - rhino
-320  - stripes - rhino
-321  - tech - rhino
-322  - wings - rhino
-323  - flames - spark
-324  - lightning - spark
-325  - skulls - spark
-326  - stars - spark
-327  - stripes - spark
-328  - tech - spark
-329  - wings - spark
-330  - flames - torch
-331  - lightning - torch
-332  - skulls - torch
-333  - stars - torch
-334  - stripes - torch
-335  - tech - torch
-336  - wings - torch
-337  - flames - torment
-338  - lightning - torment
-339  - skulls - torment
-340  - stars - torment
-341  - stripes - torment
-342  - tech - torment
-343  - wings - torment
-344  - dots - vanquish
-345  - flames - vanquish
-346  - lightning - vanquish
-347  - skulls - vanquish
-348  - stars - vanquish
-349  - stripes - vanquish
-350  - wings - vanquish
-351  - dots - venom
-352  - flames - venom
-353  - lightning - venom
-354  - skulls - venom
-355  - stripes - venom
-356  - tagged - venom
-357  - wings - venom
-497  - copycat - import
-498  - reiko - import
-499  - gaki - import
-501  - stripes - import
-502  - crazy-8 - import
-503  - chaser - import
-504  - flames - musclecar
-506  - scorpions - musclecar
-507  - skulls - musclecar
-508  - stripes - musclecar
-509  - tats - musclecar
-510  - wings - musclecar
-581  - hearts - zippy
-582  - tiger - zippy
-583  - flames - zippy
-584  - leopard - zippy
-585  - bomani - scarab
-586  - hearts - scarab
-587  - tiger - scarab
-588  - tribal - scarab
-589  - caboodle - zippy
-590  - callous - zippy
-591  - flames - scarab
-592  - derby girl - scarab
-669  - flames - interceptor
-670  - shot fox - interceptor
-671  - spikes - interceptor
-672  - tribal - interceptor
-674  - bomber - wastelandtruck
-675  - lepus - wastelandtruck
-687  - stripes - wastelandtruck
-694  - cyclops - wastelandtruck
-695  - tagged - wastelandtruck
-696  - tribal - wastelandtruck
-700  - ockie - interceptor
-701  - bomber - interceptor
-1030 - flames - musclecar2
-1032 - protractor - musclecar2
-1034 - stripes - musclecar2
-1035 - sunburst - musclecar2
-1036 - techno - musclecar2
-1037 - wings - musclecar2
-1047 - anubis - import
-1048 - combo - import
-1052 - distortion - import
-1056 - vector - import
-1059 - dragon lord - octane
-1062 - distortion - octane
-1065 - racer - octane
-1066 - snakeskin - octane
-1079 - warlock - vanquish
-1084 - flex - venom
-1087 - nine lives - venom
-1096 - dot matrix - force
-1099 - distortion - force
-1102 - vice - force
-1104 - snakeskin - force
-1130 - pollo caliente - musclecar
-1131 - snakeskin - musclecar
-1160 - x - torch2
-1163 - stripes - torch2
-1164 - debugged - torch2
-1165 - wings - torch2
-1167 - hyper - torch2
-1168 - stars - torch2
-1173 - wildfire - neocar
-1174 - stars - neocar
-1175 - stripes - neocar
-1176 - road rage - neocar
-1178 - junk food - force
-1179 - royalty - musclecar
-1211 - arsenal - rhino2
-1279 - otaku - neocar
-1280 - dj sushi - neocar
-1283 - wildfire - rhino2
-1284 - space trip - rhino2
-1296 - skullface - takumi
-1297 - party-chan - takumi
-1298 - inked - takumi
-1299 - blackwork - takumi
-1301 - rockat - takumi
-1302 - stripes - takumi
-1306 - tribal - aftershock
-1308 - copycat - aftershock
-1311 - mirv - aftershock
-1312 - seismic - aftershock
-1313 - tiger - aftershock
-1314 - wings - aftershock
-1320 - shank - neobike
-1321 - super f3 - neobike
-1322 - kaiju - neobike
-1323 - mouse cat - neobike
-1324 - neo - neobike
-1325 - pegasus - neobike
-1340 - big buck - marauder
-1341 - stripes - marauder
-1345 - vagabond - marauder
-1346 - ruffian - marauder
-1348 - safari - marauder
-1352 - wings - marauder
-1356 - flower power - vanquish
-1362 - dot matrix - musclecar2
-1365 - distortion - musclecar2
-1368 - snakeskin - musclecar2
-1382 - dot matrix - takumi
-1385 - distortion - takumi
-1388 - snakeskin - takumi
-1389 - arrowhead - takumi
-1412 - mystery universal decal - skin
-1417 - iris - carcar
-1418 - hyper-flight - carcar
-1419 - python - carcar
-1420 - shockwave - carcar
-1421 - skulls - carcar
-1422 - wings - carcar
-1426 - horus - rhino2
-1427 - muerto - rhino2
-1428 - playtime - rhino2
-1435 - heatwave - heatwave
-1436 - labyrinth - labyrinth
-1437 - parallax - pixelfire
-1438 - slipstream - slipstream
-1442 - carbonated - rhino
-1443 - snakeskin - rhino
-1449 - snakeskin - torch
-1453 - arcana - musclecar
-1455 - whizzle - import
-1456 - shibuya - force
-1458 - narwhal - vanquish
-1472 - stripes - number6
-1476 - cuttle time - number6
-1477 - fathom - number6
-1479 - daddy-o - cannonboy
-1481 - modus bestia - cannonboy
-1483 - makai - cannonboy
-1484 - stripes - cannonboy
-1485 - fugu - cannonboy
-1486 - ragnarok - cannonboy
-1495 - crash dive - number6
-1496 - ladybug - number6
-1501 - falchion - force
-1520 - turbo - force
-1521 - tiger shark - number6
-1522 - mg-88 - octane
-1527 - mondo - musclecar
-1532 - shisa - octane
-1534 - oni - neocar
-1544 - roadkill - octane
-1545 - wildfire - rhino
-1546 - hi-tech - torment
-1561 - kilowatt - octane
-1562 - mean streak - spark
-1570 - mean streak - Universal Decal
-1571 - interceptor - Universal Decal
-1572 - namesake - Universal Decal
-1573 - peace - Universal Decal
-1574 - gobo - Universal Decal
-1575 - wildfire - Universal Decal
-1577 - biomass - carnage
-1578 - hexed - hexwave
-1579 - spectre - youken
-1586 - arc - gilliam
-1587 - cryo-flames - gilliam
-1588 - medic - gilliam
-1589 - space worm - gilliam
-1590 - combat - gilliam
-1593 - maximon - torch
-1598 - armada - gilliam
-1612 - dot matrix - carcar
-1613 - distortion - carcar
-1614 - snakeskin - carcar
-1618 - dot matrix - Universal Decal
-1619 - distortion - Universal Decal
-1620 - snakeskin - Universal Decal
-1628 - funny book - carcar
-1629 - tribal - Universal Decal
-1630 - cobra - torch2
-1633 - heiwa - force
-1636 - kawaii - neocar
-1637 - griffon - octane
-1642 - starstruck - bone
-1643 - pro-street - bone
-1644 - inferno - bone
-1645 - diablo - bone
-1646 - bone jack - bone
-1647 - stripes - bone
-1649 - suji - musclecar
-1650 - unmasked - musclecar2
-1651 - super rx-t - takumi
-1658 - flames - scallop
-1659 - primo - scallop
-1660 - overline - scallop
-1662 - pyro - scallop
-1664 - javelin - scallop
-1668 - dyno - endo
-1672 - cupcake - endo
-1673 - wings - endo
-1679 - tora - toratora
-1684 - 20xx - quantize
-1687 - speedster - scallop
-1716 - vector - force
-1720 - crazy sandwich - charged
-1723 - rally - charged
-1738 - cdxl - charged
-1739 - cyrus - endo
-1740 - circuit pro - endo
-1741 - stripes - endo
-1742 - rlcs - carcar
-1743 - rlcs - musclecar
-1744 - rlcs - octane
-1745 - rlcs - force
-1746 - rlcs - musclecar2
-1747 - rlcs - Universal Decal
-1749 - rakugaki - charged
-1755 - flames - charged
-1758 - arrowhead - flatbread
-1759 - battleworn - flatbread
-1760 - maxx - flatbread
-1761 - kaze - flatbread
-1762 - uproar - flatbread
-1763 - roasted - flatbread
-1769 - mobo - carcar
-1770 - sticker bomb - import
-1773 - mdga - musclecar
-1774 - jiangshi - Universal Decal
-1775 - buzz kill - octane
-1779 - aqueous - import
-1781 - clean cut - charged
-1826 - mg-88 - endo
-1867 - chusho - takumi
-1888 - bubbly - meta
-1917 - funny book - Universal Decal
-1921 - l-ita 99 - pumpernickel
-1922 - flagman - pumpernickel
-1923 - mint - pumpernickel
-1924 - echo-pulse - pumpernickel
-1925 - stripes - pumpernickel
-1927 - tribal - pumpernickel
-1933 - zhangtek - focaccia
-1934 - necro - focaccia
-1936 - l-ita 99 - focaccia
-1937 - rockat - focaccia
-1938 - monza - focaccia
-1953 - spatter - endo
-1955 - lone wolf - octane
-1956 - swt-t - abstractswirls
-1963 - slimline - octane
-1985 - feral - focaccia
-1986 - arcadia - levain
-1987 - big scratches - levain
-1988 - stripes - levain
-1989 - pro - levain
-1990 - anticlipse - levain
-1991 - shapeshifter - levain
-1992 - '80s grad - multigrain
-1993 - arc - multigrain
-1994 - nbp - multigrain
-2003 - skullcap - multigrain
-2004 - righteous sun - multigrain
-2012 - critters - flatbread
-2016 - monstercat - octane
-2019 - boo! - force
-2021 - smore'd - carcar
-2024 - splatter - musclecar2
-2025 - odd fish - focaccia
-2081 - stripes - sourdough
-2086 - overhaul - multigrain
-2097 - the summit - sourdough
-2157 - kraken - sourdough
-2277 - storm warning - sourdough
-2278 - euphoria - sourdough
-2321 - widow's web - flatbread
-2322 - stitches - force
-2323 - afterlife - musclecar
-2325 - thanatos - octane
-2336 - chainsaw - force
-2363 - mummified - endo
-2374 - alameda twin - challah
-2375 - good graces - challah
-2376 - rally - challah
-2378 - circuit pro - sourdough
-2383 - snakeskin - flatbread
-2392 - snakeskin - sourdough
-2396 - sinclair - challah
-2397 - wheelman - challah
-2398 - flames - challah
-2403 - twisted tree - spooky
-2440 - cold sweater - holiday
-2480 - polar force - endo
-2484 - home stretch - melonpan
-2485 - 2cool - melonpan
-2489 - cold front - flatbread
-2491 - clean cut - melonpan
-2492 - the clutch - melonpan
-2493 - 2bold - melonpan
-2494 - 2tuff - melonpan
-2495 - christmas tree - octane
-2496 - holiday deco - musclecar
-2498 - gigapede - pumpernickel
-2500 - rad reindeer - force
-2501 - chameleon - dragonskin
-2540 - athena - vanquish
-2547 - mosher - multigrain
-2548 - mister monsoon - sourdough
-2588 - xviii - marauder
-2618 - froggy - force
-2628 - fantasmo - musclecar
-2657 - dune racer - octane
-2693 - funny book - musclecar
-2694 - storm watch - eyeofthestorm
-2732 - ripped comic - octane
-2733 - camo - berry
-2735 - wonder woman - torch
-2736 - trigon - polygrid
-2742 - superman - octane
-2743 - cyborg - rhino
-2744 - green lantern - vanquish
-2745 - the flash - venom
-2746 - batman - orion
-2757 - aquaman - force
-2766 - green arrow - torment
+288  - flames - Backfire
+289  - lightning - Backfire
+290  - skulls - Backfire
+291  - stars - Backfire
+292  - stripes - Backfire
+293  - tech - Backfire
+294  - wings - Backfire
+295  - flames - Breakout
+296  - lightning - Breakout
+297  - skulls - Breakout
+298  - stars - Breakout
+299  - stripes - Breakout
+300  - tech - Breakout
+301  - wings - Breakout
+302  - flames - Octane
+303  - lightning - Octane
+304  - skulls - Octane
+305  - stars - Octane
+306  - stripes - Octane
+307  - tech - Octane
+308  - wings - Octane
+309  - flames - Paladin
+310  - lightning - Paladin
+311  - skulls - Paladin
+312  - stars - Paladin
+313  - stripes - Paladin
+314  - tech - Paladin
+315  - wings - Paladin
+316  - flames - Road Hog
+317  - lightning - Road Hog
+318  - skulls - Road Hog
+319  - stars - Road Hog
+320  - stripes - Road Hog
+321  - tech - Road Hog
+322  - wings - Road Hog
+323  - flames - Gizmo
+324  - lightning - Gizmo
+325  - skulls - Gizmo
+326  - stars - Gizmo
+327  - stripes - Gizmo
+328  - tech - Gizmo
+329  - wings - Gizmo
+330  - flames - X-Devil
+331  - lightning - X-Devil
+332  - skulls - X-Devil
+333  - stars - X-Devil
+334  - stripes - X-Devil
+335  - tech - X-Devil
+336  - wings - X-Devil
+337  - flames - Hotshot
+338  - lightning - Hotshot
+339  - skulls - Hotshot
+340  - stars - Hotshot
+341  - stripes - Hotshot
+342  - tech - Hotshot
+343  - wings - Hotshot
+344  - dots - Merc
+345  - flames - Merc
+346  - lightning - Merc
+347  - skulls - Merc
+348  - stars - Merc
+349  - stripes - Merc
+350  - wings - Merc
+351  - dots - Venom
+352  - flames - Venom
+353  - lightning - Venom
+354  - skulls - Venom
+355  - stripes - Venom
+356  - tagged - Venom
+357  - wings - Venom
+497  - copycat - Takumi
+498  - reiko - Takumi
+499  - gaki - Takumi
+501  - stripes - Takumi
+502  - crazy-8 - Takumi
+503  - chaser - Takumi
+504  - flames - Dominus
+506  - scorpions - Dominus
+507  - skulls - Dominus
+508  - stripes - Dominus
+509  - tats - Dominus
+510  - wings - Dominus
+581  - hearts - Zippy
+582  - tiger - Zippy
+583  - flames - Zippy
+584  - leopard - Zippy
+585  - bomani - Scarab
+586  - hearts - Scarab
+587  - tiger - Scarab
+588  - tribal - Scarab
+589  - caboodle - Zippy
+590  - callous - Zippy
+591  - flames - Scarab
+592  - derby girl - Scarab
+669  - flames - Interceptor_SF
+670  - shot fox - Interceptor_SF
+671  - spikes - Interceptor_SF
+672  - tribal - Interceptor_SF
+674  - bomber - Grog
+675  - lepus - Grog
+687  - stripes - Grog
+694  - cyclops - Grog
+695  - tagged - Grog
+696  - tribal - Grog
+700  - ockie - Interceptor_SF
+701  - bomber - Interceptor_SF
+1030 - flames - Dominus GT
+1032 - protractor - Dominus GT
+1034 - stripes - Dominus GT
+1035 - sunburst - Dominus GT
+1036 - techno - Dominus GT
+1037 - wings - Dominus GT
+1047 - anubis - Takumi
+1048 - combo - Takumi
+1052 - distortion - Takumi
+1056 - vector - Takumi
+1059 - dragon lord - Octane
+1062 - distortion - Octane
+1065 - racer - Octane
+1066 - snakeskin - Octane
+1079 - warlock - Merc
+1084 - flex - Venom
+1087 - nine lives - Venom
+1096 - dot matrix - Breakout
+1099 - distortion - Breakout
+1102 - vice - Breakout
+1104 - snakeskin - Breakout
+1130 - pollo caliente - Dominus
+1131 - snakeskin - Dominus
+1160 - x - X-Devil Mk2
+1163 - stripes - X-Devil Mk2
+1164 - debugged - X-Devil Mk2
+1165 - wings - X-Devil Mk2
+1167 - hyper - X-Devil Mk2
+1168 - stars - X-Devil Mk2
+1173 - wildfire - Masamune
+1174 - stars - Masamune
+1175 - stripes - Masamune
+1176 - road rage - Masamune
+1178 - junk food - Breakout
+1179 - royalty - Dominus
+1211 - arsenal - Road Hog XL
+1279 - otaku - Masamune
+1280 - dj sushi - Masamune
+1283 - wildfire - Road Hog XL
+1284 - space trip - Road Hog XL
+1296 - skullface - Takumi RX-T
+1297 - party-chan - Takumi RX-T
+1298 - inked - Takumi RX-T
+1299 - blackwork - Takumi RX-T
+1301 - rockat - Takumi RX-T
+1302 - stripes - Takumi RX-T
+1306 - tribal - Aftershock
+1308 - copycat - Aftershock
+1311 - mirv - Aftershock
+1312 - seismic - Aftershock
+1313 - tiger - Aftershock
+1314 - wings - Aftershock
+1320 - shank - Esper
+1321 - super f3 - Esper
+1322 - kaiju - Esper
+1323 - mouse cat - Esper
+1324 - neo - Esper
+1325 - pegasus - Esper
+1340 - big buck - Marauder
+1341 - stripes - Marauder
+1345 - vagabond - Marauder
+1346 - ruffian - Marauder
+1348 - safari - Marauder
+1352 - wings - Marauder
+1356 - flower power - Merc
+1362 - dot matrix - Dominus GT
+1365 - distortion - Dominus GT
+1368 - snakeskin - Dominus GT
+1382 - dot matrix - Takumi RX-T
+1385 - distortion - Takumi RX-T
+1388 - snakeskin - Takumi RX-T
+1389 - arrowhead - Takumi RX-T
+1412 - mystery universal decal - Universal Decal
+1417 - iris - Breakout Type-S
+1418 - hyper-flight - Breakout Type-S
+1419 - python - Breakout Type-S
+1420 - shockwave - Breakout Type-S
+1421 - skulls - Breakout Type-S
+1422 - wings - Breakout Type-S
+1426 - horus - Road Hog XL
+1427 - muerto - Road Hog XL
+1428 - playtime - Road Hog XL
+1435 - heatwave - Universal Decal
+1436 - labyrinth - Universal Decal
+1437 - parallax - Universal Decal
+1438 - slipstream - Universal Decal
+1442 - carbonated - Road Hog
+1443 - snakeskin - Road Hog
+1449 - snakeskin - X-Devil
+1453 - arcana - Dominus
+1455 - whizzle - Takumi
+1456 - shibuya - Breakout
+1458 - narwhal - Merc
+1472 - stripes - Proteus
+1476 - cuttle time - Proteus
+1477 - fathom - Proteus
+1479 - daddy-o - Triton
+1481 - modus bestia - Triton
+1483 - makai - Triton
+1484 - stripes - Triton
+1485 - fugu - Triton
+1486 - ragnarok - Triton
+1495 - crash dive - Proteus
+1496 - ladybug - Proteus
+1501 - falchion - Breakout
+1520 - turbo - Breakout
+1521 - tiger shark - Proteus
+1522 - mg-88 - Octane
+1527 - mondo - Dominus
+1532 - shisa - Octane
+1534 - oni - Masamune
+1544 - roadkill - Octane
+1545 - wildfire - Road Hog
+1546 - hi-tech - Hotshot
+1561 - kilowatt - Octane
+1562 - mean streak - Gizmo
+1570 - mean streak - Octane ZSR
+1571 - interceptor - Octane ZSR
+1572 - namesake - Octane ZSR
+1573 - peace - Octane ZSR
+1574 - gobo - Octane ZSR
+1575 - wildfire - Octane ZSR
+1577 - biomass - Universal Decal
+1578 - hexed - Universal Decal
+1579 - spectre - Universal Decal
+1586 - arc - Vulcan
+1587 - cryo-flames - Vulcan
+1588 - medic - Vulcan
+1589 - space worm - Vulcan
+1590 - combat - Vulcan
+1593 - maximon - X-Devil
+1598 - armada - Vulcan
+1612 - dot matrix - Breakout Type-S
+1613 - distortion - Breakout Type-S
+1614 - snakeskin - Breakout Type-S
+1618 - dot matrix - Octane ZSR
+1619 - distortion - Octane ZSR
+1620 - snakeskin - Octane ZSR
+1628 - funny book - Breakout Type-S
+1629 - tribal - Octane ZSR
+1630 - cobra - X-Devil Mk2
+1633 - heiwa - Breakout
+1636 - kawaii - Masamune
+1637 - griffon - Octane
+1642 - starstruck - Bone Shaker
+1643 - pro-street - Bone Shaker
+1644 - inferno - Bone Shaker
+1645 - diablo - Bone Shaker
+1646 - bone jack - Bone Shaker
+1647 - stripes - Bone Shaker
+1649 - suji - Dominus
+1650 - unmasked - Dominus GT
+1651 - super rx-t - Takumi RX-T
+1658 - flames - Twin Mill III
+1659 - primo - Twin Mill III
+1660 - overline - Twin Mill III
+1662 - pyro - Twin Mill III
+1664 - javelin - Twin Mill III
+1668 - dyno - Endo
+1672 - cupcake - Endo
+1673 - wings - Endo
+1679 - tora - Universal Decal
+1684 - 20xx - Universal Decal
+1687 - speedster - Twin Mill III
+1716 - vector - Breakout
+1720 - crazy sandwich - Ice Charger
+1723 - rally - Ice Charger
+1738 - cdxl - Ice Charger
+1739 - cyrus - Endo
+1740 - circuit pro - Endo
+1741 - stripes - Endo
+1742 - rlcs - Breakout Type-S
+1743 - rlcs - Dominus
+1744 - rlcs - Octane
+1745 - rlcs - Breakout
+1746 - rlcs - Dominus GT
+1747 - rlcs - Octane ZSR
+1749 - rakugaki - Ice Charger
+1755 - flames - Ice Charger
+1758 - arrowhead - Mantis
+1759 - battleworn - Mantis
+1760 - maxx - Mantis
+1761 - kaze - Mantis
+1762 - uproar - Mantis
+1763 - roasted - Mantis
+1769 - mobo - Breakout Type-S
+1770 - sticker bomb - Takumi
+1773 - mdga - Dominus
+1774 - jiangshi - Octane ZSR
+1775 - buzz kill - Octane
+1779 - aqueous - Takumi
+1781 - clean cut - Ice Charger
+1826 - mg-88 - Endo
+1867 - chusho - Takumi RX-T
+1888 - bubbly - Universal Decal
+1917 - funny book - Octane ZSR
+1921 - l-ita 99 - Centio V17
+1922 - flagman - Centio V17
+1923 - mint - Centio V17
+1924 - echo-pulse - Centio V17
+1925 - stripes - Centio V17
+1927 - tribal - Centio V17
+1933 - zhangtek - Animus GP
+1934 - necro - Animus GP
+1936 - l-ita 99 - Animus GP
+1937 - rockat - Animus GP
+1938 - monza - Animus GP
+1953 - spatter - Endo
+1955 - lone wolf - Octane
+1956 - swt-t - Universal Decal
+1963 - slimline - Octane
+1985 - feral - Animus GP
+1986 - arcadia - Werewolf
+1987 - big scratches - Werewolf
+1988 - stripes - Werewolf
+1989 - pro - Werewolf
+1990 - anticlipse - Werewolf
+1991 - shapeshifter - Werewolf
+1992 - '80s grad - Imperator DT5
+1993 - arc - Imperator DT5
+1994 - nbp - Imperator DT5
+2003 - skullcap - Imperator DT5
+2004 - righteous sun - Imperator DT5
+2012 - critters - Mantis
+2016 - monstercat - Octane
+2019 - boo! - Breakout
+2021 - smore'd - Breakout Type-S
+2024 - splatter - Dominus GT
+2025 - odd fish - Animus GP
+2081 - stripes - Jäger 619 RS
+2086 - overhaul - Imperator DT5
+2097 - the summit - Jäger 619 RS
+2157 - kraken - Jäger 619 RS
+2277 - storm warning - Jäger 619 RS
+2278 - euphoria - Jäger 619 RS
+2321 - widow's web - Mantis
+2322 - stitches - Breakout
+2323 - afterlife - Dominus
+2325 - thanatos - Octane
+2336 - chainsaw - Breakout
+2363 - mummified - Endo
+2374 - alameda twin - '70 Dodge Charger R/T
+2375 - good graces - '70 Dodge Charger R/T
+2376 - rally - '70 Dodge Charger R/T
+2378 - circuit pro - Jäger 619 RS
+2383 - snakeskin - Mantis
+2392 - snakeskin - Jäger 619 RS
+2396 - sinclair - '70 Dodge Charger R/T
+2397 - wheelman - '70 Dodge Charger R/T
+2398 - flames - '70 Dodge Charger R/T
+2403 - twisted tree - Universal Decal
+2440 - cold sweater - Universal Decal
+2480 - polar force - Endo
+2484 - home stretch - '99 Nissan Skyline GT-R R34
+2485 - 2cool - '99 Nissan Skyline GT-R R34
+2489 - cold front - Mantis
+2491 - clean cut - '99 Nissan Skyline GT-R R34
+2492 - the clutch - '99 Nissan Skyline GT-R R34
+2493 - 2bold - '99 Nissan Skyline GT-R R34
+2494 - 2tuff - '99 Nissan Skyline GT-R R34
+2495 - christmas tree - Octane
+2496 - holiday deco - Dominus
+2498 - gigapede - Centio V17
+2500 - rad reindeer - Breakout
+2501 - chameleon - Universal Decal
+2540 - athena - Merc
+2547 - mosher - Imperator DT5
+2548 - mister monsoon - Jäger 619 RS
+2588 - xviii - Marauder
+2618 - froggy - Breakout
+2628 - fantasmo - Dominus
+2657 - dune racer - Octane
+2693 - funny book - Dominus
+2694 - storm watch - Universal Decal
+2732 - ripped comic - Octane
+2733 - camo - The Dark Knight Rises Tumbler
+2735 - wonder woman - X-Devil
+2736 - trigon - Universal Decal
+2742 - superman - Octane
+2743 - cyborg - Road Hog
+2744 - green lantern - Merc
+2745 - the flash - Venom
+2746 - batman - Paladin
+2757 - aquaman - Breakout
+2766 - green arrow - Hotshot
 ```
 
 ### Toppers
