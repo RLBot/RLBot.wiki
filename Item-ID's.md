@@ -164,7 +164,7 @@ count = 2898
 
 ### Antennas
 ```
-ï»¿1 - 8-ball
+1 - 8-ball
 3    - dollar sign
 5    - gingerbread man
 6    - (beta reward) gold nugget
