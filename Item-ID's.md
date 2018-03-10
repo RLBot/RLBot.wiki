@@ -1,6 +1,6 @@
 # List of Item ID's in game as of 07/03/2018 (DC update)
-## credits: NullPointer#8982 reddit.com/u/catexception
-## ID,FullName,AssetPackageName,AsciiLabel,PackID,Quality,UnlockMethod
+### credits: NullPointer#8982 reddit.com/u/catexception
+### ID,FullName,AssetPackageName,AsciiLabel,PackID,Quality,UnlockMethod
 count = 2699
 ```
 1,Product_TA ProductsDB.Products.Antenna_8Ball,Antenna_8Ball_SF,8-Ball,0,EPQ_Common,UnlockMethod_Drop
