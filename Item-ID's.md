@@ -1,7 +1,7 @@
 # List of Item ID's in game as of 07/03/2018 (DC update)
 credits: NullPointer#8982 reddit.com/u/catexception
 count = 2699
-### ID,FullName,AssetPackageName,AsciiLabel,PackID,Quality,UnlockMethod
+### ID - AsciiLabel
 
 ### Bodies
 ```
