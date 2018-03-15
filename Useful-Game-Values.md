@@ -19,7 +19,7 @@ Each coordinate pair represents (y, -x) coordinates and i't divided by 50, you n
 ### Full Boost Coordinates
 The center of the field is (0, 0) so mirror these coordinates to get all 6:
 * Midfield: (3575, 0)
-* Corner: (3075, 82)
+* Corner: (3075, 4100)
 
 Below is a map of all of the boost locations. The locations are based on the dimensions of the field and the 2-dimensional locations. Each coordinate pair represents (y, -x) coordinates and i't divided by 50, you need to multiply in order to get current values.
 ![Boost locations](https://cdn.discordapp.com/attachments/348661571297214465/353275397397544960/boost_locations.png)
