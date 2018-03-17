@@ -1,7 +1,4 @@
-# List of Item ID's in game as of 07/03/2018 (DC update)
-credits: NullPointer#8982 reddit.com/u/catexception
-
-count = 2898
+# List of Item ID's in game as of 17/03/2018
 
 ### ID - AsciiLabel
 
@@ -46,7 +43,7 @@ count = 2898
 1624 - endo
 1675 - ice charger
 1691 - mantis
-1856 - jã¤ger 619 rs
+1856 - jäger 619 rs
 1883 - imperator dt5
 1919 - centio v17
 1932 - animus gp
@@ -57,6 +54,130 @@ count = 2898
 2313 - mario nsr
 2665 - the dark knight rises tumbler
 2666 - '89 batmobile
+```
+
+### Wheels
+```
+358  - (alpha reward) goldstone
+359  - tunica
+360  - bender
+361  - lucci
+362  - tomahawk
+363  - dieci
+364  - almas
+365  - stallion
+366  - rat rod
+367  - trahere
+368  - stern
+369  - lowrider
+370  - neptune
+371  - spyder
+372  - foreman
+373  - veloce
+374  - alchemist
+375  - mountaineer
+376  - oem
+377  - tempest
+378  - sweet tooth
+379  - octavian
+380  - invader
+381  - vortex
+382  - falco
+383  - sunburst
+386  - cristiano
+388  - spinner
+517  - photon
+518  - zippy
+519  - servergate
+540  - scarab
+549  - carriage
+609  - delorean time machine
+613  - grog
+618  - armadillo
+690  - ripper
+716  - cog
+719  - puma
+731  - voltaic
+793  - zeta
+797  - esper
+818  - lobo
+819  - pulsus
+820  - looper
+822  - discotheque
+825  - equalizer
+874  - '16 batmobile
+1177 - masamune
+1315 - aftershock
+1343 - marauder
+1423 - chakram
+1474 - proteus
+1480 - triton
+1502 - troika
+1506 - asterias
+1564 - fsl
+1565 - spiralis
+1580 - zomba
+1581 - ara-51
+1583 - vulcan
+1604 - chrono
+1625 - roulette
+1627 - kalos
+1652 - ww5sp
+1655 - fgsp
+1656 - septem
+1657 - oh5
+1661 - draco
+1667 - k2
+1674 - zt-17
+1713 - apex
+1714 - ninja
+1728 - ice charger
+1729 - season 3 - prospect
+1730 - season 3 - challenger
+1731 - season 3 - star
+1732 - season 3 - champion
+1767 - fireplug
+1776 - gearlock
+1784 - triplex
+1875 - revenant
+1881 - ga-819 hb
+1929 - turbine
+1931 - hikari p5
+1943 - hiro
+1945 - slk
+1946 - sanchez dc-137
+1950 - yuzo
+1975 - gaiden
+1976 - nipper
+2022 - decennium pro
+2059 - clockwork
+2254 - saptarishi
+2317 - mario nsr
+2401 - cauldron
+2441 - peppermint
+2471 - samus's gunship
+2472 - '99 nissan skyline gt-r r34
+2481 - christmas wreath
+2488 - grimalkin
+2532 - wonderment
+2554 - z-plate
+2606 - '70 dodge charger r/t
+2614 - infinium
+2661 - the flash
+2664 - sovereign pro
+2698 - aether
+2715 - season 6 - bronze
+2716 - season 6 - silver
+2717 - season 6 - gold
+2718 - season 6 - platinum
+2719 - season 6 - diamond
+2720 - season 6 - champion
+2723 - razzle
+2725 - '89 batmobile
+2729 - balla-carrà
+2738 - the dark knight rises tumbler
+2776 - wonder woman
+2796 - the flash
 ```
 
 ### Boosts
@@ -164,7 +285,7 @@ count = 2898
 
 ### Antennas
 ```
-1 - 8-ball
+1    - 8-ball
 3    - dollar sign
 5    - gingerbread man
 6    - (beta reward) gold nugget
@@ -222,7 +343,7 @@ count = 2898
 162  - ireland
 163  - israel
 164  - italy
-165  - cã´te d'ivoire
+165  - côte d'ivoire
 166  - jamaica
 167  - japan
 168  - kenya
@@ -292,7 +413,7 @@ count = 2898
 397  - unreal tournament - flak shell
 398  - foam finger
 399  - giant panda
-400  - piã±ata
+400  - piñata
 401  - waffle
 407  - afghanistan
 408  - albania
@@ -415,7 +536,7 @@ count = 2898
 563  - macau
 564  - mauritius
 565  - puntland
-566  - rã©union
+566  - réunion
 567  - solomon islands
 568  - somaliland
 569  - suriname
@@ -1020,7 +1141,7 @@ count = 2898
 238  - sombrero
 239  - taxi topper
 240  - top hat
-241  - brã¼nnehilde
+241  - brünnehilde
 242  - witch's hat
 243  - wizard hat
 390  - foam hat
@@ -1354,7 +1475,7 @@ count = 2898
 1849 - ripper
 1850 - scarab
 1861 - zippy
-1869 - jã¤ger 619 rs
+1869 - jäger 619 rs
 1870 - werewolf
 1873 - aftershock v2
 1909 - imperator dt5
