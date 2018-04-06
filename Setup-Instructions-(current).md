@@ -1,3 +1,10 @@
+
+***
+
+# RLBot is currently broken due to the new tournaments update, please hold on while we fix it!
+
+***
+
 # One Time Setup
 
 Here's a [video guide](https://www.youtube.com/watch?v=Xn8amOA0cMA) that will get you started from scratch:
