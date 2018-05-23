@@ -30,11 +30,11 @@ Below is a map of all of the boost locations. The locations are based on the dim
 
 ### Physics
 
-Position and velocity are currently not given in any real-world unit, or even "unreal units". We will refer to them as "GV" for game value.
+* Gravity: 650 uu/s^2
+* Speed of supersonic car: 2300 uu/s
+* Regular speed, no boost: 1400 uu/s
 
-* Gravity: 650 GV/s^2
-* Speed of supersonic car: ~2300 GV/s
-* Regular speed, no boost: ~1400 GV/s
+uu stands for unreal units.
 
 ### GooseFairy's Notes
 https://docs.google.com/document/d/1SSRUvqkssi-DU4xKlckahS_Njlc64zZez0jbIhpG3l4/edit
