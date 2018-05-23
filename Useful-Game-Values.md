@@ -31,7 +31,7 @@ Below is a map of all of the boost locations. The locations are based on the dim
 ### Physics
 
 * Gravity: 650 uu/s^2
-* Speed of supersonic car: 2300 uu/s
+* Max car speed: 2300 uu/s
 * Regular speed, no boost: 1400 uu/s
 
 uu stands for unreal units.
