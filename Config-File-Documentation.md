@@ -52,9 +52,6 @@ If no player is specified you will be spawned in as spectator!
   - controller_passthrough - controlled by a human but runs through the framework
 - participant_bot_skill_NUMBER: 0.0 is Rookie, 0.5 is pro, 1.0 is all-star
 - participant_loadout_config_NUMBER: the path to the loadout.   This overrides the agent config if not None
-### Participant config
-Put the name of your bot config file here.  Only num_participants config files will be read!
-Everything needs a config, even players and default bots.  We still set loadouts and names from config!
 
 Example contents:
 ```
