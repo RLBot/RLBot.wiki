@@ -1,10 +1,22 @@
 # About
-
+This is the configuration that is loaded by the bots
 # Sections
+- Rlbot Configuration
+- Team Configuration
+- Match Configuration
+- Mutator Configuration
+- Participant Configuration
 
 ## RLBot Configuration
+This is used for misc configurations.  Currently contains
+- extensions_path:  A path to the extension file used later on for extra game controlling needs
 
 ## Team Configuration
+NOTE:  None of these take an effect currently
+- Team Blue Color:  Changes Blue team color, use 0 to use default color
+- Team Blue Name: Changes the Team name to use instead of 'Blue'
+- Team Orange Color: Changes Blue team color, use 0 to use default color
+-Team Orange Name: Changes the Team name to use instead of 'Orange'
 
 ## Match Configuration
 - num_participants: The total number of cars that will be spawned into the match.
