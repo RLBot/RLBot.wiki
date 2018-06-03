@@ -1,5 +1,6 @@
 # About
-This is the configuration that is loaded by the bots
+This is the configuration that is loaded by the bots:
+[Example config](https://github.com/RLBot/RLBot/blob/master/rlbot.cfg)
 # Sections
 - Rlbot Configuration:  Contains misc overall configuratoins
 - Team Configuration:  Configurations at the team level
