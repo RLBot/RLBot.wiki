@@ -28,6 +28,11 @@ now inside your `get_output_vector`
 call this:
 `game_tick_packet = self.convert_packet_to_v3(game_tick_packet)`
 
-This does the legacy packet.  We want everyone to move to the newest version of the packet but this will allow you to get started.
+This gives us the legacy packet.  We want everyone to move to the newest version of the packet but this will allow you to get started.
 
 Note that this does cost some performance to do the conversion.
+
+We no longer accept an array but instead a SimpleControllerState
+you can use this until you convert over:
+
+`return self.convert_output_to_v4(PREVIOUS OUTPUT ARRAY)`
