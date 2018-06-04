@@ -23,7 +23,9 @@ And then you need this in after your class
 
 `class YOUR_CLASS_HERE(BaseAgent):`
 
-now inside your `get_output_vector`
+rename `get_output_vector` to `get_output`
+
+and inside it
 
 call this:
 `game_tick_packet = self.convert_packet_to_v3(game_tick_packet)`
