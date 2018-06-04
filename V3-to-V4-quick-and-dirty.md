@@ -34,7 +34,7 @@ This gives us the legacy packet.  We want everyone to move to the newest version
 
 Note that this does cost some performance to do the conversion.
 
-We no longer accept an array but instead a SimpleControllerState
+Finally We no longer accept an array but instead a SimpleControllerState
 you can use this until you convert over:
 
 `return self.convert_output_to_v4(PREVIOUS OUTPUT ARRAY)`
