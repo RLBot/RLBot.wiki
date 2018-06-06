@@ -1,1 +1,0 @@
-Competition planning is in the works but does not have official information yet!
