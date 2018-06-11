@@ -2,7 +2,6 @@
 
 Note that in the current format, the X axis is backwards from what you see here (i.e. it's not the normal cartesian layout)
 
-
 ### Basic Dimensions
 * Floor: 0
 * Center field: (0, 0)
@@ -20,9 +19,6 @@ Each coordinate pair represents (y, -x) coordinates and i't divided by 50, you n
 The center of the field is (0, 0) so mirror these coordinates to get all 6:
 * Midfield: (3584, 0)
 * Corner: (3072, 4096)
-
-Below is a map of all of the boost locations. The locations are based on the dimensions of the field and the 2-dimensional locations. Each coordinate pair represents (y, -x) coordinates and i't divided by 50, you need to multiply in order to get current values.
-![Boost locations](https://cdn.discordapp.com/attachments/348661571297214465/353275397397544960/boost_locations.png)
 
 ### Elevation of Objects at Rest
 * Ball: 92.75
