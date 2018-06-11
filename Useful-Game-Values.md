@@ -11,10 +11,6 @@ Note that in the current format, the X axis is backwards from what you see here 
 * Goal height: 642.775
 * Goal center-to-post: 892.755
 
-Below is a map of the field, showing some landmarks such as the dimensions of the goals and the corner locations:
-Each coordinate pair represents (y, -x) coordinates and i't divided by 50, you need to multiply in order to get current values
-![Landmark locations](https://cdn.discordapp.com/attachments/348661571297214465/353275444554104833/other_locations.png)
-
 ### Full Boost Coordinates
 The center of the field is (0, 0) so mirror these coordinates to get all 6:
 * Midfield: (3584, 0)
