@@ -1,4 +1,15 @@
-## Sample game tick packet (python)
+# Python
+## Getting values from the packet
+
+```python
+def get_output(self, packet: GameTickPacket) -> SimpleControllerState:
+    
+    # You can get values out of the packet like this:
+    x_location_of_first_car = packet.game_cars[0].physics.location.x;
+
+```
+
+## Sample game tick packet
 
 ```python
 {
@@ -65,3 +76,9 @@
     }
 }
 ```
+
+## Documentation on what it means
+
+You can find descriptions of the tricky values in this file:
+
+https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs
