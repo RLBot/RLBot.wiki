@@ -18,7 +18,7 @@ The center of the field is (0, 0) so mirror these coordinates to get all 6:
 
 The coordinates of the 34 boost pads (in the order that RLBot uses):
 
-
+```
 [    0.0, -4240.0, 70.0]
 [-1792.0, -4184.0, 70.0]
 [ 1792.0, -4184.0, 70.0]
@@ -53,6 +53,7 @@ The coordinates of the 34 boost pads (in the order that RLBot uses):
 [-1792.0,  4184.0, 70.0]
 [ 1792.0,  4184.0, 70.0]
 [    0.0,  4240.0, 70.0]
+```
 
 Note: the pads with a z-component of 73.0 are the full-boost pads.
 
