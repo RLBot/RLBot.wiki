@@ -1,6 +1,8 @@
 # About
 This is the configuration that is loaded by the bots:
 [Example config](https://github.com/RLBot/RLBot/blob/master/rlbot.cfg)
+All possible values for the mutators and maps can be found [here](https://github.com/RLBot/RLBot/wiki/Match-Options-in-Config-File)
+
 # Sections
 - RLbot Configuration:  Contains miscellaneous overall configurations
 - Team Configuration:  Configurations at the team level
