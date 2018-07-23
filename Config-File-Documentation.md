@@ -49,7 +49,7 @@ NOTE:  None of these take an effect currently
 - participant_team_NUMBER: what team the bot is on
 - participant_type_NUMBER: the type of the bot Accepted values are "human", "rlbot", "psyonix", "party_member_bot", and "controller_passthrough", You can have up to 4 local humans and they must be activated in game or it will crash.
 If no player is specified you will be spawned in as spectator!
-  - human - not controlled by the framework
+  - human - not controlled by the framework (but must appear before bot entries)
   - rlbot - controlled by the framework
   - psyonix - default bots (skill level can be changed with participant_bot_skill
   - party_member_bot - controlled by an rlbot but the game detects it as a human
