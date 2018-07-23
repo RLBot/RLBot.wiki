@@ -4,6 +4,10 @@ This is the configuration that is loaded by the bots:
 
 All possible values for the mutators and maps can be found [here](https://github.com/RLBot/RLBot/wiki/Match-Options-in-Config-File)
 
+# Known Issues
+- Currently, human players in the config file MUST be listed first, starting from index 0. See https://github.com/RLBot/RLBot/issues/175
+
+
 # Sections
 - RLbot Configuration:  Contains miscellaneous overall configurations
 - Team Configuration:  Configurations at the team level
