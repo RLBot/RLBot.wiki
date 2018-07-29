@@ -77,8 +77,49 @@ def get_output(self, packet: GameTickPacket) -> SimpleControllerState:
 }
 ```
 
+## Constants
+A few values are constant, like the locations of boosts and goals. Some of these can be found in the FieldInfo class. FieldInfo contains the following:
+
+```
+table FieldInfo {
+  boost_pads:[BoostPad]; // These will be sorted according to (y * 100 + x), and BoostInfo will be provided in the same order.
+  goals:[GoalInfo];
+}
+
+table GoalInfo {
+  team_num:int;
+  location:Vector3;
+  direction:Vector3;
+}
+
+table BoostPad {
+  location:Vector3;
+  is_full_boost:bool;
+}
+```
+
+In python you can retrieve this information by calling `get_field_info()` on the BaseAgent:
+
+```python
+class ExampleBot(BaseAgent):
+    def initialize_agent(self):
+        pass
+
+    def get_output(self, packet: GameTickPacket) -> SimpleControllerState:
+        # Constant values can be found the the FieldInfo:
+        info = self.get_field_info()
+        
+        # Construct a list of all big boost pads
+        big_pads = []
+        for pad in info.boost_pads:
+            if pad.is_full_boost:
+                big_pads.append(pad)
+```
+
 ## Documentation on what it means
 
 You can find descriptions of the tricky values in this file:
 
 https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs
+
+You will recognize some of the previous mentioned classes as tables. I.e. `packet.score_info` is a ScoreInfo table.
