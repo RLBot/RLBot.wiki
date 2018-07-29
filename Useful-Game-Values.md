@@ -1,8 +1,10 @@
-## WARNING: Values based on old data format
+Rocket League is made in Unreal Engine, which means any dimensions will be in unreal units (uu).
 
-Note that in the current format, the X axis is backwards from what you see here (i.e. it's not the normal cartesian layout)
+**WARNING: Values based on old data format.** Note that in the current format, the X axis is backwards from what you see here (i.e. it's not the normal cartesian layout)
 
 ### Basic Dimensions
+Rocket League uses a coordinate system (X,Y,Z), where Z is upwards. Note also that **negative Y is towards Blue's goal (team 0)**.
+
 * Floor: 0
 * Center field: (0, 0)
 * Side wall: 4096
@@ -58,7 +60,7 @@ The coordinates of the 34 boost pads (in the order that RLBot uses):
 Note: the pads with a z-component of 73.0 are the full-boost pads.
 
 ### Elevation of Objects at Rest
-* Ball: 92.75
+* Ball: 92.75 (it's radius)
 * Octane: 16.5
 
 ### Physics
@@ -66,8 +68,7 @@ Note: the pads with a z-component of 73.0 are the full-boost pads.
 * Gravity: 650 uu/s^2
 * Max car speed: 2300 uu/s
 * Regular speed, no boost: 1400 uu/s
-
-uu stands for unreal units.
+* Ball coefficient of restitution: 60% (it loses 40% of the component of its velocity that's toward the surface)
 
 ### GooseFairy's Notes
 https://docs.google.com/document/d/1SSRUvqkssi-DU4xKlckahS_Njlc64zZez0jbIhpG3l4/edit
