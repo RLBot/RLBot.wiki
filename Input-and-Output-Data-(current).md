@@ -1,5 +1,8 @@
 # Python
-## Getting values from the packet
+## GameTickPacket
+Every tick your bot will receive a GameTickPacket from the framework. The packet will contain all the raw values from the game (such as car and ball locations). Your bot receives the packet in the `get_output(self, packet)` function and you should return a ControllerState which describes what your bot's respons is.
+
+Getting values from the packet is simple:
 
 ```python
 def get_output(self, packet: GameTickPacket) -> SimpleControllerState:
@@ -9,7 +12,7 @@ def get_output(self, packet: GameTickPacket) -> SimpleControllerState:
 
 ```
 
-## Sample game tick packet
+### Sample game tick packet
 
 ```python
 {
@@ -77,12 +80,64 @@ def get_output(self, packet: GameTickPacket) -> SimpleControllerState:
 }
 ```
 
+## ControllerState
+A ControllerState is the controller input the bot should perform. Import ControllerState like this: `from rlbot.agents.base_agent import SimpleControllerState`, and create a new instance with `SimpleControllerState()`
+
+Example:
+```python
+from rlbot.agents.base_agent import BaseAgent, SimpleControllerState
+from rlbot.utils.structures.game_data_struct import GameTickPacket
+
+
+class ExampleBot(BaseAgent):
+    def initialize_agent(self):
+        pass
+
+    def get_output(self, packet: GameTickPacket) -> SimpleControllerState:
+        # Make the bot go forwards by setting throttle to 1
+        controller = SimpleControllerState()
+        controller.throttle = 1
+        return controller
+```
+
+The ControllerState has the following attributes:
+
+```
+table ControllerState {
+  // -1 for full reverse, 1 for full forward
+  throttle:float;
+
+  // -1 for full left, 1 for full right
+  steer:float;
+
+  // -1 for nose down, 1 for nose up
+  pitch:float;
+
+  // -1 for full left, 1 for full right
+  yaw:float;
+
+  // -1 for roll left, 1 for roll right
+  roll:float;
+
+  // true if you want to press the jump button
+  jump:bool;
+
+  // true if you want to press the boost button
+  boost:bool;
+
+  // true if you want to press the handbrake button
+  handbrake:bool;
+}
+```
+
 ## Constants
 A few values are constant, like the locations of boosts and goals. Some of these can be found in the FieldInfo class. FieldInfo contains the following:
 
 ```
 table FieldInfo {
-  boost_pads:[BoostPad]; // These will be sorted according to (y * 100 + x), and BoostInfo will be provided in the same order.
+  // Boost pads will be sorted according to (y * 100 + x), and
+  // BoostPadStates (those in the game tick packet) will be provided in the same order.
+  boost_pads:[BoostPad];
   goals:[GoalInfo];
 }
 
@@ -101,6 +156,9 @@ table BoostPad {
 In python you can retrieve this information by calling `get_field_info()` on the BaseAgent:
 
 ```python
+from rlbot.agents.base_agent import BaseAgent, SimpleControllerState
+from rlbot.utils.structures.game_data_struct import GameTickPacket
+
 class ExampleBot(BaseAgent):
     def initialize_agent(self):
         pass
