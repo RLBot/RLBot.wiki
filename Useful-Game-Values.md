@@ -60,7 +60,7 @@ The coordinates of the 34 boost pads (in the order that RLBot uses):
 Note: the pads with a z-component of 73.0 are the full-boost pads.
 
 ### Elevation of Objects at Rest
-* Ball: 92.75 (it's radius)
+* Ball: 92.75 (its radius)
 * Octane: 16.5
 
 ### Physics
