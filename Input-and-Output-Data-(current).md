@@ -12,7 +12,7 @@ def get_output(self, packet: GameTickPacket) -> SimpleControllerState:
 
 ```
 
-**NOTE:** Some structs/lists in the GameTickPacket has a fixed length. So make sure you use the `num_cars` and the `num_boost` values as lengths if you iterate through the associated lists.
+**NOTE:** Some structs/lists in the GameTickPacket has a fixed length. So make sure you use the `num_cars` and the `num_boosts` values as lengths if you iterate through the associated lists.
 
 ### Sample game tick packet
 
@@ -170,8 +170,8 @@ class ExampleBot(BaseAgent):
         info = self.get_field_info()
         
         # Manually construct a list of all big boost pads
-        # info.boost_pads has a fixed size but info.num_boost is how many pads there actually are
-        count = info.num_boost
+        # info.boost_pads has a fixed size but info.num_boosts is how many pads there actually are
+        count = info.num_boosts
         big_pads = []
         for i, pad in enumerate(info.boost_pads):
             if i => count:
