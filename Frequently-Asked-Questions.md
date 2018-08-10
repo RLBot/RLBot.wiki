@@ -1,0 +1,42 @@
+**_Q: What is the value of in-game gravity, ball friction, max speeds, etc.?_**
+
+A: Please see [this page](https://github.com/RLBot/RLBot/wiki/Useful-Game-Values) and also this (perhaps dated) [video from Rocket Science](https://www.youtube.com/watch?v=9uh8-nBlufM)
+
+
+**_Q: Do I have to inject the DLL every time I run Rocket League?_**
+
+A: Yes.
+
+
+**_Q: What software do I need to make Rocket League bots?_**
+
+A: See the language specific setup guides at [www.rlbot.org](http://www.rlbot.org/)
+
+
+**_Q: Does RLBot run on Linux/macOS/[insert operating system here]?_**
+
+A: RLBot currently only works on Windows due to its use of Windows-specific functions. Anyone is welcome to expand it to work with other OSes.(edited)
+
+
+**_Q: Where can I start learning how to make bots?_**
+
+A: Start learning the Python programming language. Codecademy has a great course here: https://www.codecademy.com/learn/learn-python
+
+After learning Python, get started with the RLBot tutorial series here: https://www.reddit.com/r/RocketLeagueBots/wiki/botguidepart1(edited)
+
+
+**_Q: Can I use RLBot in online matches?_**
+
+A: No! RLBot blocks bots from going online, as we don't want to encourage crate farmers and such. Anyone trying to use RLBot with malicious intent will be banned from this Discord server.
+
+
+**_Q: My bot isn't working/I don't get any game data from RLBot/I'm getting errors._**
+
+A:
+Make sure that:
+- You have updated to the latest version of RLBot (python -m pip --upgrade rlbot)
+- You aren't accidentally exiting from the script (don't press any buttons in the command line)
+- You're using a command line tool (command prompt or Powershell) or the GUI provided with RLBot
+- Your antivirus software isn't interfering with RLBot (add the RLBot directory to your antivirus' exclusion list)
+- You're using a recent Python version (Python 3.6 or higher recommended) on Windows
+- If all else fails, reboot your computer
