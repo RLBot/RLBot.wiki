@@ -16,6 +16,9 @@ To get started take a look at [[Setup Instructions (current)]].
 - [Inverted Arial Car Control by Chip](https://samuelpmish.github.io/notes/RocketLeague/aerial_control_inverse/)
 - [Arial ball intercept/hit by Chip](https://samuelpmish.github.io/notes/RocketLeague/aerial_hit/)
 
+# Helpful Code Repositories
+- [Lobot by Chip](https://github.com/samuelpmish/Lobot)
+- [Tarehart's ball path prediction DLL based on Chip's work](https://github.com/tarehart/RLBot/tree/master/src/main/cpp/BallPrediction)
 # Misc. Useful Resources
 - [Field coordinates and other values](https://github.com/RLBot/RLBot/wiki/Useful-Game-Values)
 - [Item IDs](https://github.com/RLBot/RLBot/wiki/Item-IDs)
