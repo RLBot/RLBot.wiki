@@ -18,4 +18,4 @@ To get started take a look at [[Setup Instructions (current)]].
 
 # Misc. Useful Resources
 - [Field coordinates and other values](https://github.com/RLBot/RLBot/wiki/Useful-Game-Values)
-- [Item IDs] (https://github.com/RLBot/RLBot/wiki/Item-IDs)
+- [Item IDs](https://github.com/RLBot/RLBot/wiki/Item-IDs)
