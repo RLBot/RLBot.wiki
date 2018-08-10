@@ -17,7 +17,7 @@ Welcome to the RLBot wiki!
 - [Arial ball intercept/hit by @Chip](https://samuelpmish.github.io/notes/RocketLeague/aerial_hit/)
 
 # Misc. Useful Resources
-- [Field coordinates and other values](https://github.com/RLBot/RLBot/wiki/Useful-Game-Values)
+- [Field Coordinates and Other Values](https://github.com/RLBot/RLBot/wiki/Useful-Game-Values)
 - [Item IDs](https://github.com/RLBot/RLBot/wiki/Item-IDs)
 
 # Unofficial but Helpful Code Repositories
