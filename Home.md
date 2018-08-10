@@ -21,6 +21,6 @@ To get started take a look at [[Setup Instructions (current)]].
 - [Item IDs](https://github.com/RLBot/RLBot/wiki/Item-IDs)
 
 # Unofficial but Helpful Code Repositories
-- [Lobot by @Chip](https://github.com/samuelpmish/Lobot)
+- [Lobot by @Chip](https://github.com/samuelpmish/Lobot) 
 - [@Tarehart's ball path prediction DLL based on @Chip's work (Work in progress)](https://github.com/tarehart/RLBot/tree/master/src/main/cpp/BallPrediction)
-- [C# Rendering Example (see commit diff)](https://github.com/RLBot/RLBot/commit/968c349f025a9ffd33d9f5b78840484f5c3e59c7)
+- [C# Rendering Example (Specifically see changes in ExampleBot.cs and additional include TestBot.csproj)](https://github.com/RLBot/RLBot/commit/968c349f025a9ffd33d9f5b78840484f5c3e59c7)
