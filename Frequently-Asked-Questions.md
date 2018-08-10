@@ -15,7 +15,7 @@ A: See the language specific setup guides at [www.rlbot.org](http://www.rlbot.or
 
 **_Q: Does RLBot run on Linux/macOS/[insert operating system here]?_**
 
-A: RLBot currently only works on Windows due to its use of Windows-specific functions. Anyone is welcome to expand it to work with other OSes.(edited)
+A: RLBot currently only works on Windows due to its use of Windows-specific functions. Anyone is welcome to expand it to work with other OSes.
 
 
 **_Q: Where can I start learning how to make bots?_**
