@@ -75,3 +75,17 @@ participant_type_1 = rlbot
 participant_bot_skill_0 = 1.0
 participant_bot_skill_1 = 1.0
 ```
+
+# Cookbook
+
+# Other Game Modes
+
+## Training Mode
+You can run your bot in training mode, e.g. free play, aerial training, custom training, etc.
+
+1. Make sure your car is on blue mode (does it have the blue color scheme in the main menu?). If not, go to garage and choose "view blue car".
+1. Start the training mode of your choice. Go ahead and spawn in.
+1. Specify the following configuration in rlbot.cfg:
+   - `num_participants = 1`
+   - `participant_type_0 = party_member_bot`
+1. Run the framework. Your car should respawn and be under RLBot control.
