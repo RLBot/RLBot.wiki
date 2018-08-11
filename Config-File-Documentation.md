@@ -2,14 +2,14 @@
 This is the configuration that is loaded by the bots:
 [Example config](https://github.com/RLBot/RLBot/blob/master/rlbot.cfg)
 
-All possible values for the mutators and maps can be found [here](https://github.com/RLBot/RLBot/wiki/Match-Options-in-Config-File)
+All possible values for the mutators and maps can be found at https://github.com/RLBot/RLBot/wiki/Match-Options-in-Config-File
 
 # Known Issues
 - Currently, human players in the config file MUST be listed first, starting from index 0. See https://github.com/RLBot/RLBot/issues/175
 
 
 # Sections
-- RLbot Configuration:  Contains miscellaneous overall configurations
+- RLBot Configuration:  Contains miscellaneous overall configurations
 - Team Configuration:  Configurations at the team level
 - Match Configuration:  Configurations for a specific match
 - Mutator Configuration:  Mutators for a specific match
@@ -27,26 +27,26 @@ NOTE:  None of these take an effect currently
 
 ## Match Configuration
 - num_participants: The total number of cars that will be spawned into the match.
-- game_mode: Possible values are
-  - Soccer
-- game_map: Possible values are
-  - Mannfield
+- game_mode: 'Soccer', 'Hoops', 'Dropshot', 'Hockey', 'Rumble'
+- game_map, e.g. "Mannfield". [All possible values](https://github.com/RLBot/RLBot/blob/master/src/main/python/rlbot/parsing/match_settings_config_parser.py#L40-L78)
 
 ## Mutator Configuration
-- Match Length: Changes the length of the match default is 5 minutes
-- Max Score: Changes the number of goals needed to win, 0 for unlimited (Currently disabled)
-- Game Speed: 'Default', 'Slo-Mo' or 'Time Warp'  (currently disabled)
-- Ball Max Speed: Sets max speed of the ball.  (currently disabled)
+All of these default to the "normal" value (the first in the list) if you don't specify them.
+
+- Match Length: Changes the length of the match. '5 minutes', '10 minutes', '20 minutes', 'Unlimited'
+- Max Score: Changes the number of goals needed to win. 'Unlimited', '1 Goal', '3 Goals', '5 Goals'
+- Game Speed: 'Default', 'Slo-Mo', 'Time Warp'
+- Ball Max Speed: 'Default', 'Slow', 'Fast', 'Super Fast'
 - Ball Type: 'Default', 'Cube', 'Puck' or 'Basketball'
 - Ball Weight: 'Default', 'Super Light', 'Light' or 'Heavy'
-- Ball Size: (currently disabled)
-- Ball Bounciness: (currently disabled)
+- Ball Size: 'Default', 'Small', 'Large', 'Gigantic'
+- Ball Bounciness: 'Default', 'Low', 'High', 'Super High'
 - Boost Amount: 'Default', 'Unlimited', 'Recharge (Slow)', 'Recharge (Fast)' or 'No Boost'
-- Rumble: (currently disabled) 'None', 'Default', 'Slow', 'Civilized', 'Desctuction Derby' or 'Spring Loaded'
-- Boost Strength: (currently disabled)
+- Rumble: 'None', 'Default', 'Slow', 'Civilized', 'Desctuction Derby' or 'Spring Loaded'
+- Boost Strength: '1x', '1.5x', '2x', '10x'
 - Gravity: 'Default', 'Low', 'High' or 'Super High'
 - Demolish: 'Default', 'Disabled', 'Friendly Fire', 'On Contact' or 'On Contact (FF)'
-- Respawn Time: (currently disabled)
+- Respawn Time: '3 seconds', '2 seconds', '1 second', 'Disable Goal Reset'
 
 ## Participant Configuration
 - participant_config_NUMBER:  The path to a participant configuration
