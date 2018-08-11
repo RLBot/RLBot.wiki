@@ -3,11 +3,6 @@
 A: Please see [this page](https://github.com/RLBot/RLBot/wiki/Useful-Game-Values) and also this (perhaps dated) [video from Rocket Science](https://www.youtube.com/watch?v=9uh8-nBlufM)
 
 
-**_Q: Do I have to inject the DLL every time I run Rocket League?_**
-
-A: Yes.
-
-
 **_Q: What software do I need to make Rocket League bots?_**
 
 A: See the language specific setup guides at [www.rlbot.org](http://www.rlbot.org/)
