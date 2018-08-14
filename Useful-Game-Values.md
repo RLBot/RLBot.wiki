@@ -59,6 +59,12 @@ The coordinates of the 34 boost pads (in the order that RLBot uses):
 
 Note: the pads with a z-component of 73.0 are the full-boost pads.
 
+### Kickoff Spawn Locations
+Mirror the coordinates to get all 10 possible:
+* front corner: (2048, 2560)
+* back corner: (256, 3840)
+* back center: (0, 4608)
+
 ### Elevation of Objects at Rest
 * Ball: 92.75 (its radius)
 * Octane: 16.5
