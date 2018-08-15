@@ -12,9 +12,9 @@ Welcome to the RLBot wiki!
 - [Ball Physics by @Chip](https://samuelpmish.github.io/notes/RocketLeague/ball_bouncing/)
 - [Ball Collision by @Chip](https://samuelpmish.github.io/notes/RocketLeague/field_geometry/)
 - [Ground Car Control by @Chip](https://samuelpmish.github.io/notes/RocketLeague/ground_control/)
-- [Arial Car Control by @Chip](https://samuelpmish.github.io/notes/RocketLeague/aerial_control/)
+- [Aerial Car Control by @Chip](https://samuelpmish.github.io/notes/RocketLeague/aerial_control/)
 - [Inverted Arial Car Control by @Chip](https://samuelpmish.github.io/notes/RocketLeague/aerial_control_inverse/)
-- [Arial ball intercept/hit by @Chip](https://samuelpmish.github.io/notes/RocketLeague/aerial_hit/)
+- [Aerial ball intercept/hit by @Chip](https://samuelpmish.github.io/notes/RocketLeague/aerial_hit/)
 
 # Misc. Useful Resources
 - [Field Coordinates and Other Values](https://github.com/RLBot/RLBot/wiki/Useful-Game-Values)
