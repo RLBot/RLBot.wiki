@@ -73,4 +73,5 @@ You can skip this step if you're confident.
 
 ### Pushing the update
 
-Open a terminal in the root directory and run `gradlew.bat bintrayUpload`.
+1. Open a terminal in the root directory and run `gradlew.bat bintrayUpload`.
+1. Visit https://bintray.com/rlbotofficial/RLBotMaven/rlbot-framework, log in, and click the "Publish" link.
