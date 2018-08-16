@@ -1,4 +1,4 @@
-The RLBot framework has a presence in several package repositories, e.g. [PyPI](https://pypi.org/project/rlbot/) for python, jcenter for Java, and NuGet for .NET. Publishing to these repositories helps create a seamless experience for bot makers.
+The RLBot framework has a presence in several package repositories, e.g. [PyPI](https://pypi.org/project/rlbot/) for python, [bintray](https://bintray.com/rlbotofficial/RLBotMaven/rlbot-framework) for Java, and NuGet for .NET. Publishing to these repositories helps create a seamless experience for bot makers.
 
 ## Publishing Python to PyPI
 
@@ -45,3 +45,32 @@ You can skip this step if you're confident.
 ### Pushing the update
 
 Open a terminal in the root directory and run `gradlew.bat publishToPyPI`.
+
+## Publishing Java to bintray
+
+### First time setup
+
+1. First, set up the prerequisites for running gradle:
+   1. Make sure you've installed the Java 8 JDK or newer. Here's the [Java 10 JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk10-downloads-4416644.html).
+   1. Make sure you've [set the JAVA_HOME environment variable](https://javatutorial.net/set-java-home-windows-10).
+2. Next, create a local.properties file in the root directory of RLBot. The entire contents of the file will be just `bintray.apikey=****`. To get the API key:
+   1. Go to https://bintray.com/
+   1. Sign in with Google. Use the RLBotOfficial Google account.
+   1. Visit https://bintray.com/profile/edit/organizations, click "API Key", and click "Show".
+
+### Preparing the metadata
+
+Metadata for the package is specified in https://github.com/RLBot/RLBot/blob/master/build.gradle. Most importantly, you need to increment the version number. Look for `project.setVersion('...')`. The version should be 1 higher than what is shown at https://bintray.com/rlbotofficial/RLBotMaven/rlbot-framework.
+
+### Testing the update
+
+You can skip this step if you're confident.
+
+1. Open a terminal in the root directory and run `gradlew.bat publishToMavenLocal`.
+1. Go look at the files in `~\.m2\repository\org\rlbot\commons\framework`.
+1. Verify that this version of rlbot works using a dummy project pointed at the `mavenLocal()` repository.
+
+
+### Pushing the update
+
+Open a terminal in the root directory and run `gradlew.bat bintrayUpload`.
