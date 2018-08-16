@@ -1,14 +1,14 @@
-The RLBot framework has a presence in several package repositories, e.g. [PyPI](https://pypi.org/project/rlbot/) for python, [bintray](https://bintray.com/rlbotofficial/RLBotMaven/rlbot-framework) for Java, and NuGet for .NET. Publishing to these repositories helps create a seamless experience for bot makers.
+The RLBot framework has a presence in several package repositories, e.g. [PyPI](https://pypi.org/project/rlbot/) for Python, [bintray](https://bintray.com/rlbotofficial/RLBotMaven/rlbot-framework) for Java, and [NuGet](https://www.nuget.org/packages/RLBot.Framework/) for .NET. Publishing to these repositories helps create a seamless experience for bot makers.
 
 ## Publishing Python to PyPI
 
-This is the most important one, because it affects all bot makers regardless of their language of choice. This includes changes to the dlls, the GUI, and all python framework code. When you push a change to PyPI, everybody will get it ***automatically*** the next time they run one of their .bat files, so it's important that your changes not break any bot code or config files that were previously working.
+This is the most important one, because it affects all bot makers regardless of their language of choice. This includes changes to the DLLs, the GUI, and all Python framework code. When you push a change to PyPI, everybody will get it ***automatically*** the next time they run one of their .bat files, so it's important that your changes not break any bot code or config files that were previously working.
 
 Publishing PyPI is done with the `publishToPyPI` gradle task.
 
 ### First time setup
 
-1. First, set up the prerequisites for running gradle:
+1. First, set up the prerequisites for running Gradle:
    1. Make sure you've installed the Java 8 JDK or newer. Here's the [Java 10 JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk10-downloads-4416644.html).
    1. Make sure you've [set the JAVA_HOME environment variable](https://javatutorial.net/set-java-home-windows-10).
 2. Next, create a .pypirc file in your home directory. You'll need the password. See the sample file below. You can also read [the documentation](https://docs.python.org/3.6/distutils/packageindex.html#pypirc).
@@ -50,7 +50,7 @@ Open a terminal in the root directory and run `gradlew.bat publishToPyPI`.
 
 ### First time setup
 
-1. First, set up the prerequisites for running gradle:
+1. First, set up the prerequisites for running Gradle:
    1. Make sure you've installed the Java 8 JDK or newer. Here's the [Java 10 JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk10-downloads-4416644.html).
    1. Make sure you've [set the JAVA_HOME environment variable](https://javatutorial.net/set-java-home-windows-10).
 2. Next, create a local.properties file in the root directory of RLBot. The entire contents of the file will be just `bintray.apikey=****`. To get the API key:
