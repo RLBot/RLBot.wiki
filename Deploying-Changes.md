@@ -51,7 +51,7 @@ Open a terminal in the root directory and run `gradlew.bat publishToPyPI`.
 ### First time setup
 
 1. First, set up the prerequisites for running Gradle:
-   1. Make sure you've installed the Java 8 JDK or newer. Here's the [Java 10 JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk10-downloads-4416644.html).
+   1. Make sure you've installed the [Java 8 JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). Please use Java 8 here rather than something newer; I believe it's better for compatibility.
    1. Make sure you've [set the JAVA_HOME environment variable](https://javatutorial.net/set-java-home-windows-10).
 2. Next, create a local.properties file in the root directory of RLBot. The entire contents of the file will be just `bintray.apikey=****`. To get the API key:
    1. Go to https://bintray.com/
