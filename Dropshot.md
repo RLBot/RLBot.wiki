@@ -21,6 +21,21 @@ The current state of the tiles are provided by the GameTickPacket as `packet.dro
 
 The tiles will be sorted the same way in FieldInfo and GameTickPacket so indices match.
 
+### Tile Locations
+To access the 'x' location of tile 0 in python, write: `self.get_field_info().goals[0].location.x`
+To access the health of tile 0 in python, write: `game.dropshot_tiles[0].tile_state`
+
+The tiles are hexagonal in shape. The distance between centres is 768 uu (except for the middle of the map which has half tiles separated by a neutral 256 uu wide strip. The image below shows the relative dimensions of a dropshot tile, with (x,y,z).
+
+![Your average dropshot tile](https://i.imgur.com/NXDWgCf.png)
+
+The tiles are layed out in rows of 7,8,9,10,11,12,13 |middle| 13,12,11,10,9,8,7. Where tile 0 is in the blue corner (back left if you are on blue team) and tile 139 is in an orange corner (back left if you are on the orange team).
+
+The location of the tiles is shown in the table below (to 3 significant figures).
+![Coordinates of dropshot tiles](https://i.imgur.com/x0OkY5c.png)
+
+Note that the tiles on the boundaries are not complete - the rounded base of the walls overlaps the tiles to varying degrees (approximately 30-40% of the tile is overlapped, and the tile centrepoints are always visible). 
+
 ### Ball
 The ball has three phases: normal, charged, super charged. RLBot does not currently provide a way to find out which phase the ball is in. We also don't know what conditions cause the ball to enter the next phase.
 
