@@ -2,7 +2,7 @@ As of August 19. 2018 the RLBot framework officially supports Dropshot with acce
 
 ### Floor Tiles
 There are 140 tiles in total.
-Locations and owning team can be found in the agent's FieldInfo as GoalInfo objects. In python `self.get_field_info().goal_infos` will be a list of the floor tiles with following attributes:
+Locations and owning team can be found in the agent's FieldInfo as GoalInfo objects. In Python `self.get_field_info().goal_infos` will be a list of the floor tiles with following attributes:
 
 ```
 table GoalInfo {
@@ -22,7 +22,7 @@ The current state of the tiles are provided by the GameTickPacket as `packet.dro
 The tiles will be sorted the same way in FieldInfo and GameTickPacket so indices match.
 
 ### Ball
-The ball has three phases: normal, charged, super charged. RLBot does currently not provide a way to tell what phase the ball is in. We also don't know what conditions causes the ball to enter the next phase.
+The ball has three phases: normal, charged, super charged. RLBot does not currently provide a way to find out which phase the ball is in. We also don't know what conditions cause the ball to enter the next phase.
 
 You can tell which team last hit the ball by checking the `packet.game_ball.latest_touch` object. See [Input and output](https://github.com/RLBot/RLBotPythonExample/wiki/Input-and-Output-Data) for more.
 
@@ -43,8 +43,8 @@ In Dropshot you regenerate boost at a rate of 10 boost/sec. However, you do not 
 # Unknown
 Here is a list of things we don't know yet. Feel free to help us out and update this page.
 
-- Ball Phases - What Phase is the ball in?
-- Ball Phases - What causes the ball to enter the next phase?
+- Ball phases - What phase is the ball in?
+- Ball phases - What causes the ball to enter the next phase?
 - Tile sizes - How big are they?
 - Damage - How hard does the ball need to hit the tiles to actually damage them?
 - Kickoff ball start velocity - Can be read from packet when kickoff happens, but could be good to know
