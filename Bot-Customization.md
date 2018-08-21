@@ -58,7 +58,7 @@ Item IDs can be found [here](https://github.com/RLBot/RLBot/wiki/Item-IDs).
 
 ![](https://imgur.com/ViODRT3.png)
 
-`custom_color_id` is the accents (decal):
+`custom_color_id` is the secondary color, also called accent. These are identical for both teams:
 
 ![](https://imgur.com/RNRFuXR.png)
 
