@@ -34,9 +34,9 @@ The location of the tiles is shown in the table below (to 3 significant figures)
 Note that the tiles on the boundaries are not complete - the rounded base of the walls overlaps the tiles to varying degrees (approximately 30-40% of the tile is overlapped, and the tile centrepoints are always visible). 
 
 ## Ball
-The ball has three phases: normal, charged, super charged. RLBot does not currently provide a way to find out which phase the ball is in (but it might in the future). We also don't know what conditions cause the ball to enter the next phase. However, we believe it gains charge as it is hit by cars. When a car exerts a force on the ball, the ball charges up equal to the magnitude of the force. The ball enters the next phase when it reaches a certain threshold:
-* Charged: about 2,000-3,000
-* Super Charged: about 10,000-12,000
+The ball has three phases: normal, charged, super charged. RLBot does not currently provide a way to find out which phase the ball is in (but it might in the future). We also don't know what conditions cause the ball to enter the next phase. However, we believe it gains charge (energy) as it is hit by cars. When a car exerts a force on the ball, the ball charges up equal to the magnitude of the force. The ball enters the next phase when it reaches a certain threshold:
+* Charged: about 3,000-4,000 energy
+* Super Charged: about 10,000-12,000 energy
 
 The ball's charge is reset, whenever it hits a floor tile owned by the opponent of whomever last touched it.
 
