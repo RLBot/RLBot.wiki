@@ -29,9 +29,9 @@ username=RLBotOfficial
 password=****
 ```
 
-### Preparing the metadata
+### Updating the version and release notes
 
-Metadata for the package is specified in https://github.com/RLBot/RLBot/blob/master/src/main/python/setup.py. Most importantly, you need to increment the version number. It should be one higher than the version shown at https://pypi.org/project/rlbot/.
+Version and release notes are specified in https://github.com/RLBot/RLBot/blob/master/src/main/python/rlbot/version.py. The version number should be one higher than the version shown at https://pypi.org/project/rlbot/. When adding release notes, you can keep the old ones and just add a new entry keyed by the appropriate version number.
 
 ### Testing the update
 
