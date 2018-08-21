@@ -1,8 +1,8 @@
 Rocket League is made in Unreal Engine, which means any dimensions will be in unreal units (uu).
 
-**WARNING: Values based on old data format.** Note that in the current format, the X axis is backwards from what you see here (i.e. it's not the normal cartesian layout)
-
 ### Basic Dimensions
+**WARNING:** Note that, the X axis is left and it is not the normal cartesian layout.
+
 Rocket League uses a coordinate system (X,Y,Z), where Z is upwards. Note also that **negative Y is towards Blue's goal (team 0)**.
 
 * Floor: 0
@@ -12,6 +12,8 @@ Rocket League uses a coordinate system (X,Y,Z), where Z is upwards. Note also th
 * Ceiling: 2044
 * Goal height: 642.775
 * Goal center-to-post: 892.755
+
+<img src="https://imgur.com/hrHKLnh.png" width="400" />
 
 ### Full Boost Coordinates
 The center of the field is (0, 0) so mirror these coordinates to get all 6:
