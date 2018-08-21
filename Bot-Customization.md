@@ -47,21 +47,19 @@ trails_id = 0
 goal_explosion_id = 1971
 ```
 
-## Colors
-
-**NOTE:** The following images are outdated but everything here is still correct.
-
-`team_color_id` follows these colors for blue (team 0) with top left color being index 0 increasing as you go right:
-
-![](https://i.imgur.com/HM2Jhi8.png)
-
-Same applies to orange (team 1) colors:
-
-![](https://i.imgur.com/aRBNqLZ.png)
-
-`custom_color_id` is the accents:
-
-![](https://i.imgur.com/FDIxNrC.png)
-
 ## Item IDs
 Item IDs can be found [here](https://github.com/RLBot/RLBot/wiki/Item-IDs).
+
+## Colors
+
+`team_color_id` are the primary color of the car. The top left color is index 0 increasing as you go right:
+
+![](https://imgur.com/tBPEIiz.png)
+
+![](https://imgur.com/ViODRT3.png)
+
+`custom_color_id` is the accents (decal):
+
+![](https://imgur.com/RNRFuXR.png)
+
+Paints can be found under item ids.
