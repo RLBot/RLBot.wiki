@@ -43,15 +43,29 @@ The ball's charge is reset, whenever it damages a floor tile owned by the oppone
 You can tell which team last hit the ball by checking the `packet.game_ball.latest_touch` object. See [Input and output](https://github.com/RLBot/RLBotPythonExample/wiki/Input-and-Output-Data) for more.
 
 ## Spawning
-Spawn locations seem to be the same as soccer (note: untested). In soccer the spawn locations are:
+You always spawn with 100 boost.
 
-- front corner: (2048, 2560)
-- back corner: (256, 3840)
-- back center: (0, 4608)
+Kickoff spawn locations are similar to soccer spawn locations, but not identical. In dropshot kickoff spawn locations are:
 
-Mirror the coordinates to get all 10 possible.
+Right corner:
+* Blue: loc: (-1867, -2379), yaw: 0.25 pi
+* Orange: loc: (1867, 2379), yaw: -0.75 pi
 
-You always spawn with 100 boost
+Left corner:
+* Blue: loc: (1867, -2379), yaw: 0.75 pi
+* Orange: loc: (-1867, 2379), yaw: -0.25 pi
+
+Back right:
+* Blue: loc: (-256.0, -3576), yaw: 0.5 pi
+* Orange: loc: (256.0, 3576), yaw: -0.5 pi
+
+Back left:
+* Blue: loc: (256.0, -3576), yaw: 0.5 pi
+* Orange: loc: (-256.0, 3576), yaw: -0.5 pi
+
+Far back center:
+* Blue: loc: (0.0, -4088), yaw: 0.5 pi
+* Orange: loc: (0.0, 4088), yaw: -0.5 pi
 
 ## Boost regeneration
 In Dropshot you regenerate boost at a rate of about 10 boost/sec. However, you do not regen boost while holding down the boost button. When you release the button, there is a delay of about 1 second before you start gaining boost again.
