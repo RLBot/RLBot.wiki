@@ -1,5 +1,11 @@
 As of August 19. 2018 the RLBot framework officially supports Dropshot with access to locations and states of floor tiles. This page contains information and useful values related to the Dropshot game mode.
 
+To make RLBot start a dropshot game you have to set the following values in `rlbot.cfg`:
+```
+game_mode = Dropshot
+game_map = DropShot_Core707
+```
+
 ## Tiles
 There are 140 tiles in total.
 Locations and owning team can be found in the agent's FieldInfo as GoalInfo objects. In Python `self.get_field_info().goals` will be a list of the floor tiles with following attributes:
