@@ -16,5 +16,5 @@ We have a feature that lets you set exact positions, velocities, etc. for the ba
 - Build wacky physics rules to change the game, e.g. making the ball bounce off invisible walls, accelerate in a certain direction, etc
 
 ## Language-specific documentation
-- Python
-- Java
+- [Python](https://github.com/RLBot/RLBotPythonExample/wiki/Manipulating-Game-State)
+- [Java](https://github.com/RLBot/RLBotJavaExample/wiki/Manipulating-Game-State)
