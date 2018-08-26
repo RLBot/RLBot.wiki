@@ -19,7 +19,7 @@ table GoalInfo {
 ```
 Example: To access the location of tile 0 in Python, write: `self.get_field_info().goals[0].location`
 
-To access the state of tile 0 in Python, write: `game.dropshot_tiles[0].tile_state`. This is an integer which corresponds to:
+To access the state of tile 0 in Python, write: `packet.dropshot_tiles[0].tile_state`. This is an integer which corresponds to:
 
 - 0: Unknown
 - 1: Filled
