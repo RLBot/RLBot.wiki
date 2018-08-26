@@ -1,6 +1,6 @@
 Rocket League is made in Unreal Engine, which means any dimensions will be in unreal units (uu).
 
-### Basic Dimensions
+## Basic Dimensions
 **WARNING:** Note that, the X axis is left and it is not the normal cartesian layout.
 
 Rocket League uses a coordinate system (X,Y,Z), where Z is upwards. Note also that **negative Y is towards Blue's goal (team 0)**.
@@ -15,14 +15,8 @@ Rocket League uses a coordinate system (X,Y,Z), where Z is upwards. Note also th
 
 <img src="https://imgur.com/hrHKLnh.png" width="400" />
 
-### Full Boost Coordinates
-The center of the field is (0, 0) so mirror these coordinates to get all 6:
-* Midfield: (3584, 0)
-* Corner: (3072, 4096)
-
-### Boost Pad Locations
+## Boost Pads
 The coordinates of the 34 boost pads (in the order that RLBot uses):
-
 
 <img src="https://i.imgur.com/HGuoLyt.png" width="315" />
 
@@ -63,9 +57,16 @@ The coordinates of the 34 boost pads (in the order that RLBot uses):
 [    0.0,  4240.0, 70.0] (33)
 ```
 
-Note: the pads with a z-component of 73.0 are the full-boost pads.
+### Full-boost pads
+The pads with a z-component of 73.0 are the full-boost pads. Mirror these coordinates to get all 6:
+* Midfield: (3584, 0)
+* Corner: (3072, 4096)
 
-### Kickoff Spawn Locations
+### Boost pad refreshing
+* A small pad takes 4 seconds to refresh.
+* A full-boost pad takes 10 seconds to refresh.
+
+## Kickoff Spawn Locations
 Right corner:
 * Blue: loc: (-1952, -2464), yaw: 0.25 pi
 * Orange: loc: (1952, 2464), yaw: -0.75 pi
@@ -86,16 +87,16 @@ Far back center:
 * Blue: loc: (0.0, -4608), yaw: 0.5 pi
 * Orange: loc: (0.0, 4608), yaw: -0.5 pi
 
-### Elevation of Objects at Rest
+## Elevation of Objects at Rest
 * Ball: 92.75 (its radius)
 * Octane: 16.5
 
-### Physics
+## Physics
 
 * Gravity: 650 uu/s^2
 * Max car speed: 2300 uu/s
 * Regular speed, no boost: 1400 uu/s
 * Ball coefficient of restitution: 60% (it loses 40% of the component of its velocity that's toward the surface)
 
-### GooseFairy's Notes
+## GooseFairy's Notes
 https://docs.google.com/document/d/1SSRUvqkssi-DU4xKlckahS_Njlc64zZez0jbIhpG3l4/edit
