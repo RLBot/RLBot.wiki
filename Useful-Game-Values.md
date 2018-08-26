@@ -24,7 +24,7 @@ The center of the field is (0, 0) so mirror these coordinates to get all 6:
 The coordinates of the 34 boost pads (in the order that RLBot uses):
 
 
-<img src="https://i.imgur.com/HGuoLyt.png" />
+<img src="https://i.imgur.com/HGuoLyt.png" width="315" />
 
 ```
 [    0.0, -4240.0, 70.0] (0)
