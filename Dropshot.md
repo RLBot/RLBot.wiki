@@ -30,7 +30,7 @@ The tiles will be sorted the same way in FieldInfo and GameTickPacket so indices
 
 The tiles are hexagonal in shape. The distance between centres is 768 uu (except for the middle of the map which has half tiles separated by a neutral 256 uu wide strip. The image below shows the relative dimensions of a dropshot tile, with (x,y,z).
 
-<img src="https://i.imgur.com/NXDWgCf.png" alt="Your average dropshot tile" width="420" />
+<img src="https://imgur.com/PPfM7tW.png" alt="A dropshot tile's dimensions" />
 
 The tiles are layed out in rows of 7,8,9,10,11,12,13 |middle| 13,12,11,10,9,8,7. Where tile 0 is in the blue corner (back left if you are on blue team) and tile 139 is in an orange corner (back left if you are on the orange team).
 
