@@ -87,7 +87,7 @@ The coordinates of the 34 boost pads (in the order that RLBot uses):
 ## Elevation of Objects at Rest
 * Ball: 92.75 (its radius)
 * Octane: 16.5
-* Merc: 19.16
+* Merc: 17.01
 
 ## Physics
 
