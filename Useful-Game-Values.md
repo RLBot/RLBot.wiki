@@ -16,6 +16,19 @@ Rocket League uses a coordinate system (X,Y,Z), where Z is upwards. Note also th
 <img src="https://imgur.com/hrHKLnh.png" width="400" />
 
 ## Boost Pads
+Small boost pads:
+* 28 in total.
+* Gives 12 boost.
+* Takes 4 seconds to refresh.
+
+Big boost pads:
+* 6 in total.
+* Gives 100 boost.
+* Takes 10 seconds to refresh.
+* The pads with a z-component of 73.0 are the big pads. Mirror these coordinates to get all 6:
+  * Midfield: (3584, 0)
+  * Corner: (3072, 4096)
+
 The coordinates of the 34 boost pads (in the order that RLBot uses):
 
 <img src="https://i.imgur.com/HGuoLyt.png" width="315" />
@@ -56,15 +69,6 @@ The coordinates of the 34 boost pads (in the order that RLBot uses):
 [ 1792.0,  4184.0, 70.0] (32)
 [    0.0,  4240.0, 70.0] (33)
 ```
-
-### Full-boost pads
-The pads with a z-component of 73.0 are the full-boost pads. Mirror these coordinates to get all 6:
-* Midfield: (3584, 0)
-* Corner: (3072, 4096)
-
-### Boost pad refreshing
-* A small pad takes 4 seconds to refresh.
-* A full-boost pad takes 10 seconds to refresh.
 
 ## Kickoff Spawn Locations
 Right corner:
