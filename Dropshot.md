@@ -53,25 +53,13 @@ You always spawn with 100 boost.
 
 Kickoff spawn locations are similar to soccer spawn locations, but not identical. In dropshot kickoff spawn locations are:
 
-Right corner:
-* Blue: loc: (-1867, -2379), yaw: 0.25 pi
-* Orange: loc: (1867, 2379), yaw: -0.75 pi
-
-Left corner:
-* Blue: loc: (1867, -2379), yaw: 0.75 pi
-* Orange: loc: (-1867, 2379), yaw: -0.25 pi
-
-Back right:
-* Blue: loc: (-256.0, -3576), yaw: 0.5 pi
-* Orange: loc: (256.0, 3576), yaw: -0.5 pi
-
-Back left:
-* Blue: loc: (256.0, -3576), yaw: 0.5 pi
-* Orange: loc: (-256.0, 3576), yaw: -0.5 pi
-
-Far back center:
-* Blue: loc: (0.0, -4088), yaw: 0.5 pi
-* Orange: loc: (0.0, 4088), yaw: -0.5 pi
+|                 | Blue                              | Orange                            |
+|-----------------|-----------------------------------|-----------------------------------|
+| Right corner    | loc: (-1867, -2379), yaw: 0.25 pi | loc: (1867, 2379), yaw: -0.75 pi  |
+| Left corner     | loc: (1867, -2379), yaw: 0.75 pi  | loc: (-1867, 2379), yaw: -0.25 pi |
+| Back right      | loc: (-256.0, -3576), yaw: 0.5 pi | loc: (256.0, 3576), yaw: -0.5 pi  |
+| Back left       | loc: (256.0, -3576), yaw: 0.5 pi  | loc: (-256.0, 3576), yaw: -0.5 pi |
+| Far back center | loc: (0.0, -4088), yaw: 0.5 pi    | (0.0, 4088), yaw: -0.5 pi         |
 
 ## Boost regeneration
 In Dropshot you regenerate boost at a rate of about 10 boost/sec. However, you do not regen boost while holding down the boost button. When you release the button, there is a delay of about 1 second before you start gaining boost again.
