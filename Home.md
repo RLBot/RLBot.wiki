@@ -18,6 +18,7 @@ Welcome to the RLBot wiki!
 
 # Misc. Useful Resources
 - [Field Coordinates and Other Values](https://github.com/RLBot/RLBot/wiki/Useful-Game-Values)
+- [Dropshot and Related Values](https://github.com/RLBot/RLBot/wiki/Dropshot)
 - [Item IDs](https://github.com/RLBot/RLBot/wiki/Item-IDs)
 
 # Unofficial but Helpful Code Repositories
