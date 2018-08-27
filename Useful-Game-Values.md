@@ -71,25 +71,13 @@ The coordinates of the 34 boost pads (in the order that RLBot uses):
 ```
 
 ## Kickoff Spawn Locations
-Right corner:
-* Blue: loc: (-1952, -2464), yaw: 0.25 pi
-* Orange: loc: (1952, 2464), yaw: -0.75 pi
-
-Left corner:
-* Blue: loc: (1952, -2464), yaw: 0.75 pi
-* Orange: loc: (-1952, 2464), yaw: -0.25 pi
-
-Back right:
-* Blue: loc: (-256.0, -3840), yaw: 0.5 pi
-* Orange: loc: (256.0, 3840), yaw: -0.5 pi
-
-Back left:
-* Blue: loc: (256.0, -3840), yaw: 0.5 pi
-* Orange: loc: (-256.0, 3840), yaw: -0.5 pi
-
-Far back center:
-* Blue: loc: (0.0, -4608), yaw: 0.5 pi
-* Orange: loc: (0.0, 4608), yaw: -0.5 pi
+|                 | Blue                              | Orange                            |
+|-----------------|-----------------------------------|-----------------------------------|
+| Right corner    | loc: (-1952, -2464), yaw: 0.25 pi | loc: (1952, 2464), yaw: -0.75 pi  |
+| Left corner     | loc: (1952, -2464), yaw: 0.75 pi  | loc: (-1952, 2464), yaw: -0.25 pi |
+| Back right      | loc: (-256.0, -3840), yaw: 0.5 pi | loc: (256.0, 3840), yaw: -0.5 pi  |
+| Back left       | loc: (256.0, -3840), yaw: 0.5 pi  | loc: (-256.0, 3840), yaw: -0.5 pi |
+| Far back center | loc: (0.0, -4608), yaw: 0.5 pi    | loc: (0.0, 4608), yaw: -0.5 pi    |
 
 ## Elevation of Objects at Rest
 * Ball: 92.75 (its radius)
