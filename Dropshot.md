@@ -59,7 +59,7 @@ Kickoff spawn locations are similar to soccer spawn locations, but not identical
 | Left corner     | loc: (1867, -2379), yaw: 0.75 pi  | loc: (-1867, 2379), yaw: -0.25 pi |
 | Back right      | loc: (-256.0, -3576), yaw: 0.5 pi | loc: (256.0, 3576), yaw: -0.5 pi  |
 | Back left       | loc: (256.0, -3576), yaw: 0.5 pi  | loc: (-256.0, 3576), yaw: -0.5 pi |
-| Far back center | loc: (0.0, -4088), yaw: 0.5 pi    | (0.0, 4088), yaw: -0.5 pi         |
+| Far back center | loc: (0.0, -4088), yaw: 0.5 pi    | loc: (0.0, 4088), yaw: -0.5 pi         |
 
 | Demolished      | Blue                              | Orange                            |
 |-----------------|-----------------------------------|-----------------------------------|
