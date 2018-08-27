@@ -28,7 +28,7 @@ To access the state of tile 0 in Python, write: `packet.dropshot_tiles[0].tile_s
 
 The tiles will be sorted the same way in FieldInfo and GameTickPacket so indices match.
 
-The tiles are hexagonal in shape. The distance between centres is 768 uu (except for the middle of the map which has half tiles separated by a neutral 256 uu wide strip. The image below shows the relative dimensions of a dropshot tile, with (x,y,z).
+The tiles are hexagonal in shape. The distance between centres is 664 uu (except for the middle of the map which has half tiles separated by a neutral 256 uu wide strip. The image below shows the relative dimensions of a dropshot tile, with (x,y,z).
 
 <img src="https://imgur.com/PPfM7tW.png" alt="A dropshot tile's dimensions" />
 
