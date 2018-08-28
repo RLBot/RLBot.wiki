@@ -44,7 +44,7 @@ The ball has three phases: normal, charged, super charged. RLBot does not curren
 * Charged: about 3,000-4,000 energy
 * Super Charged: about 10,000-12,000 energy
 
-The ball's charge is reset, whenever it damages a floor tile owned by the opponent of whoever last touched the ball. To make damage it must hit the tile with a certain Z velocity (not found yet).
+The ball's charge is reset, whenever it damages a floor tile owned by the opponent of whoever last touched the ball. To make damage the ball must hit the tile with a velocity of 250 uu/s perpendicular to the surface of contact. The side of a tile can only be hit if there's an open tile next to it, so usually the ball will hit the top of the tiles, and in those cases only the Z velocity matters, and must be 250 uu/s or more to make damage.
 
 You can tell which team last hit the ball by checking the `packet.game_ball.latest_touch` object. See [Input and output](https://github.com/RLBot/RLBotPythonExample/wiki/Input-and-Output-Data) for more.
 
@@ -72,7 +72,5 @@ In Dropshot you regenerate boost at a rate of about 10 boost/sec. However, you d
 # Unknown values
 Here is a list of things we don't know yet. Feel free to help us out and update this page.
 
-- Ball phases - What phase is the ball in?
 - Ball phases - Exactly how much force is required for the ball to enter new phases?
-- Damage - How hard does the ball need to hit the tiles to actually damage them?
 - Kickoff ball start velocity - Can be read from packet when kickoff happens, but could be good to know
