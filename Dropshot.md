@@ -40,11 +40,17 @@ The location of the tiles is shown in the table below (to 3 significant figures)
 Note that the tiles on the boundaries are not complete - the rounded base of the walls overlaps the tiles to varying degrees (approximately 30-40% of the tile is overlapped, and the tile centrepoints are always visible). 
 
 ## Ball
-The ball has three phases: normal, charged, super charged. RLBot does not currently provide a way to find out which phase the ball is in (but it might in the future). We also don't know what conditions cause the ball to enter the next phase. However, we believe it gains charge (energy) as it is hit by cars. When a car exerts a force on the ball, the ball charges up equal to the magnitude of the force. The ball enters the next phase when it reaches a certain threshold:
-* Charged: about 3,000-4,000 energy
-* Super Charged: about 10,000-12,000 energy
+All variable names written below are extracted from the real game, for the variable in the framework please check [Input and output](https://github.com/RLBot/RLBotPythonExample/wiki/Input-and-Output-Data)
 
-The ball's charge is reset, whenever it damages a floor tile owned by the opponent of whoever last touched the ball. To make damage the ball must hit the tile with a velocity of 250 uu/s or more perpendicular to the surface of contact. The side of a tile can only be hit if there's an open tile next to it, so usually the ball will hit the top of the tiles, and in those cases only the Z velocity matters, and must be 250 uu/s or more to make damage.
+The ball has three phases: normal, charged, super charged. The ball gains charge (energy) as it is hit by cars. When a car exerts a force on the ball, the ball charges up equal to the magnitude of the force. The ball enters the next phase when it reaches a certain threshold:
+* Charged: somewhere between 2401.97 and 2691.66 energy
+* Super Charged: somewhere between 10801.5 and 11778.2 energy
+
+To make the ball charge up, you need the impact to be at least 500, otherwise the ball will not charge.
+
+When the ball gets hit it will temporarily accept less force, the value `ForceAccumRecent` stores the recent charge, with a maximum, `ForceAccumMax`, of 2500. This prevents players from charging the ball too quickly, since it cannot exceed the 2500. To make sure you can charge the ball again later, there is a `ForceAccumDecayPerSecond`, which holds a value of 2500. This means you can charge the ball with 2500 energy every second. If that doesn't make sense to you: if you hit the ball with an impact of 2000 uu/s at t=0, and you hit the ball again with a force of 2000 uu/s at t=0.5, the `ForceAccumRecent` will be 750 when you hit the ball the second time, and therefore the ball will not accept more than 1750 energy, which means 250 energy gets lost.
+
+The ball's charge is reset, whenever it damages a floor tile owned by the opponent of whoever last touched the ball. To make damage the ball must hit the tile with a velocity of 250 uu/s or more perpendicular to the surface of contact. The side of a tile can only be hit if there's an open tile next to it, so usually the ball will hit the top of the tiles, and in those cases only the Z velocity matters, and must be 250 uu/s or more to make damage. There is also a `MinDamageTime` with a value of 0.2, which probably has something to do with the hit we don't know yet.
 
 You can tell which team last hit the ball by checking the `packet.game_ball.latest_touch` object. See [Input and output](https://github.com/RLBot/RLBotPythonExample/wiki/Input-and-Output-Data) for more.
 
