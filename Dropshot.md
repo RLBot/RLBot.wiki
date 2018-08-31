@@ -50,13 +50,13 @@ The ball has three phases. The current phase is the variable `damageIndex` where
 - 1: Charged
 - 2: Super Charged
 
-The ball gains charge as it is hit by cars. When a car exerts a force on the ball, the ball charges up equal to the magnitude of the force. The ball enters the next phase when it reaches a certain threshold:
-* Charged: somewhere between 2401.97 and 2691.66 force absorbed
-* Super Charged: somewhere between 10801.5 and 11778.2 force absorbed
+The ball gains charge as it is hit by cars. When a car exerts a force on the ball, the ball charges up equal to the magnitude of the force (energy). The ball enters the next phase when it reaches a certain threshold:
+* Charged: somewhere between 2401.97 and 2691.66 energy
+* Super Charged: somewhere between 10801.5 and 11778.2 energy
 
-The current amount of force absorded is the `absorbedForce` variable.
+The current amount of energy (force absorded) is the `absorbedForce` variable.
 
-However, a hit does not always charge the ball. To make the ball charge up, the impact must be at least 500, otherwise the ball will not charge at all. Furthermore, when the ball gets hit, it will temporarily accept less force. The variable `forceAccumRecent` stores the accumulated absorded force, but with a maximum of 2500. The ball will at most absorb `2500-forceAccumRecent` on a hit, which prevents players from charging the ball too quickly. To make sure you can charge the ball again later, the `forceAccumRecent` variable decays over time at a rate of 2500 per second. This means you can at most charge the ball with 2500 every second.
+However, a hit does not always charge the ball. To make the ball charge up, the impact must be at least 500 energy, otherwise the ball will not charge at all. Furthermore, when the ball gets hit, it will temporarily accept less energy. The variable `forceAccumRecent` stores the accumulated absorbed force (energy), but no more than 2500 energy. It decays over time at a rate of 2500 energy per second, and the ball will at most absorb `2500 - forceAccumRecent` energy on a hit. Combined, this prevents players from charging the ball too quickly, limited to 2500 energy every second.
 
 *Example: if you hit the ball with an impact of 2000 uu/s at t=0, and you hit the ball again with a force of 2000 uu/s at t=0.5, the `forceAccumRecent` has decayed by 1250 and will be 750 when you hit the ball the second time, and therefore the ball will not accept more than 1750 energy, which means 250 energy gets lost.*
 
