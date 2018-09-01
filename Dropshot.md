@@ -36,7 +36,7 @@ The tiles are layed out in rows of 7,8,9,10,11,12,13 |middle| 13,12,11,10,9,8,7.
 
 The overall layout of the arena and tile indices can be seen below.
 
-![Layout of Core707](https://imgur.com/EpqiTlT.png)
+![Layout of Core707](https://imgur.com/veDF374.png)
 
 Note that the tiles on the boundaries are not complete - the rounded base of the walls overlaps the tiles to varying degrees (approximately 30-40% of the tile is overlapped, and the tile centrepoints are always visible). 
 
