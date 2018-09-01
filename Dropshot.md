@@ -11,10 +11,10 @@ There are 140 tiles in total.
 Locations and owning team can be found in the agent's FieldInfo as GoalInfo objects. In Python `self.get_field_info().goals` will be a list of the floor tiles with following attributes:
 
 ```
-table GoalInfo {
-  team_num:int;
-  location:Vector3;
-  direction:Vector3;
+GoalInfo: {
+  'team_num': int,
+  'location': Vector3,
+  'direction': Vector3,
 }
 ```
 Example: To access the location of tile 0 in Python, write: `self.get_field_info().goals[0].location`
