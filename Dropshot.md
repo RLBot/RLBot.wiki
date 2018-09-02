@@ -32,11 +32,21 @@ The tiles are hexagonal in shape. The distance between centres is 768 uu (except
 
 <img src="https://imgur.com/VbJeMyk.png" alt="A Dropshot tile's dimensions" />
 
+## Arena
+
 The tiles are layed out in rows of 7,8,9,10,11,12,13 |middle| 13,12,11,10,9,8,7. Where tile 0 is in the blue corner (back left if you are on blue team) and tile 139 is in an orange corner (back left if you are on the orange team).
 
 The overall layout of the arena and tile indices can be seen below.
 
-![Layout of Core707](https://imgur.com/veDF374.png)
+![Layout of Core707](https://imgur.com/Q9XWkLZ.png)
+
+The arena is a regular hexagon except its rounded corners. Here are some dimensions:
+- Center: (0, 0)
+- Floor level and tiles' Z: 0 uu
+- Center to wall: 4555 uu
+- Center to corner: 5026 uu
+- Wall length: about 5026 uu
+- Arena height: 1986 uu
 
 Note that the tiles on the boundaries are not complete - the rounded base of the walls overlaps the tiles to varying degrees (approximately 30-40% of the tile is overlapped, and the tile centrepoints are always visible). 
 
