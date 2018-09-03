@@ -1,0 +1,8 @@
+# Feature is not released yet, this document is a preview!
+
+When writing a bot, it's very useful to know where the ball will be a few seconds in the future. This is very challenging because the ball responds to gravity, drag, friction, spin, and bounces off of curvy walls. Fortunately, chip has your back. He did a meticulous study of the ball physics and built an extremely accurate model: https://samuelpmish.github.io/notes/RocketLeague/ball_bouncing/
+
+The fruit of that labor is now available to your bot with a simple function! Just call `self.get_ball_prediction()` and you get 6 seconds' worth of ball positions, each advancing 1/60 of a second into the future.
+
+Language-specific examples (support for more languages coming soon):
+- Python
