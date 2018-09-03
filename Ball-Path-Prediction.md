@@ -4,5 +4,6 @@ When writing a bot, it's very useful to know where the ball will be a few second
 
 The fruit of that labor is now available to your bot with a simple function! Just call `self.get_ball_prediction()` and you get 6 seconds' worth of ball positions, each advancing 1/60 of a second into the future.
 
-Language-specific examples (support for more languages coming soon):
-- Python
+### Language-specific examples 
+(support for more languages coming soon):
+- [Python](https://github.com/RLBot/RLBotPythonExample/wiki/Ball-Path-Prediction)
