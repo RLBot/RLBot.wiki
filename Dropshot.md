@@ -30,7 +30,7 @@ The tiles will be sorted the same way in FieldInfo and GameTickPacket so indices
 
 The tiles are hexagonal in shape. The distance between centres is 768 uu (except for the middle where the distance from blue tiles to orange tiles is 256 uu. A neutral strip about 128 uu wide covers the tiles partially). The image below shows the relative dimensions of a Dropshot tile.
 
-<img src="https://imgur.com/VbJeMyk.png" alt="A Dropshot tile's dimensions" />
+<img src="https://imgur.com/fRqF8of" alt="A Dropshot tile's dimensions" />
 
 ## Arena
 
@@ -45,10 +45,31 @@ The arena is a regular hexagon except its rounded corners. Here are some dimensi
 - Floor level and tiles' Z: 0 uu
 - Center to wall: 4555 uu
 - Center to corner: 5026 uu
+- Center to corner (without rounding walls): 5259.66 uu
 - Wall length: about 5026 uu
 - Arena height: 1986 uu
 
 Note that the tiles on the boundaries are not complete - the rounded base of the walls overlaps the tiles to varying degrees (approximately 30-40% of the tile is overlapped, and the tile centrepoints are always visible). 
+
+#### Within arena script
+Here's a small script to check if a point is within the arena:
+```python
+def is_within_arena(point):
+	HEIGHT = 1986
+	TO_WALL = 4555
+	TO_CORNER = 5260  # 4555 / math.sin(60)
+	
+	if point.z < 0 or HEIGHT < point.z:
+		return False
+	
+	ax = abs(point.x)
+	ay = abs(point.y)
+	
+	if TO_CORNER < ax or TO_WALL < ay:
+		return False
+	
+	return TO_WALL * TO_CORNER - TO_WALL * ax - 0.5 * TO_CORNER * ay >= 0;
+```
 
 ## Ball
 
