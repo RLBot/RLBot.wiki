@@ -7,4 +7,5 @@ The fruit of that labor is now available to your bot with a simple function! Jus
 ### Language-specific examples 
 (support for more languages coming soon):
 - [Python](https://github.com/RLBot/RLBotPythonExample/wiki/Ball-Path-Prediction)
+- [Java](https://github.com/RLBot/RLBotJavaExample/wiki/Ball-Path-Prediction)
 - [C#](https://github.com/RLBot/RLBotCSharpExample/wiki/Ball-Path-Prediction)
