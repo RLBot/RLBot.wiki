@@ -1,5 +1,3 @@
-# Feature is not released yet, this document is a preview!
-
 When writing a bot, it's very useful to know where the ball will be a few seconds in the future. This is very challenging because the ball responds to gravity, drag, friction, spin, and bounces off of curvy walls. Fortunately, chip has your back. He did a meticulous study of the ball physics and built an extremely accurate model: https://samuelpmish.github.io/notes/RocketLeague/ball_bouncing/
 
 Note: this is just an _estimate_ of what the ball will be doing in the future, **it is not exact**! It is recommended that you routinely update your predictions to have the most accurate estimates.
