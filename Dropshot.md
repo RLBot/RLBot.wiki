@@ -42,7 +42,7 @@ The overall layout of the arena and tile indices can be seen below.
 
 The arena is a regular hexagon except its rounded corners. Here are some dimensions:
 - Center: (0, 0)
-- Floor level and tiles' Z: 0 uu
+- Floor level: 3.2 uu
 - Center to wall: 4555 uu
 - Center to corner: 5026 uu
 - Center to corner (without rounding walls): 5259.66 uu
@@ -50,6 +50,8 @@ The arena is a regular hexagon except its rounded corners. Here are some dimensi
 - Arena height: 1986 uu
 
 Note that the tiles on the boundaries are not complete - the rounded base of the walls overlaps the tiles to varying degrees (approximately 30-40% of the tile is overlapped, and the tile centrepoints are always visible). 
+
+You may notice that tiles' location are at z=0, but floor level is z=3.2. This is because the tiles has a thickness.
 
 #### Within arena script
 Here's a small script to check if a point is within the arena:
