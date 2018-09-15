@@ -75,6 +75,8 @@ def is_within_arena(point):
 
 **Note:** The DropshotBalInfo is not implemented yet. All variable names written below are extracted from the real game, for the variables in the framework please check [Input and output](https://github.com/RLBot/RLBotPythonExample/wiki/Input-and-Output-Data)
 
+Ball radius: 102.24 uu
+
 The GameTickPacket contains Dropshot info about the ball. It can be found in the DropshotBallInfo object at `packet.game_ball.dropshot_info` which contains the variables: `absorbedForce`, `damageIndex`, and `forceAccumRecent`.
 
 The ball has three phases. The current phase is the variable `damageIndex` where:
