@@ -105,4 +105,4 @@ The coordinates of the 34 boost pads (in the order that RLBot uses):
   * This only applies to the first jump, not the double jump
   * Jumping results in acceleration towards the roof of your car, whatever its orientation.
   * On the first physics tick, an instantaneous velocity increase of ~300 uu/s
-  * As long as the button is held (up to 250ms), continuous acceleration of ~1400 uu/s^2 (not including gravity)
+  * As long as the button is held (up to 200ms), continuous acceleration of ~1400 uu/s^2 (not including gravity)
