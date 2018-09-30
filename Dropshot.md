@@ -122,8 +122,3 @@ Kickoff spawn locations are similar to soccer spawn locations, but not identical
 
 ## Boost regeneration
 In Dropshot you regenerate boost at a rate of about 10 boost/sec. However, you do not regen boost while holding down the boost button. When you release the button, there is a delay of about 1 second before you start gaining boost again.
-
-# Unknown values
-Here is a list of things we don't know yet. Feel free to help us out and update this page.
-
-- Ball phases - Exactly how much force is required for the ball to enter new phases?
