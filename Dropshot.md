@@ -87,8 +87,8 @@ The ball has three phases. The current phase is the variable `damageIndex` where
 - 2: Super Charged
 
 The ball gains charge as it is hit by cars. When a car exerts a force on the ball, the ball charges up equal to the magnitude of the force (energy). The ball enters the next phase when it reaches a certain threshold:
-* Charged: somewhere between 2401.97 and 2691.66 energy
-* Super Charged: somewhere between 10801.5 and 11778.2 energy
+* Charged: 2500 energy
+* Super Charged: 11000 energy
 
 The current amount of energy (force absorded) is the `absorbedForce` variable.
 
