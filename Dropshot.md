@@ -19,6 +19,8 @@ GoalInfo: {
 ```
 Example: To access the location of tile 0 in Python, write: `self.get_field_info().goals[0].location`
 
+A list of all locations can be found [here](https://pastebin.com/w79VhU8W).
+
 To access the state of tile 0 in Python, write: `packet.dropshot_tiles[0].tile_state`. This is an integer which corresponds to:
 
 - 0: Unknown
@@ -119,4 +121,4 @@ Kickoff spawn locations are similar to soccer spawn locations, but not identical
 | Left corner     | loc: (2176, -3408), yaw: 0.5 pi  | loc: (-2176, 3408), yaw: -0.5 pi |
 
 ## Boost regeneration
-In Dropshot you regenerate boost at a rate of about 10 boost/sec. However, you do not regen boost while boosting. When you stop boosting (or run out of boost), there is a delay of about 0.5 second before you start gaining boost again. If you are at 0 boost and is holding down the boost button, the timer will reset instead.
+In Dropshot you regenerate boost at a rate of about 10 boost/sec. However, you do not regen boost while boosting. When you stop boosting (or run out of boost), there is a delay of about 0.5 second before you start gaining boost again. If you are at 0 boost and boost button is pressed, the timer will reset every 0.5 seconds until the button is released.
