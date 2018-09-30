@@ -121,4 +121,4 @@ Kickoff spawn locations are similar to soccer spawn locations, but not identical
 | Left corner     | loc: (2176, -3408), yaw: 0.5 pi  | loc: (-2176, 3408), yaw: -0.5 pi |
 
 ## Boost regeneration
-In Dropshot you regenerate boost at a rate of about 10 boost/sec. However, you do not regen boost while holding down the boost button. When you release the button, there is a delay of about 1 second before you start gaining boost again.
+In Dropshot you regenerate boost at a rate of about 10 boost/sec. However, you do not regen boost while boosting. When you stop boosting (or run out of boost), there is a delay of about 0.5 second before you start gaining boost again. If you are at 0 boost and is holding down the boost button, the timer will reset instead.
