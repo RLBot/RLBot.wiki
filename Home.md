@@ -23,4 +23,3 @@ Welcome to the RLBot wiki!
 
 # Unofficial but Helpful Code Repositories
 - [Lobot by @Chip](https://github.com/samuelpmish/Lobot) 
-- [@Tarehart's ball path prediction DLL based on @Chip's work (Work in progress)](https://github.com/tarehart/RLBot/tree/master/src/main/cpp/BallPrediction)
