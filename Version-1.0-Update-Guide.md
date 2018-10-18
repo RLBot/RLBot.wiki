@@ -9,6 +9,8 @@ Make a requirements.txt file and update your bat files just like this: https://g
 Make a change to your requirements.txt and your build.gradle file just like this:
 https://github.com/RLBot/RLBotJavaExample/compare/9a8a54b73abd863cab49d2bf9c32252bccc16923...b4cc85c869a48cbd07ca4dd55e067105f5e9755a
 
+Then, if you're using IntelliJ, use the plugin to refresh the gradle project.
+
 ## C#
 Make a requirements.txt file and update your bat files just like this:
 https://github.com/RLBot/RLBotCSharpExample/commit/0b2223338ffcec744748c0e2b7d70ae76bd66f7d
