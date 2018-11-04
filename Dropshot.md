@@ -79,9 +79,9 @@ def is_within_arena(point):
 
 Ball radius: 102.24 uu
 
-The GameTickPacket contains Dropshot info about the ball. It can be found in the DropshotBallInfo object at `packet.game_ball.dropshot_info` which contains the variables: `absorbedForce`, `damageIndex`, and `forceAccumRecent`.
+The GameTickPacket contains Dropshot info about the ball. It can be found in the DropshotBallInfo object at `packet.game_ball.drop_shot_info` which contains the variables: `absorbed_force`, `damage_index`, and `force_accum_recent`.
 
-The ball has three phases. The current phase is the variable `damageIndex` where:
+The ball has three phases. The current phase is the variable `damage_index` where:
 - 0: Normal
 - 1: Charged
 - 2: Super Charged
@@ -90,11 +90,11 @@ The ball gains charge as it is hit by cars. When a car exerts a force on the bal
 * Charged: 2500 energy
 * Super Charged: 11000 energy
 
-The current amount of energy (force absorded) is the `absorbedForce` variable.
+The current amount of energy (force absorded) is the `absorbed_force` variable.
 
-However, a hit does not always charge the ball. To make the ball charge up, the impact must be at least 500 energy, otherwise the ball will not charge at all. Furthermore, when the ball gets hit, it will temporarily accept less energy. The variable `forceAccumRecent` stores the accumulated absorbed force (energy), but no more than 2500 energy. It decays over time at a rate of 2500 energy per second, and the ball will at most absorb `2500 - forceAccumRecent` energy on a hit. Combined, this prevents players from charging the ball too quickly, limited to 2500 energy every second.
+However, a hit does not always charge the ball. To make the ball charge up, the impact must be at least 500 energy, otherwise the ball will not charge at all. Furthermore, when the ball gets hit, it will temporarily accept less energy. The variable `force_accum_recent` stores the accumulated absorbed force (energy), but no more than 2500 energy. It decays over time at a rate of 2500 energy per second, and the ball will at most absorb `2500 - force_accum_recent` energy on a hit. Combined, this prevents players from charging the ball too quickly, limited to 2500 energy every second.
 
-*Example: if you hit the ball with an impact of 2000 uu/s at t=0, and you hit the ball again with a force of 2000 uu/s at t=0.5, the `forceAccumRecent` has decayed by 1250 and will be 750 when you hit the ball the second time, and therefore the ball will not accept more than 1750 energy, which means 250 energy gets lost.*
+*Example: if you hit the ball with an impact of 2000 uu/s at t=0, and you hit the ball again with a force of 2000 uu/s at t=0.5, the `force_accum_recent` has decayed by 1250 and will be 750 when you hit the ball the second time, and therefore the ball will not accept more than 1750 energy, which means 250 energy gets lost.*
 
 The ball's charge is reset, whenever it damages a floor tile owned by the opponent of whoever last touched the ball. To make damage the ball must hit the tile with a velocity of 250 uu/s or more perpendicular to the surface of contact. The side of a tile can only be hit if there's an open tile next to it, so usually the ball will hit the top of the tiles, and in those cases only the Z velocity matters, and must be 250 uu/s or more to make damage. There is also must have passed 0.2 seconds since the last time the ball damaged a tile.
 
