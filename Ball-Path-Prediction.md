@@ -2,7 +2,7 @@ When writing a bot, it's very useful to know where the ball will be a few second
 
 Note: this is just an _estimate_ of what the ball will be doing in the future, **it is not exact**! It is recommended that you routinely update your predictions to have the most accurate estimates.
 
-The fruit of that labor is now available to your bot with a simple function! Just call `self.get_ball_prediction()` and you get 6 seconds' worth of ball positions, each advancing 1/60 of a second into the future.
+The fruit of that labor is now available to your bot with a simple function! Just call the function and you get 6 seconds' worth of ball positions, each advancing 1/60 of a second into the future.
 
 ### Language-specific examples 
 (support for more languages coming soon):
