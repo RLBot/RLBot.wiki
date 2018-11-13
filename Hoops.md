@@ -19,6 +19,12 @@ In Hoops the goals are two rings. The rings are placed ??? uu above the ground. 
 Center of goals: ???
 Distance from back wall: ???
 
+## Boost Pads
+Locations of all boost pads:
+```
+????
+```
+
 ## Ball
 The radius of the ball is 98.38 uu. But other than that, the physics of the ball is similar to soccer.
 
