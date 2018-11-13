@@ -106,3 +106,25 @@ The coordinates of the 34 boost pads (in the order that RLBot uses):
   * Jumping results in acceleration towards the roof of your car, whatever its orientation.
   * On the first physics tick, an instantaneous velocity increase of ~300 uu/s
   * As long as the button is held (up to 200ms), continuous acceleration of ~1400 uu/s^2 (not including gravity)
+* Turn radius can be found from the following approximation of the curvature:
+```python
+def turn_radius(v):
+    if v == 0:
+        return 0
+    return 1.0 / curvature(v)
+
+# v is the magnitude of the velocity in the car's forward direction
+def curvature(v):
+    if 0.0 <= v < 500.0:
+        return 0.006900 - 5.84e-6 * v
+    elif 500.0 <= v < 1000.0:
+        return 0.005610 - 3.26e-6 * v
+    elif 1000.0 <= v < 1500.0:
+        return 0.004300 - 1.95e-6 * v
+    elif 1500.0 <= v < 1750.0:
+        return 0.003025 - 1.10e-6 * v
+    elif 1750.0 <= v < 2500.0:
+        return 0.001800 - 0.40e-6 * v
+    else:
+        return 0.0
+```
