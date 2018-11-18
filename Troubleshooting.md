@@ -12,6 +12,10 @@ When installing python, did you remember to use the "Add Python to PATH" checkbo
 
 Certain antivirus programs, like McAfee, Norton, etc like to either remove or lock our important files. Please see https://github.com/RLBot/RLBot/wiki/Antivirus-Notes for help dealing with this.
 
+### Encountered exception:  [WinError 5] Access is denied
+
+Probably another antivirus problem. Please see https://github.com/RLBot/RLBot/wiki/Antivirus-Notes for help dealing with this.
+
 ### java.lang.UnsatisfiedLinkError: A dynamic link library (DLL) initialization routine failed.
 
 You may need to run your .bat files as administrator to get past this error.
