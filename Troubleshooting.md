@@ -4,6 +4,14 @@
 
 This usually means you used the wrong button in the GUI to load the .cfg file. For example, you will see this if you accidentally use the load button in the "overall config" section to try to load a bot config file.
 
+### 'python' is not recognized as an internal or external command
+
+When installing python, did you remember to use the "Add Python to PATH" checkbox? If not, you can uninstall and reinstall python using that option.
+
+### Please check that the file exists and your antivirus is not removing it
+
+Certain antivirus programs, like McAfee, Norton, etc like to either remove or lock our important files. Please see https://github.com/RLBot/RLBot/wiki/Antivirus-Notes for help dealing with this.
+
 ### java.lang.UnsatisfiedLinkError: A dynamic link library (DLL) initialization routine failed.
 
 You may need to run your .bat files as administrator to get past this error.
@@ -16,6 +24,7 @@ This means that your bot's python file was found, but there's something messed u
 
 This means the initial installation failed for some reason. You will need to look at other parts of the error message to see the real problem. Possible causes:
  - Having spaces or unusual letters in your folder path can cause problems. Try uninstalling python and reinstall with the choice "install for all users" which will generally install to a more reliable path.
+- If you also the the error `No matching distribution found for PyQt5` then it you might be using an old version of Python, or you might be using Anaconda. Please install Python 3.6 and try with that.
 
 ## Problems that have no error message
 
