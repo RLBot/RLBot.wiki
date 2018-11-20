@@ -1,4 +1,4 @@
-## Common error messages
+# Common error messages
 
 ### This file does not have the right sections!
 
@@ -32,10 +32,11 @@ This means the initial installation failed for some reason. You will need to loo
 
 ### ModuleNotFoundError: No module named 'numpy'
 
-This means numpy is not installed please run
-'pip install numpy'
+This numpy is a special requirement for certain bots, and you need to install it manually.
+1. Open a windows command prompt
+2. Run `pip install numpy`
 
-## Problems that have no error message
+# Problems that have no error message
 
 ### When running a .bat the console just opens for a quick second then goes away
 
@@ -43,8 +44,3 @@ There are a couple possible causes for this. We recommend taking these steps to 
 1. Open a command prompt.
 1. In the command prompt, navigate to the folder where the .bat file is located.
 1. Run the .bat file by typing `.\run-gui.bat`, for example. Any errors will stay there for you to read.
-
-
-## Relief bot not compiling
-Make sure you are using Java 8, 9 or 10 as Java 11 does not work with Relief bot.
-If you have Java 11 installing Java 8 as the replacement is recommended for reliefbot. 
