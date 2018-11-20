@@ -12,6 +12,12 @@ When installing python, did you remember to use the "Add Python to PATH" checkbo
 
 Certain antivirus programs, like McAfee, Norton, etc like to either remove or lock our important files. Please see https://github.com/RLBot/RLBot/wiki/Antivirus-Notes for help dealing with this.
 
+### Windows: OSError: [WinError 1450] Insufficient system resources exist to complete the requested service
+
+Probably another antivirus problem.
+Please see https://github.com/RLBot/RLBot/wiki/Antivirus-Notes for help dealing with this.
+Additionally you might need to run as a Windows administrator
+
 ### Encountered exception:  [WinError 5] Access is denied
 
 Probably another antivirus problem. Please see https://github.com/RLBot/RLBot/wiki/Antivirus-Notes for help dealing with this.
