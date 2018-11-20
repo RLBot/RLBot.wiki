@@ -17,7 +17,7 @@ A: RLBot currently only works on Windows due to its use of Windows-specific func
 
 A: Start learning the Python programming language. Codecademy has a great course here: https://www.codecademy.com/learn/learn-python
 
-After learning Python, get started with the RLBot tutorial series here: https://www.reddit.com/r/RocketLeagueBots/wiki/botguidepart1(edited)
+After learning Python, get started with the RLBot tutorial series here: https://www.reddit.com/r/RocketLeagueBots/wiki/botguidepart1v3
 
 
 **_Q: Can I use RLBot in online matches?_**
