@@ -30,6 +30,11 @@ This means the initial installation failed for some reason. You will need to loo
  - Having spaces or unusual letters in your folder path can cause problems. Try uninstalling python and reinstall with the choice "install for all users" which will generally install to a more reliable path.
 - If you also the the error `No matching distribution found for PyQt5` then it you might be using an old version of Python, or you might be using Anaconda. Please install Python 3.6 and try with that.
 
+### ModuleNotFoundError: No module named 'numpy'
+
+This means numpy is not installed please run
+'pip install numpy'
+
 ## Problems that have no error message
 
 ### When running a .bat the console just opens for a quick second then goes away
