@@ -38,3 +38,8 @@ There are a couple possible causes for this. We recommend taking these steps to 
 1. Open a command prompt.
 1. In the command prompt, navigate to the folder where the .bat file is located.
 1. Run the .bat file by typing `.\run-gui.bat`, for example. Any errors will stay there for you to read.
+
+
+## Relief bot not compiling
+Make sure you are using Java 8, 9 or 10 as Java 11 does not work with Relief bot.
+If you have Java 11 installing Java 8 as the replacement is recommended for reliefbot. 
