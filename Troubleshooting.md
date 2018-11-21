@@ -42,6 +42,12 @@ This numpy is a special requirement for certain bots, and you need to install it
 1. Open a windows command prompt
 2. Run `pip install numpy`
 
+### java.lang.RuntimeException: java.nio.charset.MalformedInputException: Input length = 1
+
+It will probably also include `at rlbot.flat.PlayerInfo.name(PlayerInfo.java:37)`. If so:
+
+This currently happens to people with strange letters in their steam name. We'll work on fixing this bug, but for now you can get around it by changing your steam name. Sorry!
+
 # Problems that have no error message
 
 ### When running a .bat the console just opens for a quick second then goes away
