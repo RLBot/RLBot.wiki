@@ -15,7 +15,7 @@ A: RLBot currently only works on Windows due to its use of Windows-specific func
 
 **_Q: Where can I start learning how to make bots?_**
 
-A: Start learning the Python programming language. Codecademy has a great course here: https://www.codecademy.com/learn/learn-python
+A: Start learning the Python programming language. The Python Discord server has a great list of resources here: https://pythondiscord.com/info/resources. Find them at https://discord.gg/python!
 
 After learning Python, get started with the RLBot tutorial series here: https://www.reddit.com/r/RocketLeagueBots/wiki/botguidepart1v3
 
