@@ -46,7 +46,7 @@ This numpy is a special requirement for certain bots, and you need to install it
 
 It will probably also include `at rlbot.flat.PlayerInfo.name(PlayerInfo.java:37)`. If so:
 
-This currently happens to people with strange letters in their steam name. We'll work on fixing this bug, but for now you can get around it by changing your steam name. Sorry!
+This currently happens to people with strange letters in their Steam name. We'll work on fixing this bug, but for now you can get around it by changing your Steam name. Sorry!
 
 ### Scratch: The project file that was selected failed to load.
 
