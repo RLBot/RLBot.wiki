@@ -73,3 +73,7 @@ There are a couple possible causes for this. We recommend taking these steps to 
 1. Open a command prompt.
 1. In the command prompt, navigate to the folder where the .bat file is located.
 1. Run the .bat file by typing `.\run-gui.bat`, for example. Any errors will stay there for you to read.
+
+### Nothing happens when hitting the Run button in the GUI
+
+If there's really no error or any extra output after you hit the run button: Certain antivirus programs, like McAfee, Norton, etc can cause this. Please see https://github.com/RLBot/RLBot/wiki/Antivirus-Notes for help dealing with this.
