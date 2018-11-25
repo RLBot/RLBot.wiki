@@ -9,6 +9,7 @@ We have a few files which sometimes get caught by antivirus programs, and that t
 Please don't disable your whole antivirus to get past this problem. You should be able to add specific exceptions for these files.
 
 1. Look at the error message and take note of where the missing file is located.
-2. Search on google for the way to add an exception in the antivirus software you have.
-3. Add an exception for the whole folder (probably the `rlbot/dll` folder). Example location: `C:\Users\tareh\AppData\Local\Programs\Python\Python36\lib\site-packages\rlbot\dll`
-4. In a command prompt, run `pip uninstall rlbot`. This will cause the .bat file to redownload everything the next time you run it, which should put everything back where it belongs.
+1. Add an exception (a.k.a. exclusion) for your rlbot dll folder, or all the files in it. Example location: `C:\Users\tareh\AppData\Local\Programs\Python\Python36\lib\site-packages\rlbot\dll`
+   - McAfee does it like this: https://www.youtube.com/watch?v=m9kKd2M0TQQ. You'll need to add the files in that folder one-by-one.
+   - For other antivirus programs, please search google to learn how to do it.
+1. In a command prompt, run `pip uninstall rlbot`. This will cause the .bat file to redownload everything the next time you run it, which should put everything back where it belongs.
