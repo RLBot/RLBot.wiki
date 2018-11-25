@@ -2,7 +2,7 @@
 
 ### This file does not have the right sections!
 
-This usually means you used the wrong button in the GUI to load the .cfg file. For example, you will see this if you accidentally use the load button in the "overall config" section to try to load a bot config file.
+This usually means you used the wrong button in the GUI to load the .cfg file. For example, you will see this if you accidentally use the "Load" button in the "overall config" section to try to load a bot config file. [Use this "Load" button to load in bot .cfg files.](https://cdn.discordapp.com/attachments/348659150793736193/513514017147322368/unknown.png)
 
 ### 'python' is not recognized as an internal or external command
 
