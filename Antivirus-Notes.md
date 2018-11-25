@@ -10,5 +10,5 @@ Please don't disable your whole antivirus to get past this problem. You should b
 
 1. Look at the error message and take note of where the missing file is located.
 2. Search on google for the way to add an exception in the antivirus software you have.
-3. Add an exception for the whole folder (probably the `rlbot/dll` folder).
+3. Add an exception for the whole folder (probably the `rlbot/dll` folder). Example location: `C:\Users\tareh\AppData\Local\Programs\Python\Python36\lib\site-packages\rlbot\dll`
 4. In a command prompt, run `pip uninstall rlbot`. This will cause the .bat file to redownload everything the next time you run it, which should put everything back where it belongs.
