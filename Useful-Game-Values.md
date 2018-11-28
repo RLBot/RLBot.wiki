@@ -100,6 +100,8 @@ The coordinates of the 34 boost pads (in the order that RLBot uses):
 * Gravity: 650 uu/s^2
 * Max car speed: 2300 uu/s
 * Regular speed (Forward and backwards), no boost: 1400 uu/s
+* Car mass: 180.0 (unit is arbitrary)
+* Acceleration due to boost: 991.666 uu/s^2
 * Ball coefficient of restitution: 60% (it loses 40% of the component of its velocity that's toward the surface)
 * Jumping from flat ground
   * This only applies to the first jump, not the double jump
