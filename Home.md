@@ -5,7 +5,7 @@ Welcome to the RLBot wiki!
 - [Video tutorials by @GooseFairy](https://youtu.be/NjJzPoo16iQ)
 - [Text tutorials by @Redox](https://www.reddit.com/r/RocketLeagueBots/comments/6vu1tr/how_to_create_a_rocket_league_bot_part_1/)
 - [Quick Chat Tutorial](https://www.reddit.com/r/RocketLeagueBots/wiki/quickchat)
-- [Rendering Tutorial](https://github.com/RLBot/RLBot/wiki/Custom-Rendering)
+- [Rendering Tutorial](https://github.com/RLBot/RLBot/wiki/Rendering)
 - [Frequently Asked Questions](https://github.com/RLBot/RLBot/wiki/Frequently-Asked-Questions)
 
 # Physics
