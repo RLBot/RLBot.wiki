@@ -4,6 +4,10 @@
 
 People generally just send their whole bot folder, and that works well.
 
+### .NET / C# Bot Requirements
+
+Direct people to https://github.com/RLBot/RLBotCSharpExample/wiki/Tournament-Submissions, and also encourage them to do https://github.com/RLBot/RLBotCSharpExample/wiki/Auto-Launching
+
 ### Java Bot Requirements
 
 Direct people to https://github.com/RLBot/RLBotJavaExample/wiki/Tournament-Submissions. If they follow those instructions, you'll be given a nice zip file with a README inside it.
@@ -39,6 +43,11 @@ You should test all the bots beforehand.
 - Do they run properly on *both* blue and orange team? Consider running test matches of each bot vs itself.
 
 ## Running Bots
+
+### .NET / C# Bots
+
+- In the ideal case, if they followed https://github.com/RLBot/RLBotCSharpExample/wiki/Auto-Launching successfully, you will only need to load the cfg file like you would for a python bot.
+- Otherwise, you will need to locate the .exe file in the submission and run it manually. The rlbot framework output will hint about this.
 
 ### Java Bots
 
