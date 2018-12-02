@@ -16,6 +16,12 @@ People who program their bots in Scratch should submit the following:
 - [appearance.cfg](https://github.com/RLBot/RLBotScratchInterface/blob/master/scratch_bot/appearance.cfg)
 - Their .sb3 file that they saved from scratch.rlbot.org.
 
+Scratch program (sb3) requirements
+- When submitting to a 1v1 tournament, the player-1 sprite should have a program that can run on blue, and the player-2 sprite should have a program that can run on orange.
+- Clicking the green flag should be the only thing necessary to start your program.
+
+You may wish to vend a template .sb3 file for your tournament with only two player sprites. http://scratch.rlbot.org/?devMode=1 will allow you to delete the extra sprites.
+
 ## Deadline Management
 
 It's a good idea to set a bot submission deadline at least 24 hours before the start of the tournament stream. This will give you an opportunity to test all the bots.
