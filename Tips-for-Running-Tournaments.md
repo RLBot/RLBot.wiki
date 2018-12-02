@@ -8,6 +8,8 @@ People generally just send their whole bot folder, and that works well.
 
 Direct people to https://github.com/RLBot/RLBotJavaExample/wiki/Tournament-Submissions. If they follow those instructions, you'll be given a nice zip file with a README inside it.
 
+Also encourage them to do this, it'll make your life much easier: https://github.com/RLBot/RLBotJavaExample/wiki/Auto-Launching-Java
+
 ### Scratch Bot Requirements
 
 People who program their bots in Scratch should submit the following:
@@ -37,6 +39,17 @@ You should test all the bots beforehand.
 - Do they run properly on *both* blue and orange team? Consider running test matches of each bot vs itself.
 
 ## Running Bots
+
+### Java Bots
+
+Prerequisite: You will need to have the Java Runtime Environment (JRE) installed. You are likely to need the latest one (Java 11 at time of writing) in case any of the botmakers compiled with it.
+
+You hopefully received a zip file for each bot. Extract it somewhere and consult the README. 
+- In the ideal case, if they followed https://github.com/RLBot/RLBotJavaExample/wiki/Auto-Launching-Java successfully, you will only need to load the cfg file like you would for a python bot.
+- Otherwise, you will need to locate the .bat file associated with the java portion of their bot and run it manually. The rlbot framework output will hint about this.
+
+If you run into any trouble, consult https://www.youtube.com/watch?v=VHOkWVYlfa0
+
 ### Scratch Bots
 
 First, load the bot cfg files as you normally do for python bots. If the person did not submit a cfg file and you're feeling kind, you can grab standard files from the RLBotScratchInterface repository (see links above).
