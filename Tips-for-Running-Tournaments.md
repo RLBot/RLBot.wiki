@@ -1,5 +1,13 @@
 ## Gathering Submissions
 
+### Python Bot Requirements
+
+People generally just send their whole bot folder, and that works well.
+
+### Java Bot Requirements
+
+Direct people to https://github.com/RLBot/RLBotJavaExample/wiki/Tournament-Submissions. If they follow those instructions, you'll be given a nice zip file with a README inside it.
+
 ### Scratch Bot Requirements
 
 People who program their bots in Scratch should submit the following:
@@ -10,7 +18,20 @@ People who program their bots in Scratch should submit the following:
 
 ## Deadline Management
 
-## Running Scratch Bots
+It's a good idea to set a bot submission deadline at least 24 hours before the start of the tournament stream. This will give you an opportunity to test all the bots.
+
+Encourage early submissions so you can get a head-start on testing, and allow people edit their submission up until the deadline. If you feel confident from your pre-deadline testing that you'll be able to run most of the bots with no issues, consider giving an extension on the deadline--many people will need one.
+
+## Pre-Tournament Bot Testing
+
+You should test all the bots beforehand.
+- Do they start successfully?
+- Do they have any obvious behavior problems that might be a problem with your setup?
+  - Feel free to check with the bot maker about the expected behavior.
+- Do they run properly on *both* blue and orange team? Consider running test matches of each bot vs itself.
+
+## Running Bots
+### Scratch Bots
 
 First, load the bot cfg files as you normally do for python bots. If the person did not submit a cfg file and you're feeling kind, you can grab standard files from the RLBotScratchInterface repository (see links above).
 
@@ -22,3 +43,19 @@ For each sb3 file:
 - Click the green flag to start the Scratch program.
 
 ## Streaming and Casting
+
+### Co-casters
+If you want to invite others to do commentary with you, you'll need to:
+- Give them a real-time view of the action so they can comment on things as they happen.
+- Get the sound of their voice flowing through your system audio.
+
+A good way to do this is to start a Discord call and share your screen. If you have internet bandwidth or CPU constraints, make sure you share your screen at a low framerate and / or low resolution.
+
+## Diagnostics
+
+### Bot Response Rate
+
+You can hit the [home] key to start rendering bot response rates in the upper left corner of Rocket League. You'll see a percentage that indicates how many of the rendered frames in Rocket League received fresh control inputs from a given bot.
+
+- If you have capped your framerate at 60fps, then you should expect to see 100% for all bots if they are performing well. - If your framerate is higher than 60, you will see percentages lower than 100 for some languages, and that's OK.
+- If you ever see a percentage above 100, that's a big concern. It may mean that there are multiple bot processes trying to control the same player. Make sure bots from the previous match are truly dead. If you're using Scratch, make sure you don't have any player numbers checked that shouldn't be.
