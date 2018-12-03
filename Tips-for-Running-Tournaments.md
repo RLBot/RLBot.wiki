@@ -87,3 +87,17 @@ You can hit the [home] key to start rendering bot response rates in the upper le
 
 - If you have capped your framerate at 60fps, then you should expect to see 100% for all bots if they are performing well. - If your framerate is higher than 60, you will see percentages lower than 100 for some languages, and that's OK.
 - If you ever see a percentage above 100, that's a big concern. It may mean that there are multiple bot processes trying to control the same player. Make sure bots from the previous match are truly dead. If you're using Scratch, make sure you don't have any player numbers checked that shouldn't be.
+
+## Running the tournament
+
+### Bracket
+
+All our bots are in their own league on Braacket on which you can also create tournaments with most formats. You can also use your own site of preference or own local program which looks more graphically pleasing. But it's recommended to keep your bracket updated during the tournament so people don't lose track.
+
+## Things to do in between games
+
+- Always kill all the bots using 'q' inorder to prevent ghost inputs
+- Make sure the FPS is capped to 60
+- Don't forget to press 'H' when the games start, so the remove the useless HUD
+- Try to check twitch/discord in case there is something wrong and do not be afraid to restart a match
+- Have fun!
