@@ -2,8 +2,8 @@ The RLBot framework support the Hoops game mode. This page contains useful value
 
 To make RLBot start a Hoops game you have to set the following values in `rlbot.cfg`:
 ```
-game_mode = ???
-game_map = ???
+game_mode = Hoops
+game_map = Hoops_DunkHouse
 ```
 
 ## Arena
