@@ -7,7 +7,7 @@ game_map = Hoops_DunkHouse
 ```
 
 ## Arena
-Hoops is always played on the map ?????. The dimensions for the arena are:
+Hoops is always played on the map Dunk House. The dimensions for the arena are:
 * Floor: z=0
 * Side wall: x=2966.67
 * Back wall: y=3586
