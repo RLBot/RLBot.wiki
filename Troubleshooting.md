@@ -48,6 +48,13 @@ It will probably also include `at rlbot.flat.PlayerInfo.name(PlayerInfo.java:37)
 
 This currently happens to people with strange letters in their Steam name. We'll work on fixing this bug, but for now you can get around it by changing your Steam name. Sorry!
 
+### Could not find a version that satisfies the requirement PyQt5
+
+Your system might be using python 2 instead of python 3. This can happen even if you successfully installed python 3 and added it to your path. Verify whether this is the case by running `python --version`. If it says python 2, try these:
+
+1. Make sure you've installed python 3 and chosen "Add to PATH" during the installation.
+1. Open the windows "environment variables" dialog and make sure that python 3 is listed *before* python 2.
+
 ### Scratch: The project file that was selected failed to load.
 
 We're using Scratch 3.0 which is pre-release and a bit buggy. Sometimes the save gets corrupted. Here's how to avoid that, and recover your file if it does get corrupted:
