@@ -32,19 +32,20 @@ trails_id = 0
 goal_explosion_id = 1971
 
 [Bot Loadout Orange]
-team_color_id = 1
-custom_color_id = 1
-car_id = 23
-decal_id = 0
-wheels_id = 818
-boost_id = 0
-antenna_id = 287
-hat_id = 0
-paint_finish_id = 266
-custom_finish_id = 266
-engine_audio_id = 0
-trails_id = 0
-goal_explosion_id = 1971
+# Same as above, except it applies to the orange car
+
+[Bot Paint Blue]
+car_paint_id = 1
+decal_paint_id = 1
+wheels_paint_id = 1
+boost_paint_id = 1
+antenna_paint_id = 1
+hat_paint_id = 1
+trails_paint_id = 1
+goal_explosion_paint_id = 1
+
+[Bot Paint Orange]
+# Same as above, except it applies to the orange car
 ```
 
 ## Item IDs
@@ -63,3 +64,26 @@ Item IDs can be found [here](https://github.com/RLBot/RLBot/wiki/Item-IDs).
 ![](https://imgur.com/RNRFuXR.png)
 
 Paints can be found under item ids.
+
+## Painted Items
+
+You can finally use painted items thanks to ccman32! There's a number for each color:
+- 0 - None
+- 1 - Red
+- 2 - Green
+- 3 - Black
+- 4 - Blue
+- 5 - Other Blue
+- 6 - Brown
+- 7 - Green
+- 8 - Purple
+- 9 - Pink
+- 10 - Orange
+- 11 - Grey
+- 12 - White
+- 13 - Yellow
+- 14 - GoldMetal
+- 15 - RoseGoldMetal
+- 16 - WhiteGoldMetal
+- 17 - BlackMetal
+- 18 - PlatinumMetal
