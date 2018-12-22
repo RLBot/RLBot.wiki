@@ -22,6 +22,10 @@ Additionally you might need to run as a Windows administrator
 
 Probably another antivirus problem. Please see https://github.com/RLBot/RLBot/wiki/Antivirus-Notes for help dealing with this.
 
+### OSError: [WinError 225] Operation did not complete successfully because the file contains a virus or potentially unwanted software
+
+Please see https://github.com/RLBot/RLBot/wiki/Antivirus-Notes for help dealing with this.
+
 ### java.lang.UnsatisfiedLinkError: A dynamic link library (DLL) initialization routine failed.
 
 You may need to run your .bat files as administrator to get past this error.
