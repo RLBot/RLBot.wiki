@@ -3,6 +3,8 @@ Rocket League is made in Unreal Engine, which means any dimensions will be in un
 ## Basic Dimensions
 **WARNING:** Note that, the X axis is left and it is not the normal cartesian layout.
 
+**Note:** For scratch divide the values by 32.
+
 Rocket League uses a coordinate system (X,Y,Z), where Z is upwards. Note also that **negative Y is towards Blue's goal (team 0)**.
 
 * Floor: 0
