@@ -47,8 +47,8 @@ You should test all the bots beforehand.
 
 ### .NET / C# Bots
 
-- In the ideal case, if they followed https://github.com/RLBot/RLBotCSharpExample/wiki/Auto-Launching successfully, you will only need to load the cfg file like you would for a python bot.
-- Otherwise, you will need to locate the .exe file in the submission and run it manually. The rlbot framework output will hint about this.
+- In the ideal case, if they followed https://github.com/RLBot/RLBotCSharpExample/wiki/Auto-Launching successfully, you will only need to load the cfg file like you would for a Python bot.
+- Otherwise, you will need to locate the .exe file in the submission and run it manually. The RLBot framework output will hint about this.
 - Make sure the bot's port is different from the rest of the bots.
 
 ### Java Bots
@@ -56,21 +56,21 @@ You should test all the bots beforehand.
 Prerequisite: You will need to have the Java Runtime Environment (JRE) installed. You are likely to need the latest one (Java 11 at time of writing) in case any of the botmakers compiled with it.
 
 You hopefully received a zip file for each bot. Extract it somewhere and consult the README. 
-- In the ideal case, if they followed https://github.com/RLBot/RLBotJavaExample/wiki/Auto-Launching-Java successfully, you will only need to load the cfg file like you would for a python bot.
-- Otherwise, you will need to locate the .bat file associated with the java portion of their bot and run it manually. The rlbot framework output will hint about this.
+- In the ideal case, if they followed https://github.com/RLBot/RLBotJavaExample/wiki/Auto-Launching-Java successfully, you will only need to load the cfg file like you would for a Python bot.
+- Otherwise, you will need to locate the .bat file associated with the Java portion of their bot and run it manually. The RLBot framework output will hint about this.
 - Make sure the bot's port is different from the rest of the bots.
 
 If you run into any trouble, consult https://www.youtube.com/watch?v=VHOkWVYlfa0
 
 ### Scratch Bots
 
-First, load the bot cfg files as you normally do for python bots. If the person did not submit a cfg file and you're feeling kind, you can grab standard files from the RLBotScratchInterface repository (see links above).
+First, load the bot cfg files as you normally do for Python bots. If the person did not submit a cfg file and you're feeling kind, you can grab standard files from the RLBotScratchInterface repository (see links above).
 
-You will need a browser *window* for every different .sb3 file involved in the match. Every window *must* be visible, otherwise the browser is likely to severely throttle the javascript.
+You will need a browser *window* for every different .sb3 file involved in the match. Every window *must* be visible, otherwise the browser is likely to severely throttle the JavaScript.
 
 For each sb3 file:
 - Open http://scratch.rlbot.org/ and look at the checkboxes at the top. Uncheck everything except for the player number that the scratch player is supposed to be.
-- Ensure that the connection status symbol near the checkboxes turns green. It will only connect successfully if the rlbot framework is running on your computer and the cfg / py files in the submission are correct.
+- Ensure that the connection status symbol near the checkboxes turns green. It will only connect successfully if the RLBot framework is running on your computer and the cfg / py files in the submission are correct.
 - Click the green flag to start the Scratch program.
 
 ## Streaming and Casting
