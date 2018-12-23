@@ -41,6 +41,7 @@ You should test all the bots beforehand.
 - Do they have any obvious behavior problems that might be a problem with your setup?
   - Feel free to check with the bot maker about the expected behavior.
 - Do they run properly on *both* blue and orange team? Consider running test matches of each bot vs itself.
+- Are the C#/Java bots running on different ports? Each C# and Java bot must run on a separate port from the rest of the bots.
 
 ## Running Bots
 
@@ -48,6 +49,7 @@ You should test all the bots beforehand.
 
 - In the ideal case, if they followed https://github.com/RLBot/RLBotCSharpExample/wiki/Auto-Launching successfully, you will only need to load the cfg file like you would for a python bot.
 - Otherwise, you will need to locate the .exe file in the submission and run it manually. The rlbot framework output will hint about this.
+- Make sure the bot's port is different from the rest of the bots.
 
 ### Java Bots
 
@@ -56,6 +58,7 @@ Prerequisite: You will need to have the Java Runtime Environment (JRE) installed
 You hopefully received a zip file for each bot. Extract it somewhere and consult the README. 
 - In the ideal case, if they followed https://github.com/RLBot/RLBotJavaExample/wiki/Auto-Launching-Java successfully, you will only need to load the cfg file like you would for a python bot.
 - Otherwise, you will need to locate the .bat file associated with the java portion of their bot and run it manually. The rlbot framework output will hint about this.
+- Make sure the bot's port is different from the rest of the bots.
 
 If you run into any trouble, consult https://www.youtube.com/watch?v=VHOkWVYlfa0
 
