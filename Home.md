@@ -22,5 +22,4 @@ Welcome to the RLBot wiki!
 - [Item IDs](https://github.com/RLBot/RLBot/wiki/Item-IDs)
 
 # Unofficial but Helpful Code Repositories
-- [Lobot by @Chip](https://github.com/samuelpmish/Lobot) 
 - [Utilities by @Chip](https://github.com/samuelpmish/Utilities/tree/868e203bd3b2562b5dc071f168ed31c7e411da35) 
