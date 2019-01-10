@@ -87,3 +87,6 @@ You can finally use painted items thanks to ccman32! There's a number for each c
 - 16 - WhiteGoldMetal
 - 17 - BlackMetal
 - 18 - PlatinumMetal
+
+# Need inspiration?
+[reddit.com/r/RLFashionAdvice](https://www.reddit.com/r/RLFashionAdvice/)
