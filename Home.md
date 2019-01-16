@@ -1,7 +1,12 @@
 Welcome to the RLBot wiki!
 
 # Getting Started
-- [Installation Guides](http://www.rlbot.org/)
+
+[Download our new GUI](https://drive.google.com/uc?export=download&id=1tJBsavI3MvYovSeczVRPvvVGPv4KykNG)
+ to try out some bots quick and easy!
+
+When you're ready to code:
+- [Programming Setup Guides](http://www.rlbot.org/)
 - [Video tutorials by @GooseFairy](https://youtu.be/NjJzPoo16iQ)
 - [Text tutorials by @Redox](https://www.reddit.com/r/RocketLeagueBots/comments/6vu1tr/how_to_create_a_rocket_league_bot_part_1/)
 - [Quick Chat Tutorial](https://www.reddit.com/r/RocketLeagueBots/wiki/quickchat)
