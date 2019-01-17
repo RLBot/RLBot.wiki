@@ -84,7 +84,7 @@ draw_string_2d(x, y, scale_x, scale_y, text, color)
 * color - The color of the string. See `renderer.create_color`.
 
 # renderer.draw_rect_3d
-Draws a 2D rectangle in game's 3D space. Size does not change with distance. [Example : draw_rect_3d(ball_location, 20, 20, fill, self.renderer.black())](https://gfycat.com/SharpEllipticalAmericanwirehair)
+Draws a 2D rectangle in game's 3D space. Size does not change with distance. [Example : draw_rect_3d(ball_location, 20, 20, True, self.renderer.black())](https://gfycat.com/SharpEllipticalAmericanwirehair)
 
 ```
 draw_rect_3d(location, width, height, fill, color)
