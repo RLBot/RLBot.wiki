@@ -4,6 +4,8 @@ To be a part of the zip, you just need to upload your bot into [the folder on Go
 
 You can send your email address to a discord moderator for upload permissions. To qualify:
 - Your bot must be capable of auto-run
+  - Use Python? You're all set.
+  - Other languages? We have a [Java wiki](https://github.com/RLBot/RLBotJavaExample/wiki/Auto-Launching-Java), a [C# wiki](https://github.com/RLBot/RLBotCSharpExample/wiki/Auto-Launching) and a [Scratch video](https://www.youtube.com/watch?v=4oK44syo49Y).
 - Your bot must not have any crazy external requirements (except for very common ones like Java or Google Chrome)
 - You must be willing to trim out any extra bot configs from your folder that people wouldn't care about
 
