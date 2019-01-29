@@ -76,6 +76,14 @@ gui {"validationError":"Could not parse as a valid SB2 or SB3 project.","sb2Erro
 3. Search for xWn5EppiH.9NKPVF and see if there's anything funky saved in it, and manually make a fix. For a list, you could delete the list items. For a variable, you could set it to "". 
 4. Then put the fixed version of project.json back in the zip and try uploading again.
 
+### Microsoft .NET Framework Unhandled Exception
+
+> System.ComponentModel.Win32Exception (0x80004005): Only part of a ReadProcessMemory or WriteProcessMemory request was completed
+
+Most people already have these redistributables, but you might be missing them:
+- https://go.microsoft.com/fwlink/?LinkId=746572
+- https://go.microsoft.com/fwlink/?LinkId=746571
+
 # Problems that have no error message
 
 ### When running a .bat the console just opens for a quick second then goes away
