@@ -114,9 +114,9 @@ The coordinates of the 34 boost pads (in the order that RLBot uses):
   * On the first physics tick, an instantaneous velocity increase of ~300 uu/s
   * As long as the button is held (up to 200ms), continuous acceleration of ~1400 uu/s^2 (not including gravity)
 * Maximum Car Angular Acceleration:
-  * Yaw: 9.11
-  * Pitch: 12.46
-  * Roll: 38.34
+  * Yaw: 9.11 radians/s^2
+  * Pitch: 12.46 radians/s^2
+  * Roll: 38.34 radians/s^2
 * Turn radius can be found from the following approximation of the curvature:
 ```python
 def turn_radius(v):
