@@ -101,7 +101,7 @@ The coordinates of the 34 boost pads (in the order that RLBot uses):
 
 * Gravity: 650 uu/s^2
 * Max car speed: 2300 uu/s
-* Regular speed (Forward and backwards), no boost: 1400 uu/s
+* Regular speed (Forward and backwards), no boost: 1410 uu/s
 * Car mass: 180.0 (unit is arbitrary)
 * Acceleration 
   * due to boost: 991.666 uu/s^2
