@@ -20,6 +20,7 @@ When you're ready to code:
 - [Aerial Car Control by @Chip](https://samuelpmish.github.io/notes/RocketLeague/aerial_control/)
 - [Inverted Aerial Car Control by @Chip](https://samuelpmish.github.io/notes/RocketLeague/aerial_control_inverse/)
 - [Aerial ball intercept/hit by @Chip](https://samuelpmish.github.io/notes/RocketLeague/aerial_hit/)
+- [How Car and Ball Interact by @Chip](https://samuelpmish.github.io/notes/RocketLeague/car_ball_interaction/)
 
 # Misc. Useful Resources
 - [Field Coordinates and Other Values](https://github.com/RLBot/RLBot/wiki/Useful-Game-Values)
