@@ -1,3 +1,6 @@
+More up to date list:
+https://discordapp.com/channels/348658686962696195/348658686962696196/552996770351808513
+
 # List of Item IDs in game as of 17/03/2018
 
 ### ID - AsciiLabel
