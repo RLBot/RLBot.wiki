@@ -100,6 +100,9 @@ The coordinates of the 34 boost pads (in the order that RLBot uses):
 ## Physics
 
 * Gravity: 650 uu/s^2
+  * "Low" mutator: 325
+  * "High" mutator: 1137.5
+  * "Super High" mutator: -3250
 * Max car speed: 2300 uu/s
 * Regular speed (Forward and backwards), no boost: 1410 uu/s
 * Car mass: 180.0 (unit is arbitrary)
