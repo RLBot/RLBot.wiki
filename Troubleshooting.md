@@ -80,7 +80,11 @@ gui {"validationError":"Could not parse as a valid SB2 or SB3 project.","sb2Erro
 
 > System.ComponentModel.Win32Exception (0x80004005): Only part of a ReadProcessMemory or WriteProcessMemory request was completed
 
-Most people already have these redistributables, but you might be missing them:
+![](https://i.imgur.com/BwrSdmS.png)
+
+This usually happens when Rocket League hasn't been opened yet but RLBot has started already. Launch Rocket League and run RLBot after Rocket League has started.
+
+If the above solution doesn't work, you may need to install the redistributables. Most people already have these redistributables, but you might be missing them:
 - https://go.microsoft.com/fwlink/?LinkId=746572
 - https://go.microsoft.com/fwlink/?LinkId=746571
 
