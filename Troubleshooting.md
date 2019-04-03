@@ -88,6 +88,12 @@ If the above solution doesn't work, you may need to install the redistributables
 - https://go.microsoft.com/fwlink/?LinkId=746572
 - https://go.microsoft.com/fwlink/?LinkId=746571
 
+### Cannot proceed because VCRUNTIME140.dll was not found
+
+Try downloading these (fix not confirmed):
+- https://go.microsoft.com/fwlink/?LinkId=746572
+- https://go.microsoft.com/fwlink/?LinkId=746571
+
 # Problems that have no error message
 
 ### When running a .bat the console just opens for a quick second then goes away
