@@ -7,56 +7,70 @@ https://discordapp.com/channels/348658686962696195/348658686962696196/5529967703
 
 ### Bodies
 ```
-21   - backfire
-22   - breakout
-23   - octane
-24   - paladin
-25   - road hog
-26   - gizmo
-27   - sweet tooth
-28   - x-devil
-29   - hotshot
-30   - merc
-31   - venom
-402  - takumi
-403  - dominus
-404  - scarab
-523  - zippy
-597  - delorean time machine
-600  - ripper
-607  - grog
-625  - armadillo
-723  - hogsticker
-803  - '16 batmobile
-1018 - dominus gt
-1159 - x-devil mk2
-1171 - masamune
-1172 - marauder
-1286 - aftershock
-1295 - takumi rx-t
-1300 - road hog xl
-1317 - esper
-1416 - breakout type-s
-1475 - proteus
-1478 - triton
-1533 - vulcan
-1568 - octane zsr
-1603 - twin mill iii
-1623 - bone shaker
-1624 - endo
-1675 - ice charger
-1691 - mantis
-1856 - jäger 619 rs
-1883 - imperator dt5
-1919 - centio v17
-1932 - animus gp
-2070 - werewolf
-2268 - '70 dodge charger r/t
-2269 - '99 nissan skyline gt-r r34
-2298 - samus's gunship
-2313 - mario nsr
-2665 - the dark knight rises tumbler
-2666 - '89 batmobile
+21   - Backfire
+22   - Breakout
+23   - Octane
+24   - Paladin
+25   - Road Hog
+26   - Gizmo
+27   - Sweet tooth
+28   - X-Devil
+29   - Hotshot
+30   - Merc
+31   - Venom
+402  - Takumi
+403  - Dominus
+404  - Scarab
+523  - Zippy
+597  - Delorean Time Machine
+600  - Ripper
+607  - Grog
+625  - Armadillo
+723  - Hogsticker
+803  - '16 Batmobile
+1018 - Dominus GT
+1159 - X-Devil Mk2
+1171 - Masamune
+1172 - Marauder
+1286 - Aftershock
+1295 - Takumi RX-T
+1300 - Road Hog XL
+1317 - Esper
+1416 - Breakout Type-S
+1475 - Proteus
+1478 - Triton
+1533 - Vulcan
+1568 - Octane ZSR
+1603 - Twin Mill III
+1623 - Bone Shaker
+1624 - Endo
+1675 - Ice Charger
+1691 - Mantis
+1856 - Jäger 619 RS
+1883 - Imperator DT5
+1919 - Centio V17
+1932 - Animus GP
+2070 - Werewolf
+2268 - '70 Dodge Charger r/t
+2269 - '99 Nissan Skyline GT-R R34
+2298 - Samus's Gunship
+2313 - Mario NSR
+2665 - The Dark Knight Rises Tumbler
+2666 - '89 Batmobile
+2853 - Twinzer
+2919 - Jurassic Jeep® Wrangler
+2949 - Fast 4WD
+2950 - MR11
+2951 - Gazella GT
+3031 - Cyclone
+3155 - Maverick
+3156 - Maverick G1
+3157 - Maverick GTX
+3265 - McLaren 570s
+3451 - Nimbus
+3594 - Artemis G1
+3614 - Artemis
+3622 - Artemis GXT
 ```
 
 ### Wheels
