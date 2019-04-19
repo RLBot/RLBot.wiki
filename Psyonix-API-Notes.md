@@ -1,5 +1,10 @@
 Hello everyone! We're proud to announce that the Psyonix bot API has finally been integrated into RLBot! We hope you're just as excited as we are about this milestone! 🎉
 
+## Fancy Video
+https://www.youtube.com/watch?v=NAIBFm7_8to
+
+## Details
+
 We have rolled out a pre-release version of the new RLBot to get feedback before we release fully. Scroll down to the "pre-release notes" section for instructions on trying it out! TL;DR: `pip install rlbot==1.15.0a1`
 
 Check out this diagram to get some intuition for this migration. Everything on the left staying the same or as close to the same as possible, so your bots are expected to keep working with no changes required!
