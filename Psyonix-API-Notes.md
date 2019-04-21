@@ -1,11 +1,6 @@
 Hello everyone! We're proud to announce that the Psyonix bot API has finally been integrated into RLBot! We hope you're just as excited as we are about this milestone! 🎉
 
-## Fancy Video
-https://www.youtube.com/watch?v=NAIBFm7_8to
-
 ## Details
-
-We have rolled out a pre-release version of the new RLBot to get feedback before we release fully. Scroll down to the "pre-release notes" section for instructions on trying it out! TL;DR: `pip install rlbot==1.15.0a1`
 
 Check out this diagram to get some intuition for this migration. Everything on the left staying the same or as close to the same as possible, so your bots are expected to keep working with no changes required!
 
@@ -35,16 +30,23 @@ We're aiming for a backwards compatibility with this first bot API release, so e
   - DomNomNom is working on a team communication system for bots.
   - Chip is working on advanced pathfinding for bots.
 
-## Pre-release notes
-We still need time to iron out some bugs and we need your help! If you're brave enough to try the pre-release version, update RLBot using `pip install rlbot==1.15.0a1` or change to `1.15.0a1` in your requirements.txt. This works with the latest version Rocket League, when launching RLBot from command line, old GUI, or Cleopetra. New GUI is a bit trickier and you might want to wait until we're out of alpha for that.
+## Regarding Bugs
 
-Test out your bots and report any bugs to #issues-and-bugs or the GitHub repository's Issues page: https://github.com/RLBot/RLBot/issues. We appreciate all the help we can get!
+This is a lot buggier than a normal release--RLBot broke due to a Rocket League patch and we chose to move forward with the official API rather than fix our old injection technique. Sorry for the bugs / missing features! 
 
-We don't expect to be in pre-release for too long, but please be patient while everything is sorted out and bugs are squashed!
+Please test out your bots and report any bugs to #issues-and-bugs or the GitHub repository's Issues page: https://github.com/RLBot/RLBot/issues. We appreciate all the help we can get!
 
 List of Busted Bots
 - Self-Driving Car, probably because we’re not supporting RigidBodyTick at the moment.
 - NV Derevo, don’t know why
 - KipjeBot, don’t know why
 
+### Rollback Instructions
+If it's a serious problem for you, you can roll back your Rocket League and use our old 1.14.12 version. Note that while you're on the old Rocket League, you will be unable to play online!
+
+You can do it by clicking steam://nav/console and then entering `download_depot 252950 252951 6062228629972172324`. Then read https://www.reddit.com/r/Steam/comments/611h5e/guide_how_to_download_older_versions_of_a_game_on/ starting with step 7.
+
+*And then*, once you're done with that, you'll need to pin your rlbot version to 1.14.12. If you're using the old GUI, you can accomplish that by changing this line https://github.com/RLBot/RLBotPythonExample/blob/master/requirements.txt#L3 to `rlbot==1.14.12`.
+
+## Thanks
 Thank you to everyone for sticking with the community! Of course, a massive thank you to Psyonix for supporting us and giving us the API! We can't wait to see RLBot evolve further!
