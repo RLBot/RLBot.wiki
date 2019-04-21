@@ -48,5 +48,7 @@ You can do it by clicking steam://nav/console and then entering `download_depot 
 
 *And then*, once you're done with that, you'll need to pin your rlbot version to 1.14.12. If you're using the old GUI, you can accomplish that by changing this line https://github.com/RLBot/RLBotPythonExample/blob/master/requirements.txt#L3 to `rlbot==1.14.12`.
 
+If you're using the new colorful RLBotGUI, you'll need to go find rlbot-requirements.txt in the vicinity of `C:\Users\yourname\AppData\Local\RLBotGUI\rlbot-requirements.txt` and do the change there.
+
 ## Thanks
 Thank you to everyone for sticking with the community! Of course, a massive thank you to Psyonix for supporting us and giving us the API! We can't wait to see RLBot evolve further!
