@@ -20,6 +20,28 @@ We can see here that every `get_output` call, the on-screen drawings get updated
 
 (Note: The argument names aren't exactly what appear in the framework itself, but the argument positions are the same)
 
+# Rendering a large amount
+
+There are a few limits you can hit when rendering:
+- MessageLargerThanMax
+- Not sending message to Rocket League because that would bring the bytes sent since last receive to...
+
+You can bypass the MessageLargerThanMax one by using multiple render groups. Example:
+
+```python
+self.renderer.begin_rendering('my_big_render')
+for i in range(0, 200):
+    self.renderer.draw_rect_3d(...)
+self.renderer.end_rendering()
+
+self.renderer.begin_rendering('my_big_render_part_2')
+for i in range(200, 400):
+    self.renderer.draw_rect_3d(...)
+self.renderer.end_rendering()
+```
+
+If you hit the other limit, you're out of luck.
+
 # renderer.create_color and other colors
 
 ```
