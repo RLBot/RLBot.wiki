@@ -37,9 +37,8 @@ This is a lot buggier than a normal release--RLBot broke due to a Rocket League 
 Please test out your bots and report any bugs to #issues-and-bugs or the GitHub repository's Issues page: https://github.com/RLBot/RLBot/issues. We appreciate all the help we can get!
 
 List of Busted Bots
-- Self-Driving Car, probably because we’re not supporting RigidBodyTick at the moment.
-- NV Derevo, don’t know why
-- KipjeBot, don’t know why
+- Self-Driving Car
+- NV Derevo, on some computers
 
 ### Rollback Instructions
 If it's a serious problem for you, you can roll back your Rocket League and use our old 1.14.12 version. Note that while you're on the old Rocket League, you will be unable to play online!
