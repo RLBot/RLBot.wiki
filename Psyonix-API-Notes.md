@@ -16,6 +16,7 @@ We're aiming for a backwards compatibility with this first bot API release, so e
 - The GameTickPacket will have all the same data except:
   - It will have non-interpolated values straight from the physics engine, same as RigidBodyTick!
   - Latest ball touch will always be blank for now
+  - Boost respawn timers don't work yet
 - Unfortunately, quick chat is not supported yet
 - We only support Soccer, exhibition mode at the moment.
 - The game data will currently update in memory at 60Hz, ~~regardless of Rocket League's frame rate~~ (anecdotally it seems to be capped at the frame rate). We may be able to tune that later.
