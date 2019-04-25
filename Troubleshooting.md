@@ -106,3 +106,7 @@ There are a couple possible causes for this. We recommend taking these steps to 
 ### Nothing happens when hitting the Run button in the GUI
 
 If there's really no error or any extra output after you hit the run button: Certain antivirus programs, like McAfee, Norton, etc can cause this. Please see https://github.com/RLBot/RLBot/wiki/Antivirus-Notes for help dealing with this.
+
+### Rocket League crashes right away
+
+RLBot version 1.15+ may be incompatible with Alpha Console. Try disabling Alpha Console and try again.
