@@ -33,7 +33,7 @@ Big boost pads:
 
 The coordinates of the 34 boost pads (in the order that RLBot uses):
 
-<img src="https://i.imgur.com/a/iezzVDB.png" width="315" />
+<img src="https://imgur.com/a/iezzVDB.png" width="315" />
 
 ```
 [    0.0, -4240.0, 70.0] (0)
