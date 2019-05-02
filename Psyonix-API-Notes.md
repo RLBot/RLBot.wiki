@@ -38,7 +38,6 @@ This is a lot buggier than a normal release--RLBot broke due to a Rocket League 
 Please test out your bots and report any bugs to #issues-and-bugs or the GitHub repository's Issues page: https://github.com/RLBot/RLBot/issues. We appreciate all the help we can get!
 
 List of Busted Bots
-- Self-Driving Car
 - NV Derevo, on some computers
 
 ### Rollback Instructions
