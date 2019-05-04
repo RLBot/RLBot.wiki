@@ -23,6 +23,7 @@ NOTE:  None of these take an effect currently
 - num_participants: The total number of cars that will be spawned into the match.
 - game_mode: 'Soccer', 'Hoops', 'Dropshot', 'Hockey', 'Rumble'
 - game_map, e.g. "Mannfield". [All possible values](https://github.com/RLBot/RLBot/blob/master/src/main/python/rlbot/parsing/match_settings_config_parser.py#L40-L78)
+- existing_match_behavior: 'Restart If Different', 'Restart', 'Continue And Spawn'
 
 ## Mutator Configuration
 All of these default to the "normal" value (the first in the list) if you don't specify them.
