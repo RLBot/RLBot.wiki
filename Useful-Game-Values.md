@@ -107,6 +107,7 @@ The coordinates of the 34 boost pads (in the order that RLBot uses):
 * Supersonic speed threshold: 2200 uu/s
 * Regular speed (Forward and backwards), no boost: 1410 uu/s
 * Car mass: 180.0 (unit is arbitrary)
+* Boost usage rate: 1/0.03s (takes 3 seconds to use 100 boost)
 * Acceleration 
   * due to boost: 991.666 uu/s^2
   * due to braking (any amount): -3500.0 uu/s^2
