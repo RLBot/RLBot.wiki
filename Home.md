@@ -26,6 +26,7 @@ When you're ready to code:
 - [Field Coordinates and Other Values](https://github.com/RLBot/RLBot/wiki/Useful-Game-Values)
 - [Dropshot and Related Values](https://github.com/RLBot/RLBot/wiki/Dropshot)
 - [Item IDs](https://github.com/RLBot/RLBot/wiki/Item-IDs)
+- [Ball Path Prediction](https://github.com/RLBot/RLBot/wiki/Ball-Path-Prediction)
 
 # Unofficial but Helpful Code Repositories
 - [Utilities by @Chip](https://github.com/samuelpmish/Utilities/tree/868e203bd3b2562b5dc071f168ed31c7e411da35) 
