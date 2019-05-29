@@ -8,5 +8,6 @@ Using quick chat is a little different in each language, see the specific links 
 
 ## Language-specific documentation
 - [Python](https://github.com/RLBot/RLBotPythonExample/wiki/Quickchat)
+- [Java](https://github.com/RLBot/RLBotJavaExample/wiki/Quickchat)
 
 Other languages [support quickchat](http://www.rlbot.org/Features/), we just don't have wikis yet.
