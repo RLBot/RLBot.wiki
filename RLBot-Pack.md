@@ -1,4 +1,4 @@
-The RLBot Pack is a repository holding frequently requested bots in one convenient place. The main intended users are people joining the discord looking for a fun bot to try out. It may also be useful as a way for people running streams to get an up-to-date version of your bot.
+The RLBotPack is a repository holding frequently requested bots in one convenient place. The main intended users are people joining the discord looking for a fun bot to try out. It may also be useful as a way for people running streams to get an up-to-date version of your bot.
 
 To be a part of the pack, you just need to create a pull request with your bot to [the repository](https://github.com/RLBot/RLBotPack).
 
