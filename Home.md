@@ -11,6 +11,7 @@ When you're ready to code:
 - [Text tutorials by @Redox](https://www.reddit.com/r/RocketLeagueBots/comments/6vu1tr/how_to_create_a_rocket_league_bot_part_1/)
 - [Quick Chat Tutorial](https://www.reddit.com/r/RocketLeagueBots/wiki/quickchat)
 - [Rendering Tutorial](https://github.com/RLBot/RLBot/wiki/Rendering)
+- [Playing on LAN](https://github.com/RLBot/RLBot/wiki/LAN-Setup)
 - [Frequently Asked Questions](https://github.com/RLBot/RLBot/wiki/Frequently-Asked-Questions)
 
 # Physics
