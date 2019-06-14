@@ -22,7 +22,7 @@ After learning Python, get started with the RLBot tutorial series here: https://
 
 **_Q: Can I use RLBot in online matches?_**
 
-A: No! RLBot blocks bots from going online, as we don't want to encourage crate farmers and such. Anyone trying to use RLBot with malicious intent will be banned from this Discord server.
+A: No! RLBot blocks bots from going online, as we don't want to encourage crate farmers and such. Anyone trying to use RLBot with malicious intent will be banned from this Discord server. However, LAN Matches are possible, and explained [here.](https://github.com/RLBot/RLBot/wiki/LAN-Setup)
 
 
 **_Q: My bot isn't working/I don't get any game data from RLBot/I'm getting errors._**
