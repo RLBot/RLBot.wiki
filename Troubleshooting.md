@@ -94,6 +94,9 @@ Try downloading these (fix not confirmed):
 - https://go.microsoft.com/fwlink/?LinkId=746572
 - https://go.microsoft.com/fwlink/?LinkId=746571
 
+### Import errors:
+If you run into an import error that works fine when testing outside of rlbot but crashes when loading your agent, it can most often be solved by simply moving the import statement to your agent's init method. This is helpful for libraries such as tensorflow and rlutilities
+
 # Problems that have no error message
 
 ### When running a .bat the console just opens for a quick second then goes away
