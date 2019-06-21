@@ -13,6 +13,7 @@ When you're ready to code:
 - [Rendering Tutorial](https://github.com/RLBot/RLBot/wiki/Rendering)
 - [Playing on LAN](https://github.com/RLBot/RLBot/wiki/LAN-Setup)
 - [Frequently Asked Questions](https://github.com/RLBot/RLBot/wiki/Frequently-Asked-Questions)
+- [Troubleshooting](https://github.com/RLBot/RLBot/wiki/Most-frequent-problems-and-their-solutions)
 
 # Physics
 - [Ball Physics by @Chip](https://samuelpmish.github.io/notes/RocketLeague/ball_bouncing/)
