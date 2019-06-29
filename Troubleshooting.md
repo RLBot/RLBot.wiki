@@ -1,5 +1,8 @@
 # Common error messages
 
+### FileNotFoundError [WinError 2]: The system cannot find the file specified
+This is usually an antivirus issue, especially if this error is preceded by `subprocess.Popen([os.path.join(get_dll_directory(), "RLBot.exe")])`. Please see https://github.com/RLBot/RLBot/wiki/Antivirus-Notes for help dealing with this.
+
 ### This file does not have the right sections!
 
 This usually means you used the wrong button in the GUI to load the .cfg file. For example, you will see this if you accidentally use the "Load" button in the "overall config" section to try to load a bot config file. [Use this "Load" button to load in bot .cfg files.](https://cdn.discordapp.com/attachments/348659150793736193/513514017147322368/unknown.png)
