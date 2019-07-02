@@ -10,7 +10,7 @@ Most communication happens on our discord at https://discord.gg/zbaAKPt
 #### Bot-clips channel
 Bot clips is a special channel where people are encouraged to post gifs and videos of bot gameplay. We like the content to be "mostly clips" so that anybody dropping in doesn't need to scroll very far to see something cool.
 - Please don't start conversations in bot clips.
-- A few positive messages after a cool clip are appreciated.
+- A few related messages after a cool clip are OK.
 - The mod team may delete non-clip messages in bot-clips without warning to maintain the balance.
 
 ## Competition
