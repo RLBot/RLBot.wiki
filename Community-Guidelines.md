@@ -4,6 +4,15 @@
 - Be inclusive (no racism, sexism, etc)
 - Keep everything safe-for-work
 
+### Discord
+Most communication happens on our discord at https://discord.gg/zbaAKPt
+
+#### Bot-clips channel
+Bot clips is a special channel where people are encouraged to post gifs and videos of bot gameplay. We like the content to be "mostly clips" so that anybody dropping in doesn't need to scroll very far to see something cool.
+- Please don't start conversations in bot clips.
+- A few positive messages after a cool clip are appreciated.
+- The mod team may delete non-clip messages in bot-clips without warning to maintain the balance.
+
 ## Competition
 
 We regularly run tournaments and other events where bots get ranked and programmers get kudos. The specific rules of each event are generally up to the organizer, but here are a few guidelines to promote fairness:
