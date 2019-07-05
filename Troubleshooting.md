@@ -124,7 +124,13 @@ RLBot version 1.15+ may be incompatible with Alpha Console. Try disabling Alpha 
 If you run into an import error that works fine when testing outside of rlbot but crashes when loading your agent, it can most often be solved by simply moving the import statement to your agent's init method. This is helpful for libraries such as tensorflow and rlutilities
 
 ### Frame stuttering when using RLBot
-First off, try restarting your computer or closing background applications. However, if this doesn't work, you may need to start Rocket League in RLBot mode manually. To do this, simply:
+#### Plan A
+First off, try restarting your computer or closing background applications. 
+#### Plan B
+Close or disable DropBox if you happen to be running it.
+
+#### Plan C
+If this doesn't work, you may need to start Rocket League in RLBot mode manually. To do this, simply:
 1. Open steam
 2. Right click on Rocket League in the steam library
 3. Select properties
