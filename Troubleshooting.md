@@ -1,7 +1,7 @@
 # Common error messages
 
 ### Encountered a std exception: listen
-RLBot needs to open port 50000 to work properly. If it can't access the port, you'll get stuck at the menu screen when you try to start a match, and you'll see `Encountered a std exception: listen` in the console. Sometimes rebooting can fix this. If it doesn't, there may be some other program that takes over the port first, or windows might be preventing you from using that port. We're still trying to find the best advice for this situation.
+RLBot needs to open a port to work properly. If it can't find one, you'll get stuck at the menu screen when you try to start a match, and you'll see `Encountered a std exception: listen` in the console. Sometimes rebooting can fix this. If it doesn't, there may be some other program that interferes with the port, or windows might be preventing you from using that port. We're still trying to find the best advice for this situation.
 
 ### FileNotFoundError [WinError 2]: The system cannot find the file specified
 This is usually an antivirus issue, especially if this error is preceded by `subprocess.Popen([os.path.join(get_dll_directory(), "RLBot.exe")])`. Please see https://github.com/RLBot/RLBot/wiki/Antivirus-Notes for help dealing with this.
