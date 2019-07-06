@@ -37,11 +37,11 @@ All of these default to the "normal" value (the first in the list) if you don't 
 - Ball Size: 'Default', 'Small', 'Large', 'Gigantic'
 - Ball Bounciness: 'Default', 'Low', 'High', 'Super High'
 - Boost Amount: 'Default', 'Unlimited', 'Recharge (Slow)', 'Recharge (Fast)' or 'No Boost'
-- Rumble: 'None', 'Default', 'Slow', 'Civilized', 'Desctuction Derby' or 'Spring Loaded'
+- Rumble: 'None', 'Default', 'Slow', 'Civilized', 'Desctuction Derby', 'Spring Loaded', 'Spikes Only' or 'Spike Rush'
 - Boost Strength: '1x', '1.5x', '2x', '10x'
 - Gravity: 'Default', 'Low', 'High' or 'Super High'
 - Demolish: 'Default', 'Disabled', 'Friendly Fire', 'On Contact' or 'On Contact (FF)'
-- Respawn Time: '3 seconds', '2 seconds', '1 second', 'Disable Goal Reset'
+- Respawn Time: '3 Seconds', '2 Seconds', '1 Second', 'Disable Goal Reset'
 
 ## Participant Configuration
 - participant_config_NUMBER:  The path to a participant configuration
