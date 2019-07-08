@@ -1,26 +1,28 @@
 Sometimes it can be useful to have game values while not being a bot playing within the match. The code below is some python boilerplate code to get you started implementing your own creations.
 
 
-`from rlbot.utils.structures.game_interface import GameInterface`
-`from rlbot.utils.structures.game_data_struct import GameTickPacket`
-`from rlbot.utils.logging_utils import get_logger`
-`import time`
+```
+from rlbot.utils.structures.game_interface import GameInterface
+from rlbot.utils.structures.game_data_struct import GameTickPacket
+from rlbot.utils.logging_utils import get_logger
+import time
 
-`class Observer():`
-    `def __init__(self):`
-        `self.game_interface = GameInterface(get_logger("observer"))`
-        `self.game_interface.load_interface()`
-        `self.game_interface.wait_until_loaded()`
-        `self.main()`
+class Observer():
+    def __init__(self):
+        self.game_interface = GameInterface(get_logger("observer"))
+        self.game_interface.load_interface()
+        self.game_interface.wait_until_loaded()
+        self.main()
 
-    `def main(self):`
-        `while True:`
-            `packet = GameTickPacket()`
-            `self.game_interface.update_live_data_packet(packet)`
-            `gametime = "{:.2f}".format(packet.game_info.seconds_elapsed)`
-            `print(f"{gametime} seconds have elapsed.")`
-            `time.sleep(0.1)`
+    def main(self):
+        while True:
+            packet = GameTickPacket()
+            self.game_interface.update_live_data_packet(packet)
+            gametime = "{:.2f}".format(packet.game_info.seconds_elapsed)
+            print(f"{gametime} seconds have elapsed.")
+            time.sleep(0.1)
 
 
-`if __name__ == "__main__":`
-    `obv = Observer()`
+if __name__ == "__main__":
+    obv = Observer()
+```
