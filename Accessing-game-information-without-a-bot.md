@@ -1,7 +1,7 @@
 Sometimes it can be useful to have access to game values while not being a bot playing within the match. The code below is some python boilerplate code to get you started implementing your own creations.
 
 
-```
+```python
 from rlbot.utils.structures.game_interface import GameInterface
 from rlbot.utils.structures.game_data_struct import GameTickPacket
 from rlbot.utils.logging_utils import get_logger
