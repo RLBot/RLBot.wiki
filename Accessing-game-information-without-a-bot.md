@@ -1,4 +1,4 @@
-Sometimes it can be useful to have game values while not being a bot playing within the match. The code below is some python boilerplate code to get you started implementing your own creations.
+Sometimes it can be useful to have access to game values while not being a bot playing within the match. The code below is some python boilerplate code to get you started implementing your own creations.
 
 
 ```
@@ -26,3 +26,5 @@ class Observer():
 if __name__ == "__main__":
     obv = Observer()
 ```
+
+The code above will print out the game time every 1/10th of a second. This in itself may not be very practical but it shows you how to gain access to the gameTickPacket and extract useful information from it while not being an active participant in a match.
