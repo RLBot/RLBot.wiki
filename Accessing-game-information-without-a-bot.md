@@ -28,3 +28,5 @@ if __name__ == "__main__":
 ```
 
 The code above will print out the game time every 1/10th of a second. This in itself may not be very practical but it shows you how to gain access to the gameTickPacket and extract useful information from it while not being an active participant in a match.
+
+If you run the above code, it will remain idle until a match is launched and it can connect to a game. Then it will be given packet information the same as if it were an active bot and thus begin spouting out the game time. 
