@@ -35,3 +35,7 @@ Make sure that:
 - Your antivirus software isn't interfering with RLBot (add the RLBot directory to your antivirus' exclusion list)
 - You're using a recent Python version (Python 3.6 or higher recommended) on Windows
 - If all else fails, reboot your computer
+
+**_Q: How can I access game information without being a participant?_**
+
+A: I suggest you take a look at this handy page over here: [here.](https://github.com/RLBot/RLBot/wiki/Accessing-game-information-without-a-bot)
