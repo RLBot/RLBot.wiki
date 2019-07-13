@@ -1,6 +1,6 @@
 In your bot's config file you can set your bot's display name. You can have a name of max 31 characters. If your name is too long or there is duplicates that is handled in the framework.
 
-Example (bot .cfg file):
+Example (`bot.cfg` file):
 ```
 [Locations]
 # Path to loadout config. Can use relative path from here.
@@ -13,7 +13,7 @@ python_file = ./python_example.py
 name = PythonExampleBot
 ```
 
-The field `looks_config` which should point to an appearance file. An appearance.cfg file could look like this:
+The field `looks_config` should point to an appearance file. An `appearance.cfg` file could look like this:
 
 ```
 [Bot Loadout]
@@ -52,6 +52,8 @@ goal_explosion_paint_id = 1
 Item IDs can be found [here](https://github.com/RLBot/RLBot/wiki/Item-IDs).
 
 ## Colors
+
+NOTE: The shade of the colors may not be correspond exactly with following pictures.
 
 `team_color_id` are the primary color of the car. The top left color is index 0 increasing as you go right:
 
