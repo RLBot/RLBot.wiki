@@ -86,6 +86,8 @@ draw_rect_2d(x, y, width, height, fill, color)
 * color - The color of the rectangle. See `renderer.create_color`.
 
 # renderer.draw_line_2d
+**NOTE: Currently not supported.**
+
 Draws a 2D line flat on the screen.
 
 ```
@@ -137,6 +139,8 @@ draw_line_3d(start, end, color)
 * color - The color of the line. See `renderer.create_color`.
 
 # renderer.draw_line_2d_3d
+**NOTE: Currently not supported.**
+
 Draws a 2D line which starts at screen coordinates and ends at the game's 3D coordinate. [Example : draw_line_2d_3d(0, 0, (0, 0, 0), self.renderer.black())](https://gfycat.com/ScentedQuarterlyLemming)
 
 ```
@@ -147,6 +151,8 @@ draw_line_2d_3d(start_2d_x, start_2d_y, end_3d, color)
 * color - The color of the line. See `renderer.create_color`.
 
 # renderer.draw_polyline_2d
+**NOTE: Currently not supported.**
+
 Draws multiple connected 2D lines flat on the screen. Useful for rendering paths or pictures.
 
 ```
