@@ -139,3 +139,9 @@ If this doesn't work, you may need to start Rocket League in RLBot mode manually
 6. Launch Rocket League
 7. After Rocket League has started, launch RLBot and start a match
 Note that after doing this you will need to reset your launch properties (Navigate to "Set Launch Properties" and remove the "-rlbot" text) in order to play Rocket League online.
+
+# Rare error messages
+## cannot not import 'lib' from 'numpy'
+This means that numpy failed to install correctly.
+Best way to do it is to go into the folder where RLBotGui is and run `python -m pip install numpy`
+The gui is in `C:\Users\<This person computer user>\AppData\Local\RLBotGUI\Python\`
