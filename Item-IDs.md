@@ -1,5 +1,6 @@
 # Latest List
-https://github.com/AlphaConsole/AlphaConsoleElectron/blob/public/items.json
+- Browse for items at https://rocket-league.com/items/
+- Ctrl+F for the number code at https://github.com/AlphaConsole/AlphaConsoleElectron/blob/public/items.json
 
 # Older List as of 17/03/2018
 
