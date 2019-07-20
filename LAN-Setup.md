@@ -13,7 +13,14 @@ This example will be using Hamachi and Rocket Launcher.
 ### The host
 The host will need to create a room in Hamachi, and allow others to join (tutorials can be found online)
 
-The host will also need to set up RLBot and RLBotGUI. RLBotGUI has a switch that sets the mode of the game to support LAN, enable this BEFORE running a match. To launch an RLBot LAN match, make sure to start a LAN match first, and AFTER the match has loaded, click run. Players can only join AFTER the bots have loaded in.
+The host will also need to set up RLBot and RLBotGUI. 
+
+1. Start a LAN match manually in the Rocket League in-game menu.
+2. In RLBotGUI, you will need to set Extra -> Continue And Spawn.
+3. Set up whatever bots you want in RLBotGUI.
+4. Click Start Match in RLBot GUI.
+5. Human players can only join AFTER the bots have loaded in.
+
 
 > Note: Do NOT add human players to the GUI, this will potentially crash the game.
 
