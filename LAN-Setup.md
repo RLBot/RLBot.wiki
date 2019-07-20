@@ -4,7 +4,7 @@ Requirements:
   - Any VPN for VLANs (e.g. Hamachi)
 - Client:
   - Same VPN as host
-  - A program which sets up Direct IP (e.g. Rocket Launcher)
+  - A program which sets up Direct IP (e.g. Rocket Launcher, [available here](https://drive.google.com/file/d/1w7-z4JcdVOk97Ry1W8E6i8J7H56sjSVg/view?usp=sharing))
 
 This example will be using Hamachi and Rocket Launcher.
 
