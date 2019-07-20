@@ -7,11 +7,39 @@
 ### Discord
 Most communication happens on our discord at https://discord.gg/zbaAKPt
 
+#### Code of conduct for mods
+- Protect people from harassment and spam using the minimum required force.
+- De-escalate conflicts, and don't engage in tense arguments.
+- Employ [yes-and](https://medium.com/improv4/saying-yes-and-a-principle-for-improv-business-life-fd050bccf7e3) whenever possible.
+- No power-tripping, no undue influence over people's projects. Be a servant.
+
 #### Bot-clips channel
 Bot clips is a special channel where people are encouraged to post gifs and videos of bot gameplay. We like the content to be "mostly clips" so that anybody dropping in doesn't need to scroll very far to see something cool.
 - Please don't start conversations in bot clips.
 - A few related messages after a cool clip are OK.
 - The mod team may delete non-clip messages in bot-clips without warning to maintain the balance.
+
+Tip: Post your gif in #general first so people can enjoy a discussion without pesky mod intervention, then cross-post to #bot-clips.
+
+#### Roles
+Discord users can be assigned roles, which is useful for granting privileges to different groups of people, contacting them all at once, etc.
+
+##### Language Roles
+We have roles for various supported languages.
+- When somebody asks for help, people can see at a glance what language they are probably asking about.
+- If there's a major new feature or a breaking change for a language, users of that language can be pinged.
+- Getting the role is a nice rite of passage.
+
+To gain an existing role, post video evidence of your bot in the #bot-clips channel, then a moderator will give you the role.
+
+If you have used a new language and want a role to be created for it, you need to satisfy ONE of these criteria:
+- Document and support your language so well that we can comfortably advertise it to new users on rlbot.org.
+- OR, win one of our big official tournaments.
+- OR, complete the ancient and mysterious *induction ritual*:
+  - Gather three people who have made bots in the language.
+  - Arrange an event where the bots will perform.
+  - The event must be streamed (and the bots run) by somebody unfamiliar with your language.
+  - By the time you're done, your language is somewhat user-friendly and popular, in theory.
 
 ## Competition
 
