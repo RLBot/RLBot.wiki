@@ -25,7 +25,7 @@ Tip: Post your gif in #general first so people can enjoy a discussion without pe
 Discord users can be assigned roles, which is useful for granting privileges to different groups of people, contacting them all at once, etc.
 
 ##### Language Roles
-We have roles for various supported languages.
+We have roles for users of various supported languages.
 - When somebody asks for help, people can see at a glance what language they are probably asking about.
 - If there's a major new feature or a breaking change for a language, users of that language can be pinged.
 - Getting the role is a nice rite of passage.
