@@ -38,7 +38,7 @@ If you have used a new language and want a role to be created for it, you need t
 - OR, complete the ancient and mysterious *induction ritual*:
   - Gather three people who have made bots in the language.
   - Arrange an event where the bots will perform.
-  - The event must be streamed (and the bots run) by somebody unfamiliar with your language.
+  - The event must be streamed (and the bots run) by somebody who has never made a bot in that language.
   - By the time you're done, your language is somewhat user-friendly and popular, in theory.
 
 ## Competition
