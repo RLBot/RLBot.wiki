@@ -137,7 +137,8 @@ If this doesn't work, you may need to start Rocket League in RLBot mode manually
 4. Click "Set Launch Properties"
 5. Type "-rlbot" into the box
 6. Launch Rocket League
-7. After Rocket League has started, launch RLBot and start a match
+7. After Rocket League has started, launch RLBot and start a match.
+
 Note that after doing this you will need to reset your launch properties (Navigate to "Set Launch Properties" and remove the "-rlbot" text) in order to play Rocket League online.
 
 # Rare error messages
