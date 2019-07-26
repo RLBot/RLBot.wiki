@@ -53,7 +53,7 @@ The arena is a regular hexagon except its rounded corners. Here are some dimensi
 
 Note that the tiles on the boundaries are not complete - the rounded base of the walls overlaps the tiles to varying degrees (approximately 30-40% of the tile is overlapped, and the tile centrepoints are always visible). 
 
-You may notice that tiles' location are at z=0, but floor level is z=3.2. This is because the tiles has a thickness.
+You may notice that tiles' location are at z=0, but floor level is z=3.2. This is because the tiles have a thickness.
 
 #### Within arena script
 Here's a small script to check if a point is within the arena:
