@@ -78,16 +78,11 @@ The coordinates of the 34 boost pads (in the order that RLBot uses):
 ## Spawn Locations
 | Kickoff         | Blue                              | Orange                            |
 |-----------------|-----------------------------------|-----------------------------------|
-| Right corner    | loc: (-1952, -2464), yaw: 0.25 pi | loc: (1952, 2464), yaw: -0.75 pi  |
-| Left corner     | loc: (1952, -2464), yaw: 0.75 pi  | loc: (-1952, 2464), yaw: -0.25 pi |
+| Right corner    | loc: (-2048, -2560), yaw: 0.25 pi | loc: (2048, 2560), yaw: -0.75 pi  |
+| Left corner     | loc: (2048, -2560), yaw: 0.75 pi  | loc: (-2048, 2560), yaw: -0.25 pi |
 | Back right      | loc: (-256.0, -3840), yaw: 0.5 pi | loc: (256.0, 3840), yaw: -0.5 pi  |
 | Back left       | loc: (256.0, -3840), yaw: 0.5 pi  | loc: (-256.0, 3840), yaw: -0.5 pi |
 | Far back center | loc: (0.0, -4608), yaw: 0.5 pi    | loc: (0.0, 4608), yaw: -0.5 pi    |
-
-**NOTE:** The right and left corner kickoff locations varies from map to map.
-* ChampionsField, Farmstead, StarbaseArc, DFHStadium, SaltyShores, and Wasteland: (±1952, ±2464).
-* Mannfield, BeckwithPark, AquaDome, NeoTokyo, and UtopiaColiseum: (±2048, ±2560).
-* UrbanCentral: (±1920, ±2432).
 
 | Demolished      | Blue                              | Orange                            |
 |-----------------|-----------------------------------|-----------------------------------|
