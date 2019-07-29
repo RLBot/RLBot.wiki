@@ -1,24 +1,12 @@
 Q: I'm new to ML, where should I start?
 
-A: There are lots of resources pinned to the ml-discussion channel of the RLBot discord.
+A: There are a lot of helpful resources pinned to the ml-discussion channel of the [RLBot discord](https://discord.gg/S2Y2Kdr).
 
 ***
 
-Q: Can I use Reinforcement Learning to make a bot?
+Q: What can I use ML for in Rocket League?
 
-A: The game can't be run headless or sped up beyond a certain point, so the necessary training time is unattainable at the moment.
-
-***
-
-Q: Can't I to use a tiered reward function for Reinforcement Learning to speed it up?
-
-A: It took OpenAI Five 45,000 years of DoTA 2 time to learn. There is not much that can be done in RL without speeding up the game.
-
-***
-
-Q: Can I make a clone of Rocket League for training and then transfer it to the real game?
-
-A: Differences between the two would propagate through the learning process. It would be very difficult to do correctly.
+A: Lots of things! Optimizing mechanics (wave-dashing, aerials, power-sliding, etc), analyzing replays (predicting shot percentages, car positions, etc), and much more. The sky is the limit if you put your mind to it!
 
 ***
 
@@ -28,18 +16,31 @@ A: Not all player inputs are available in replays, so a controller for a bot can
 
 ***
 
-Q: Can we get pros to send us replays and train a bot off of those?
-
-A: The number of replays required for that to be useful would be in the tens of thousands. Technically yes, practically no.
-
-***
-
 Q: Can player inputs be inferred between frames in replays?
 
-A: To a certain extent, but not perfectly.
+A: Maybe! There have been attempts, but no one has managed to do it yet. You could be the first!
 
 ***
 
-Q: So what _**can**_ be done with ML in rocket league?
+Q: Can we get pros to send us replays and train a bot off of those?
 
-A: Lots of things! Finding the optimal way to rotate between orientations, predicting shot percentages, controlling a bot through hard-coded scripts, the sky is the limit if you put your mind to it!
+A: The number of replays required for that to be useful would be in the tens of thousands. It is unlikely that a bot could be trained directly from them, but there are many interesting things you could do with high level replays!
+
+***
+
+Q: Can I make a clone of Rocket League for training and then transfer it to the real game?
+
+A: It would be quite the project to clone Rocket League, but there is no reason that would not work with a little elbow grease!
+
+***
+
+Q: Can I use Reinforcement Learning to make a bot?
+
+A: The game can't be run headless or sped up beyond a certain point, so the necessary training time is unattainable at the moment.
+
+***
+
+Q: Can't I use a tiered reward function for Reinforcement Learning to speed it up?
+
+A: It took OpenAI Five 45,000 years of DoTA 2 time to learn. There is not much that can be done in RL without speeding up the game.
+
