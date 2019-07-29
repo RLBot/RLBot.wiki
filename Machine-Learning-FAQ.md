@@ -22,21 +22,15 @@ A: Differences between the two would propagate through the learning process. It 
 
 ***
 
-Q: What can be done with replays?
+Q: Can something be done with the replays available at [calculated.gg](https://calculated.gg/)?
 
-A: While a controller for a bot can't be trained from them, there are tons of other options. Get creative!
+A: Not all player inputs are available in replays, so a controller for a bot can't be trained directly. However, there are tons of other options. Be creative!
 
 ***
 
 Q: Can we get pros to send us replays and train a bot off of those?
 
 A: The number of replays required for that to be useful would be in the tens of thousands. Technically yes, practically no.
-
-***
-
-Q: Can I train a bot off the replays available at calculated.gg?
-
-A: In-game replays do not contain all of the per-frame player input data, so a bot can't be trained purely off of replays.
 
 ***
 
