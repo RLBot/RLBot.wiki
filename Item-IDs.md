@@ -8,70 +8,85 @@
 
 ### Bodies
 ```
+Octane hitbox:
 21   - Backfire
-22   - Breakout
 23   - Octane
-24   - Paladin
 25   - Road Hog
 26   - Gizmo
-27   - Sweet tooth
-28   - X-Devil
-29   - Hotshot
+27   - Sweet tooth*
 30   - Merc
-31   - Venom
 402  - Takumi
-403  - Dominus
 404  - Scarab
 523  - Zippy
-597  - Delorean Time Machine
-600  - Ripper
 607  - Grog
 625  - Armadillo
 723  - Hogsticker
-803  - '16 Batmobile
-1018 - Dominus GT
-1159 - X-Devil Mk2
-1171 - Masamune
 1172 - Marauder
-1286 - Aftershock
 1295 - Takumi RX-T
 1300 - Road Hog XL
-1317 - Esper
-1416 - Breakout Type-S
 1475 - Proteus
 1478 - Triton
 1533 - Vulcan
 1568 - Octane ZSR
-1603 - Twin Mill III
 1623 - Bone Shaker
-1624 - Endo
-1675 - Ice Charger
-1691 - Mantis
-1856 - Jäger 619 RS
-1883 - Imperator DT5
-1919 - Centio V17
-1932 - Animus GP
-2070 - Werewolf
-2268 - '70 Dodge Charger r/t
-2269 - '99 Nissan Skyline GT-R R34
-2298 - Samus's Gunship
-2313 - Mario NSR
+2313 - Mario NSR*
 2665 - The Dark Knight Rises Tumbler
-2666 - '89 Batmobile
 2853 - Twinzer
 2919 - Jurassic Jeep® Wrangler
 2949 - Fast 4WD
+4284 - Fennec
+
+Batmobile/Plank hitbox:
+24   - Paladin
+803  - '16 Batmobile
+1603 - Twin Mill III
+1691 - Mantis
+1919 - Centio V17
+3594 - Artemis G1
+3614 - Artemis
+3622 - Artemis GXT
+
+Hybrid hitbox:
+28   - X-Devil
+31   - Venom
+1159 - X-Devil Mk2
+1317 - Esper
+1624 - Endo
+1856 - Jäger 619 RS
+2269 - '99 Nissan Skyline GT-R R34
+3451 - Nimbus
+
+Breakout hitbox:
+22   - Breakout
+1416 - Breakout Type-S
+1932 - Animus GP
+2298 - Samus's Gunship*
+3031 - Cyclone
+
+Dominus hitbox:
+29   - Hotshot
+403  - Dominus
+597  - Delorean Time Machine
+600  - Ripper
+1018 - Dominus GT
+1171 - Masamune
+1286 - Aftershock
+1675 - Ice Charger
+1883 - Imperator DT5
+2070 - Werewolf
+2268 - '70 Dodge Charger r/t
+2666 - '89 Batmobile
 2950 - MR11
 2951 - Gazella GT
-3031 - Cyclone
 3155 - Maverick
 3156 - Maverick G1
 3157 - Maverick GTX
 3265 - McLaren 570s
-3451 - Nimbus
-3594 - Artemis G1
-3614 - Artemis
-3622 - Artemis GXT
+3875 - Guardian GXT
+3879 - Guardian
+3880 - Guardian G1
+4014 - KITT
+4155 - Ecto-1
 ```
 
 ### Wheels
