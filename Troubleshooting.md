@@ -144,5 +144,10 @@ Note that after doing this you will need to reset your launch properties (Naviga
 # Rare error messages
 ## cannot not import 'lib' from 'numpy'
 This means that numpy failed to install correctly.
-Best way to do it is to go into the folder where RLBotGui is and run `python -m pip install numpy`
+Best way to do it is to go into the folder where RLBotGui is and run `python.exe -m pip install numpy`
 The gui is in `C:\Users\<This person computer user>\AppData\Local\RLBotGUI\Python\`
+
+Example:
+![Changing directory to user directory](https://media.discordapp.net/attachments/348659150793736193/609126361428393998/unknown.png)
+
+![Running install command](https://media.discordapp.net/attachments/348659150793736193/609127258468122634/unknown.png)
