@@ -31,6 +31,7 @@ All of these default to the "normal" value (the first in the list) if you don't 
 - Match Length: Changes the length of the match. '5 minutes', '10 minutes', '20 minutes', 'Unlimited'
 - Max Score: Changes the number of goals needed to win. 'Unlimited', '1 Goal', '3 Goals', '5 Goals'
 - Game Speed: 'Default', 'Slo-Mo', 'Time Warp'
+- Overtime: 'Unlimited', '+5 Max, First Score', '+5 Max, Random Team'
 - Ball Max Speed: 'Default', 'Slow', 'Fast', 'Super Fast'
 - Ball Type: 'Default', 'Cube', 'Puck' or 'Basketball'
 - Ball Weight: 'Default', 'Super Light', 'Light' or 'Heavy'
