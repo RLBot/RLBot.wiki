@@ -12,7 +12,7 @@ A: Lots of things! Optimizing mechanics (wave-dashing, aerials, power-sliding, e
 
 Q: Can something be done with the replays available at [calculated.gg](https://calculated.gg/)?
 
-A: Not all player inputs are available in replays, so a controller for a bot can't be trained directly. However, there are tons of other options. Be creative!
+A: Player inputs are not available in replays, so a controller for a bot can't be trained directly. However, there are tons of other options. Be creative!
 
 ***
 
