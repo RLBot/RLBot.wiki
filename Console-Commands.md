@@ -11,6 +11,7 @@ Other languages are not supported yet.
 ### Known Console Commands
 All of these are confirmed to work as intended. Please add more as you find them!
 - `QueSaveReplay` - Creates a replay keyframe and causes a replay to be saved at the end of the match.
+- `Set WorldInfo WorldGravityZ 0.0000001` - Zero gravity (pretty much). Setting to 0 returns it to default.
 - `Stat FPS` - Turns on a little in-game FPS counter. Can be turned back off with `Stat FPS 0`
 - `ShowDebug PHYSICS` - Nice little text readout which shows you some values, and also the names of some specific classes/attributes that you can use `Set` on.
 
