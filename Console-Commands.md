@@ -12,6 +12,7 @@ Other languages are not supported yet.
 All of these are confirmed to work as intended. Please add more as you find them!
 - `QueSaveReplay` - Creates a replay keyframe and causes a replay to be saved at the end of the match.
 - `Stat FPS` - Turns on a little in-game FPS counter. Can be turned back off with `Stat FPS 0`
+- `ShowDebug PHYSICS` - Nice little text readout which shows you some values, and also the names of some specific classes/attributes that you can use `Set` on.
 
 ### Research for More Console Commands
 
