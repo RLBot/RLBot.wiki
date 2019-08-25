@@ -2,6 +2,10 @@
 
 To send a console command from a python bot, e.g. `Stat FPS`, you would do this:
 ```python
+from rlbot.utils.game_state_util import GameState
+
+# other code ...
+
 game_state = GameState(console_commands=["Stat FPS"])
 self.set_game_state(game_state)
 ```
