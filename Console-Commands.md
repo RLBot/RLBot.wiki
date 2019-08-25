@@ -1,0 +1,20 @@
+### Sending a Console Command
+
+To send a console command from a python bot, e.g. `Stat FPS`, you would do this:
+```python
+game_state = GameState(console_commands=["Stat FPS"])
+self.set_game_state(game_state)
+```
+
+Other languages are not supported yet.
+
+### Known Console Commands
+All of these are confirmed to work as intended. Please add more as you find them!
+- `QueSaveReplay` - Creates a replay keyframe and causes a replay to be saved at the end of the match.
+- `Stat FPS` - Turns on a little in-game FPS counter. Can be turned back off with `Stat FPS 0`
+
+### Research for More Console Commands
+
+Try some of these!
+
+https://www.reddit.com/r/RocketLeagueMods/comments/4vuj0h/list_of_available_console_commands/
