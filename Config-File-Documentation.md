@@ -1,31 +1,56 @@
-# About
-This is the configuration that is loaded by the bots:
+# Bot Config File
+
+## Sections
+
+### Locations
+This section is poorly named at this point, but oh well. It includes:
+- looks_config: The location of your bot's appearance config, relative to the cfg file.
+- python_file: The location of your bot's python file, relative to the cfg file.
+- logo_file: The location of an image that will represent your bot in RLBotGUI, tournament overlays, etc.
+- name: The name of your bot in-game.
+- supports_early_start: Indicates whether your bot can handle the early start system. Read below for details.
+
+### Bot Parameters
+This is mainly for bot makers to add arbitrary config values useful to them. Generally the framework doesn't care what you put here, except in the case of Scratch bots.
+
+### Details
+This section is for metadata about your bot which can be displayed to people in RLBotGUI, tournament overlays, etc.
+
+## Early Start System
+If a bot adds `supports_early_start = True` then it will be started up before the Rocket League match loads, which gives it lots of extra time. To live happily in this situation the bot MUST be able to deal with weird game tick packets, e.g.:
+- Could have unexpected bots / unexpected teams
+- The bot's index might be higher than the packet's num_cars
+- The packet may transition suddenly to a different set of cars, different game type, etc
+
+
+# Match Config File (rlbot.cfg)
+This configuration controls which bots are in the game, what arena to play on, what mutators to use, etc.
 [Example config](https://github.com/RLBot/RLBot/blob/master/rlbot.cfg)
 
-# Sections
+## Sections
 - RLBot Configuration:  Contains miscellaneous overall configurations
 - Team Configuration:  Configurations at the team level
 - Match Configuration:  Configurations for a specific match
 - Mutator Configuration:  Mutators for a specific match
 - Participant Configuration:  What participants are playing
 
-## RLBot Configuration
+### RLBot Configuration
 - extensions_path:  A path to the extension file used later on for extra game controlling needs
 
-## Team Configuration
+### Team Configuration
 NOTE:  None of these take an effect currently
 - Team Blue Color:  Changes Blue team color, use 0 to use default color
 - Team Blue Name: Changes the Team name to use instead of 'Blue'
 - Team Orange Color: Changes Blue team color, use 0 to use default color
 - Team Orange Name: Changes the Team name to use instead of 'Orange'
 
-## Match Configuration
+### Match Configuration
 - num_participants: The total number of cars that will be spawned into the match.
 - game_mode: 'Soccer', 'Hoops', 'Dropshot', 'Hockey', 'Rumble'
 - game_map, e.g. "Mannfield". [All possible values](https://github.com/RLBot/RLBot/blob/master/src/main/python/rlbot/parsing/match_settings_config_parser.py#L40-L78)
 - existing_match_behavior: 'Restart If Different', 'Restart', 'Continue And Spawn'
 
-## Mutator Configuration
+### Mutator Configuration
 All of these default to the "normal" value (the first in the list) if you don't specify them.
 
 - Match Length: Changes the length of the match. '5 minutes', '10 minutes', '20 minutes', 'Unlimited'
@@ -44,7 +69,7 @@ All of these default to the "normal" value (the first in the list) if you don't 
 - Demolish: 'Default', 'Disabled', 'Friendly Fire', 'On Contact' or 'On Contact (FF)'
 - Respawn Time: '3 Seconds', '2 Seconds', '1 Second', 'Disable Goal Reset'
 
-## Participant Configuration
+### Participant Configuration
 - participant_config_NUMBER:  The path to a participant configuration
 - participant_team_NUMBER: what team the bot is on
 - participant_type_NUMBER: the type of the bot Accepted values are "human", "rlbot", "psyonix", "party_member_bot", and "controller_passthrough", You can have up to 4 local humans and they must be activated in game or it will crash.
@@ -71,17 +96,3 @@ participant_type_1 = rlbot
 participant_bot_skill_0 = 1.0
 participant_bot_skill_1 = 1.0
 ```
-
-# Cookbook
-
-# Other Game Modes
-
-## Training Mode
-You can run your bot in training mode, e.g. free play, aerial training, custom training, etc.
-
-1. Make sure your car is on blue mode (does it have the blue color scheme in the main menu?). If not, go to garage and choose "view blue car".
-1. Start the training mode of your choice. Go ahead and spawn in.
-1. Specify the following configuration in rlbot.cfg:
-   - `num_participants = 1`
-   - `participant_type_0 = party_member_bot`
-1. Run the framework. Your car should respawn and be under RLBot control.
