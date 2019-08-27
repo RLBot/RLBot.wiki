@@ -19,6 +19,7 @@ All of these are confirmed to work as intended. Please add more as you find them
 - `Set WorldInfo TimeDilation 3` - Speeds up the game by 3 times. Can also be used to slow down the game with a number between 0 and 1. You can also use [state setting](https://github.com/RLBot/RLBot/wiki/Manipulating-Game-State) to set game speed.
 - `Stat FPS` - Turns on a little in-game FPS counter. Can be turned back off with `Stat FPS 0`
 - `ShowDebug PHYSICS` - Nice little text readout which shows you some values, and also the names of some specific classes/attributes that you can use `Set` on.
+- `Pause` - Pauses the game. Send `Pause` to unpause the game. `get_output`/`GetOutput`/`getOutput` will still be called when the game is paused.
 
 ### Research for More Console Commands
 
