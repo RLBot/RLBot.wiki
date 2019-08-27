@@ -44,6 +44,12 @@ Q: Can't I use a tiered reward function for Reinforcement Learning to speed it u
 
 A: It took OpenAI Five 45,000 years of DoTA 2 time to learn. There is not much that can be done in RL without speeding up the game.
 
+***
+
+Q: Can't we just speed up the game?
+
+A: Speeding up the game will not make any dent in the amount of data needed to learn.
+
 More in Depth:
 Deep Mind and Open AI Final test was close to 200 years per a day of game play and took around 2 months.
 So Assuming we do everything perfectly on the first run:
