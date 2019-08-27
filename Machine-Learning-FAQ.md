@@ -12,7 +12,7 @@ A: Lots of things! Optimizing mechanics (wave-dashing, aerials, power-sliding, e
 
 Q: Can something be done with the replays available at [calculated.gg](https://calculated.gg/)?
 
-A: Player inputs are not available in replays, so a controller for a bot can't be trained directly. However, there are tons of other options. Be creative!
+A: Player inputs aren't available in replays but can be estimated via tools like [carball](https://github.com/SaltieRL/carball). Tools like [Training Data Extractor](https://github.com/oxrock/TrainingDataExtractor) can be used to reformat replay data into something similar to a game tick packets used in rlbot. 
 
 ***
 
