@@ -11,6 +11,9 @@ python_file = ./python_example.py
 
 # Name of the bot in-game
 name = PythonExampleBot
+
+# Optional: Location of a logo file to to show in RLBotGUI and tournament overlays. 400x300px preferred.
+logo_file = ./logo.png
 ```
 
 The field `looks_config` should point to an appearance file. An `appearance.cfg` file could look like this:
