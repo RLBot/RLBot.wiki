@@ -44,3 +44,19 @@ Q: Can't I use a tiered reward function for Reinforcement Learning to speed it u
 
 A: It took OpenAI Five 45,000 years of DoTA 2 time to learn. There is not much that can be done in RL without speeding up the game.
 
+More in Depth:
+Deep Mind and Open AI Final test was close to 200 years per a day of game play and took around 2 months.
+So Assuming we do everything perfectly on the first run:
+We get 100x speedup by going headless
+We get 100 simultaneous contributors
+it will take 1 year to reach pro
+Math:
+`(200 * 365 * 24) / 24 / 100 / 100 * 2` = 14 months
+A little over 1 year.
+
+Some more to this.
+Rocket league runs at its lowest at 30 frames per a second.
+This would mean that to get a 100x speedup you would need your model to run at 3000 calls per a second.  Most consumer GPUs can not run machine learning models that fast.
+
+100 simultaneous contributors was used by getting the peak average value from a similar project Leela Chess.
+For some stats the community dedicated to just this single engine is the same size as the community dedicated to all of RLBot
