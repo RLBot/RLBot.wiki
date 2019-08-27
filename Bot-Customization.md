@@ -36,19 +36,6 @@ goal_explosion_id = 1971
 
 [Bot Loadout Orange]
 # Same as above, except it applies to the orange car
-
-[Bot Paint Blue]
-car_paint_id = 1
-decal_paint_id = 1
-wheels_paint_id = 1
-boost_paint_id = 1
-antenna_paint_id = 1
-hat_paint_id = 1
-trails_paint_id = 1
-goal_explosion_paint_id = 1
-
-[Bot Paint Orange]
-# Same as above, except it applies to the orange car
 ```
 
 ## Item IDs
@@ -70,9 +57,10 @@ NOTE: The shade of the colors may not be correspond exactly with following pictu
 
 Paints can be found under item ids.
 
-## Painted Items
+## Painted Items (not currently supported)
+The new Psyonix API doesn't support painted items, sorry!
 
-You can finally use painted items thanks to ccman32! There's a number for each color:
+Back when it worked, you would use a number based on this list:
 - 0 - None
 - 1 - Red
 - 2 - Green
@@ -92,6 +80,9 @@ You can finally use painted items thanks to ccman32! There's a number for each c
 - 16 - WhiteGoldMetal
 - 17 - BlackMetal
 - 18 - PlatinumMetal
+
+# Bot Logos
+Either put a file called logo.png in the same folder as your bot cfg, OR specify logo_file = ... in your bot cfg in the same section as python_file. Dimensions of 400x300 px are preferred. It will appear soon in RLBotGUI, and maybe on stream!
 
 # Need inspiration?
 [reddit.com/r/RLFashionAdvice](https://www.reddit.com/r/RLFashionAdvice/)
