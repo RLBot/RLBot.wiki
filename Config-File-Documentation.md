@@ -49,6 +49,7 @@ NOTE:  None of these take an effect currently
 - game_mode: 'Soccer', 'Hoops', 'Dropshot', 'Hockey', 'Rumble'
 - game_map, e.g. "Mannfield". [All possible values](https://github.com/RLBot/RLBot/blob/master/src/main/python/rlbot/parsing/match_settings_config_parser.py#L40-L78)
 - existing_match_behavior: 'Restart If Different', 'Restart', 'Continue And Spawn'
+- enable_lockstep: If True, the framework will wait for outputs from all bots before advancing to the next frame.
 
 ### Mutator Configuration
 All of these default to the "normal" value (the first in the list) if you don't specify them.
