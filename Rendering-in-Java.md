@@ -19,5 +19,5 @@ If we call this method in our bot's [processInput](https://github.com/RLBot/RLBo
 `draw(this)` it should result in a white rectangle in the middle of the field. Something like this:
 ![white point](https://i.ibb.co/xCjfhrZ/20190907112238-1.jpg)
 
-##Rendering large Amounts with NamedRenderer
-For rendering large amounts we need to 
+## Rendering large Amounts with NamedRenderer
+Still researched
