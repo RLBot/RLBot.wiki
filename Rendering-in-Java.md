@@ -20,4 +20,30 @@ If we call this method in our bot's [processInput](https://github.com/RLBot/RLBo
 ![white point](https://i.ibb.co/xCjfhrZ/20190907112238-1.jpg)
 
 ## Rendering large Amounts with NamedRenderer
-Still researched
+For rendering large amounts of data on the screen you want to use a `NamedRenderer`. For this you want to split your rendering into different parts that can be rendered seperately. Let's look at this example:
+
+```java
+private void draw(){
+     //Create a new rendering group
+     NamedRenderer namedRenderer = new NamedRenderer("Group1");
+     namedRenderer.startPacket();
+     //Render first part of data up to 100 drawing operations work safe
+     r.drawRectangle3d(Color.white,new Vector3(0,0,0),10,10,true);
+     r.drawRectangle3d(Color.white,new Vector3(0,0,100),10,10,true);
+     r.drawRectangle3d(Color.white,new Vector3(0,0,200),10,10,true);
+     //mark the end of your rendering part and send your drawing to RocketLeague
+     namedRenderer.finishAndSend();
+
+     //Create a second rendering group
+     NamedRenderer namedRenderer = new NamedRenderer("Group2");
+     namedRenderer.startPacket();
+     r.drawRectangle3d(Color.red,new Vector3(0,10,0),10,10,true);
+     r.drawRectangle3d(Color.red,new Vector3(0,10,100),10,10,true);
+     r.drawRectangle3d(Color.red,new Vector3(0,10,200),10,10,true);
+     namedRenderer.finishAndSend();
+}
+```
+First you create your `NamedRenderer` with a unique name. Then you have to start a new packet and after that you can safely do up to 100 drawing operations. If you exceed 100 you run into the same problems as the normal renderer. That's where the second group comes in and shines, because now you are able to do 200 drawing operations at the same time without breaking the game completely.
+
+But this method of rendering can still be dangerous if used to much. For exmaple:
+![This is what you do not want to do in RocketLeague](https://i.ibb.co/3pnLckV/20190907114044-1.jpg][img]https://i.ibb.co/3pnLckV/20190907114044-1.jpg)
