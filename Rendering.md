@@ -1,5 +1,7 @@
 An incredibly useful new addition to RLBot v4 is the rendering feature. It allows you to draw objects on screen, which can make debugging and testing your bot so much easier. For example, you could draw the predicted ball path, or draw where the bot wants to go.
 
+Rendering in other languages: [Java](https://github.com/RLBot/RLBotJavaExample/wiki/Rendering)
+
 [Example gif of rendering](https://gfycat.com/PrestigiousNaiveAndalusianhorse)
 
 The renderer object is built into the BaseAgent class, so you don't need to import anything other than the BaseAgent. Each time you want to render something, you start with `self.renderer.begin_rendering()` and end with `self.renderer.end_rendering()`. The rendering code goes in between the `begin_rendering()` and `end_rendering()`. Let's take a look at an example:
