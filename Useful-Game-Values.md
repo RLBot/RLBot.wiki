@@ -86,8 +86,10 @@ The coordinates of the 34 boost pads (in the order that RLBot uses):
 
 | Demolished      | Blue                              | Orange                            |
 |-----------------|-----------------------------------|-----------------------------------|
-| Right corner    | loc: (-2688, -4608), yaw: 0.5 pi | loc: (2688, 4608), yaw: -0.5 pi  |
-| Left corner     | loc: (2688, -4608), yaw: 0.5 pi  | loc: (-2688, 4608), yaw: -0.5 pi |
+| Right inside    | loc: (-2304, -4608), yaw: 0.5 pi  | loc: (2304, 4608), yaw: -0.5 pi   |
+| Right outside   | loc: (-2688, -4608), yaw: 0.5 pi  | loc: (2688, 4608), yaw: -0.5 pi   |
+| Left inside     | loc: (2304, -4608), yaw: 0.5 pi   | loc: (-2304, 4608), yaw: -0.5 pi  |
+| Left outside    | loc: (2688, -4608), yaw: 0.5 pi   | loc: (-2688, 4608), yaw: -0.5 pi  |
 
 ## Elevation of Objects at Rest
 * Ball: 92.75 (its radius)
