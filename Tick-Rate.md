@@ -25,8 +25,9 @@ Java will assume your desired tick rate is 60 unless you override it. This is fo
 In .NET, you can configure your bot manager as seen in this example:
 https://github.com/RLBot/RLBot/blob/652b8c3fd94b347fdc04daeb3e2c90702be30073/src/test/cs/TestBot/Program.cs#L16
 
-Here, 0 means that you wish to have your desired tick rate be unlimited. You may pass 60 or 120.
+Here, 0 means that you wish to have your desired tick rate be unlimited. You may also pass numbers like 60 or 120.
 
 ## Tips
 - You should probably specify a tick rate that divides into 120. Tournaments generally run at 120Hz or 60Hz, and if you specify something weird like 100Hz, your bot will get called at varying intervals to achieve that average.
 - In most languages, your choice of tick rate will not affect the 'freshness' of packets delivered. They should all be very fresh, about 1ms old, when they are delivered to you.
+- If your bot is slow to compute a frame, you will fall behind and potentially miss a frame, since bots generally loop on a single thread. If you desire consistency, you may wish to configure a desiredTickRate that always gives enough time for your bot logic.
