@@ -1,0 +1,32 @@
+Bots have a function like `get_output(packet)` or something similar, depending on language. This gets called some number of times per second, I will refer to this as the tick rate.
+
+There are three factors which influence tick rate:
+1. The frame rate of Rocket League. If Rocket League is running at 60 FPS, the tick rate will get capped at 60, regardless of any other settings.
+2. The PacketSendRate configuration in TARLBot.ini. This will also put a cap on your tick rate, regardless of any other settings. It is 60 by default. TARLBot.ini is typically located at `C:\Users\yourname\Documents\My Games\Rocket League\TAGame\Config\TARLBot.ini`.
+3. The desired tick rate that you've configured for your bot. Most languages allow you to add an additional cap.
+
+In other words, `actualTickRate = min(rocketLeagueFPS, packetSendRate, desiredTickRate)`
+
+## Specifying desired tick rate
+
+### Python
+In python, you can update your bot cfg file as seen in this example:
+https://github.com/RLBot/RLBot/blob/652b8c3fd94b347fdc04daeb3e2c90702be30073/src/test/python/agents/atba/atba.cfg#L9
+
+Python will assume your desired tick rate is 60 unless you override it. This is because TARLBot.ini is 60 by default, so the vast majority of bot makers have been developing and testing with 60.
+
+### Java
+In Java, you can configure your bot manager as seen in this example:
+https://github.com/RLBot/RLBot/blob/652b8c3fd94b347fdc04daeb3e2c90702be30073/src/test/java/rlbot/JavaExample.java#L20
+
+Java will assume your desired tick rate is 60 unless you override it. This is for the same reason as Python, and also because Java was hard-coded to use 60 for a long time.
+
+### .NET / C#
+In .NET, you can configure your bot manager as seen in this example:
+https://github.com/RLBot/RLBot/blob/652b8c3fd94b347fdc04daeb3e2c90702be30073/src/test/cs/TestBot/Program.cs#L16
+
+Here, 0 means that you wish to have your desired tick rate be unlimited. You may pass 60 or 120.
+
+## Tips
+- You should probably specify a tick rate that divides into 120. Tournaments generally run at 120Hz or 60Hz, and if you specify something weird like 100Hz, your bot will get called at varying intervals to achieve that average.
+- In most languages, your choice of tick rate will not affect the 'freshness' of packets delivered. They should all be very fresh, about 1ms old, when they are delivered to you.
