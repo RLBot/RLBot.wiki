@@ -8,6 +8,7 @@ To qualify:
    - Other languages? We have a [Java wiki](https://github.com/RLBot/RLBotJavaExample/wiki/Auto-Launching-Java), a [C# wiki](https://github.com/RLBot/RLBotCSharpExample/wiki/Auto-Launching) and a [Scratch video](https://www.youtube.com/watch?v=4oK44syo49Y).
 - Your bot must not have any crazy external requirements (except for very common ones like Java or Google Chrome)
 - You must be willing to trim out any extra bot configs from your folder that people wouldn't care about
+- Obey the [guidelines](https://github.com/RLBot/RLBot/wiki/Community-Guidelines)
 - **If you join the bot pack, people will be free to play against you for rank in the [braacket league](https://braacket.com/league/rlbot) whenever they want!**
 
 After you create the pull request, somebody will come along, review your bot and eventually merge it to the pack.
