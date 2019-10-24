@@ -23,6 +23,7 @@ When you're ready to code:
 - [Inverted Aerial Car Control by @Chip](https://samuelpmish.github.io/notes/RocketLeague/aerial_control_inverse/)
 - [Aerial ball intercept/hit by @Chip](https://samuelpmish.github.io/notes/RocketLeague/aerial_hit/)
 - [How Car and Ball Interact by @Chip](https://samuelpmish.github.io/notes/RocketLeague/car_ball_interaction/)
+- [How to Analyze Drivable Paths by @Chip](https://samuelpmish.github.io/notes/RocketLeague/path_analysis/)
 
 # Misc. Useful Resources
 - [Field Coordinates and Other Values](https://github.com/RLBot/RLBot/wiki/Useful-Game-Values)
