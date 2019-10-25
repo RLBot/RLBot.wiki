@@ -21,12 +21,14 @@ Rocket League uses a coordinate system (X,Y,Z), where Z is upwards. Note also th
 
 ## Boost Pads
 Small boost pads:
+* Has a height of 165uu
 * A car has to be in the Radius of 144uu to pick it up
 * 28 in total.
 * Gives 12 boost.
 * Takes 4 seconds to refresh.
 
 Big boost pads:
+* Has a height of 168uu
 * A car has to be in the Radius of 208uu to pick it up
 * 6 in total.
 * Gives 100 boost.
