@@ -33,6 +33,8 @@ custom_finish_id = 1978
 engine_audio_id = 0
 trails_id = 0
 goal_explosion_id = 1971
+primary_color_lookup = [50, 0, 200]
+secondary_color_lookup = [100, 100, 250]
 
 [Bot Loadout Orange]
 # Same as above, except it applies to the orange car
@@ -42,6 +44,12 @@ goal_explosion_id = 1971
 Item IDs can be found [here](https://github.com/RLBot/RLBot/wiki/Item-IDs).
 
 ## Colors
+
+There are two ways to specify your colors:
+1. Use `team_color_id` and `custom_color_id` to index into the swatches (see images below).
+2. Use `primary_color_lookup` and `secondary_color_lookup` to choose a swatch closest to the RGB value you provide.
+
+In either case, you're limited to the same set of colors that can be selected in-game.
 
 NOTE: The shade of the colors may not be correspond exactly with following pictures.
 
@@ -54,8 +62,6 @@ NOTE: The shade of the colors may not be correspond exactly with following pictu
 `custom_color_id` is the secondary color, also called accent. These are identical for both teams:
 
 ![](https://imgur.com/RNRFuXR.png)
-
-Paints can be found under item ids.
 
 ## Painted Items (not currently supported)
 The new Psyonix API doesn't support painted items, sorry!
