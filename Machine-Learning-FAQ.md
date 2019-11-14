@@ -66,3 +66,10 @@ This would mean that to get a 100x speedup you would need your model to run at 3
 
 100 simultaneous contributors was used by getting the peak average value from a similar project Leela Chess.
 For some stats the community dedicated to just this single engine is the same size as the community dedicated to all of RLBot
+
+***
+
+Q: Why do people normalize the inputs to a Neural network?
+
+A:
+Consider a set of input data which are all on different intervals with different means. All the weights of our NN will be initialized on the interval [-1, 1] with mean 0. The explicit scale of the inputs doesn't matter, but the relative scale between each input does matter. Consider what would happen during backpropagation if one input is on the interval [-n, n] and another input is on the interval [-n^10, n^10], the larger of the two would completely overwhelm the gradient contribution of the smaller input. To avoid this, we can scale all our inputs to be on a common interval so they all contribute equally to the gradient. Now, because each classifier is initialized with mean 0, its classification boundary must intersect 0. If the actual classification boundary for some data is centered far from 0, each classifier must be shifted to the mean of the data before it can begin orienting its classification boundary. To avoid this, we can normalize all our input data to have mean 0 so no classifiers need to be shifted.
