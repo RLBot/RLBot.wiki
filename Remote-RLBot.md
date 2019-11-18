@@ -30,6 +30,7 @@ Replace 127.0.0.1 with the address given by the person hosting Rocket League. Th
 [RLBot Configuration]
 networking_role = remote_rlbot_server
 ```
+In addition to the above config, make sure your firewall allows inbound TCP connections on port 34990.
 
 ## Architecture
 ![](https://i.imgur.com/0d6Elff.png)
