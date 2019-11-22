@@ -2,7 +2,7 @@ Welcome to the RLBot wiki!
 
 # Getting Started
 
-[Download our new GUI](https://drive.google.com/uc?export=download&id=1tJBsavI3MvYovSeczVRPvvVGPv4KykNG)
+[Download our new GUI](http://d2aly1rinbxnx9.cloudfront.net/RLBotGUI_1.0.exe)
  to try out some bots quick and easy!
 
 When you're ready to code:
