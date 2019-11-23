@@ -2,12 +2,6 @@ There are some situations where it's nice to have bot logic running on a differe
 
 This is currently NOT recommended for use outside of a LAN environment, since no latency compensation has been attempted.
 
-## Alpha Mode
-This feature is currently in alpha. If you want to try it now:
-- Use the old style RLBot setup where you install python / use the bat files
-- Run `pip uninstall rlbot` 
-- Run `pip install --index-url https://test.pypi.org/simple/ rlbot`
-
 ## Setup
 
 The rlbot.cfg file (found in the example bot repositories) now supports `networking_role` and `network_address` settings.
