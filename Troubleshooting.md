@@ -142,13 +142,12 @@ If this doesn't work, you may need to start Rocket League in RLBot mode manually
 Note that after doing this you will need to reset your launch properties (Navigate to "Set Launch Properties" and remove the "-rlbot" text) in order to play Rocket League online.
 
 # Rare error messages
-## cannot not import 'lib' from 'numpy'
-This means that numpy failed to install correctly.
-Best way to do it is to go into the folder where RLBotGui is and run `python.exe -m pip install numpy`
-The gui is in `C:\Users\<This person computer user>\AppData\Local\RLBotGUI\Python\`
-
-Example:
-
-![Changing directory to user directory](https://media.discordapp.net/attachments/348659150793736193/609126361428393998/unknown.png)
-
+## Cannot not import 'lib' from 'numpy'
+This means that numpy failed to install correctly. To fix it: 
+1. Find the folder where RLBotGUI's Python is installed. The location probably appeared in the console, it will be something like `C:\Users\<you>\AppData\Local\RLBotGUI\Python\`
+2. Open a command prompt in that location. You can do it like this: https://gyazo.com/bf7f945fcec8dc10d042d98f1040689a
+   - Make sure the command prompt opens in the right folder location. To check, you can run the command `dir` and you should see python.exe somewhere in the list.
+3. Run the command `python.exe -m pip install numpy`. If it works, you'll see output like this:
 ![Running install command](https://media.discordapp.net/attachments/348659150793736193/609127258468122634/unknown.png)
+
+Now try using RLBotGUI again.
