@@ -63,10 +63,9 @@ NOTE: The shade of the colors may not be correspond exactly with following pictu
 
 ![](https://imgur.com/RNRFuXR.png)
 
-## Painted Items (not currently supported)
-The new Psyonix API doesn't support painted items, sorry!
+## Painted Items
 
-Back when it worked, you would use a number based on this list:
+You can use a number based on this list:
 - 0 - None
 - 1 - Red
 - 2 - Green
@@ -86,6 +85,22 @@ Back when it worked, you would use a number based on this list:
 - 16 - WhiteGoldMetal
 - 17 - BlackMetal
 - 18 - PlatinumMetal
+
+These are set in your appearance cfg file. Example:
+```
+[Bot Paint Blue]
+car_paint_id = 12
+decal_paint_id = 0
+wheels_paint_id = 7	
+boost_paint_id = 7
+antenna_paint_id = 0
+hat_paint_id = 0
+trails_paint_id = 2
+goal_explosion_paint_id = 0
+
+[Bot Paint Orange]
+...
+```
 
 # Bot Logos
 Either put a file called logo.png in the same folder as your bot cfg, OR specify logo_file = ... in your bot cfg in the same section as python_file. Dimensions of 400x300 px are preferred. It will appear soon in RLBotGUI, and maybe on stream!
