@@ -112,6 +112,7 @@ More information on car bodies [in this spreadsheet](https://onedrive.live.com/v
   * "High" mutator: 1137.5
   * "Super High" mutator: 3250
 * Max car speed (boosting): 2300 uu/s
+* Max ball speed: 6000 uu/s
 * Supersonic speed threshold: 2200 uu/s
 * Regular speed (Forward and backwards), no boost: 1410 uu/s
 * Car mass: 180.0 (unit is arbitrary)
