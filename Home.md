@@ -8,6 +8,7 @@ Welcome to the RLBot wiki!
 When you're ready to code:
 - [Programming Setup Guides](http://www.rlbot.org/)
 - [Video tutorials by @GooseFairy](https://youtu.be/NjJzPoo16iQ)
+- [Video tutorials from Learn Code By Gaming](https://www.youtube.com/watch?v=DwBB7871rX0)
 - [Text tutorials by @Redox](https://www.reddit.com/r/RocketLeagueBots/comments/6vu1tr/how_to_create_a_rocket_league_bot_part_1/)
 - [Quick Chat Tutorial](https://www.reddit.com/r/RocketLeagueBots/wiki/quickchat)
 - [Rendering Tutorial](https://github.com/RLBot/RLBot/wiki/Rendering)
