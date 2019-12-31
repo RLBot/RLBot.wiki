@@ -5,6 +5,8 @@ Welcome to the RLBot wiki!
 [Download our new GUI](http://d2aly1rinbxnx9.cloudfront.net/RLBotGUI_1.0.exe)
  to try out some bots quick and easy!
 
+Join our [Discord server](https://discord.gg/q9pbsWz) to get bot help, discuss strategies, and keep up to date with bot tournaments!
+
 When you're ready to code:
 - [Programming Setup Guides](http://www.rlbot.org/)
 - [Video tutorials by @GooseFairy](https://youtu.be/NjJzPoo16iQ)
