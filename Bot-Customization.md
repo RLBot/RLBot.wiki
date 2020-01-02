@@ -40,6 +40,15 @@ secondary_color_lookup = [100, 100, 250]
 # Same as above, except it applies to the orange car
 ```
 
+## GUI Customization
+The easiest way to customize your bot appearance is via RLBotGUI. To bring up the appearance editor, click on the bot details icon and then click Edit Appearance.
+
+[![Image from Gyazo](https://i.gyazo.com/efbebc5e6b35e0131d4ee0639fa2c67b.gif)](https://gyazo.com/efbebc5e6b35e0131d4ee0639fa2c67b)
+
+It should automatically have the latest items (as soon as they are available in alphaconsole), it has a nice colorpicker for your team color and custom color and it lets you paint any paintable items. So you don't need to worry about item IDs, color IDs etc.
+
+You can also click the greeen buttons to preview your loadout in-game instantly!
+
 ## Item IDs
 Item IDs can be found [here](https://github.com/RLBot/RLBot/wiki/Item-IDs).
 
