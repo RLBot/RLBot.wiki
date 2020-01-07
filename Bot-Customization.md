@@ -1,3 +1,16 @@
+# GUI Customization
+The easiest way to customize your bot appearance is via RLBotGUI. To bring up the appearance editor, click on the bot details icon and then click Edit Appearance.
+
+[![Image from Gyazo](https://i.gyazo.com/efbebc5e6b35e0131d4ee0639fa2c67b.gif)](https://gyazo.com/efbebc5e6b35e0131d4ee0639fa2c67b)
+
+It should automatically have the latest items (as soon as they are available in alphaconsole), it has a nice colorpicker for your team color and custom color and it lets you paint any paintable items. So you don't need to worry about item IDs, color IDs etc.
+
+You can also click the greeen buttons to preview your loadout in-game instantly!
+
+**Tip:** When previewing in-game and trying multiple loadouts, sometimes the camera will lose track of your car when it respawns. You can avoid this by cycling the camera with your mouse buttons *instead* of using the number keys. With this technique it should be possible to get into a camera mode like hard-attach and have it be stable as you look at different wheels, blue car vs orange car, etc.
+
+# Manual Customization
+
 In your bot's config file you can set your bot's display name. You can have a name of max 31 characters. If your name is too long or there is duplicates that is handled in the framework.
 
 Example (`bot.cfg` file):
@@ -39,15 +52,6 @@ secondary_color_lookup = [100, 100, 250]
 [Bot Loadout Orange]
 # Same as above, except it applies to the orange car
 ```
-
-## GUI Customization
-The easiest way to customize your bot appearance is via RLBotGUI. To bring up the appearance editor, click on the bot details icon and then click Edit Appearance.
-
-[![Image from Gyazo](https://i.gyazo.com/efbebc5e6b35e0131d4ee0639fa2c67b.gif)](https://gyazo.com/efbebc5e6b35e0131d4ee0639fa2c67b)
-
-It should automatically have the latest items (as soon as they are available in alphaconsole), it has a nice colorpicker for your team color and custom color and it lets you paint any paintable items. So you don't need to worry about item IDs, color IDs etc.
-
-You can also click the greeen buttons to preview your loadout in-game instantly!
 
 ## Item IDs
 Item IDs can be found [here](https://github.com/RLBot/RLBot/wiki/Item-IDs).
