@@ -16,3 +16,4 @@ We have a feature that lets you set exact positions, velocities, etc. for the ba
 ## Language-specific documentation
 - [Python](https://github.com/RLBot/RLBotPythonExample/wiki/Manipulating-Game-State)
 - [Java](https://github.com/RLBot/RLBotJavaExample/wiki/Manipulating-Game-State)
+- [C#](https://github.com/RLBot/RLBotCSharpExample/wiki/Manipulating-Game-State)
