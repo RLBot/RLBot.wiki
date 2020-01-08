@@ -1,4 +1,4 @@
-_If you are making a bot some of these values are given in FieldInfo you can find more information on that [here](https://github.com/RLBot/RLBot/wiki/Input-and-Output-Data-(current))_
+_If you are making a bot, some of these values are given in FieldInfo. You can find more information on that [here](https://github.com/RLBot/RLBot/wiki/Input-and-Output-Data-(current))_.
 
 Rocket League is made in Unreal Engine, which means any dimensions will be in unreal units (uu).
 
