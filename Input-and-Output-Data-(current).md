@@ -3,3 +3,4 @@ All supported languages have access to the same data, though syntax and conventi
 Language-specific guides:
  - [Python](https://github.com/RLBot/RLBotPythonExample/wiki/Input-and-Output-Data)
  - [Java](https://github.com/RLBot/RLBotJavaExample/wiki/Input-and-Output-Data)
+ - [C#](https://github.com/RLBot/RLBotCSharpExample/wiki/Input-and-Output-Data)
