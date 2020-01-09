@@ -1,6 +1,6 @@
 An incredibly useful new addition to RLBot v4 is the rendering feature. It allows you to draw objects on screen, which can make debugging and testing your bot so much easier. For example, you could draw the predicted ball path, or draw where the bot wants to go.
 
-Rendering in other languages: [Java](https://github.com/RLBot/RLBotJavaExample/wiki/Rendering)
+Rendering in other languages: [Java](https://github.com/RLBot/RLBotJavaExample/wiki/Rendering), [C#](https://github.com/RLBot/RLBotCSharpExample/wiki/Rendering)
 
 [Example gif of rendering](https://gfycat.com/PrestigiousNaiveAndalusianhorse)
 
