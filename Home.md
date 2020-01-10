@@ -9,14 +9,19 @@ Join our [Discord server](https://discord.gg/q9pbsWz) to get bot help, discuss s
 
 When you're ready to code:
 - [Programming Setup Guides](http://www.rlbot.org/)
-- [Video tutorials by @GooseFairy](https://youtu.be/NjJzPoo16iQ)
-- [Video tutorials from Learn Code By Gaming](https://www.youtube.com/watch?v=DwBB7871rX0)
-- [Text tutorials by @Redox](https://www.reddit.com/r/RocketLeagueBots/comments/6vu1tr/how_to_create_a_rocket_league_bot_part_1/)
-- [Quick Chat Tutorial](https://www.reddit.com/r/RocketLeagueBots/wiki/quickchat)
-- [Rendering Tutorial](https://github.com/RLBot/RLBot/wiki/Rendering)
+- [Python video tutorials by @GooseFairy](https://youtu.be/NjJzPoo16iQ)
+- [Python video tutorials from Learn Code By Gaming](https://www.youtube.com/watch?v=DwBB7871rX0)
+- [Python text tutorials by @Redox](https://www.reddit.com/r/RocketLeagueBots/comments/6vu1tr/how_to_create_a_rocket_league_bot_part_1/)
+- [Quickchat tutorial](https://github.com/RLBot/RLBotPythonExample/wiki/Quickchat)
+- [Rendering tutorial](https://github.com/RLBot/RLBot/wiki/Rendering)
 - [Playing on LAN](https://github.com/RLBot/RLBot/wiki/LAN-Setup)
 - [Frequently Asked Questions](https://github.com/RLBot/RLBot/wiki/Frequently-Asked-Questions)
 - [Troubleshooting](https://github.com/RLBot/RLBot/wiki/Troubleshooting)
+
+Language-specific wikis:
+* [Python](https://github.com/RLBot/RLBotPythonExample/wiki)
+* [Java](https://github.com/RLBot/RLBotJavaExample/wiki)
+* [C#](https://github.com/RLBot/RLBotCSharpExample/wiki)
 
 # Physics
 - [Ball Physics by @Chip](https://samuelpmish.github.io/notes/RocketLeague/ball_bouncing/)
