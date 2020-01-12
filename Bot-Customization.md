@@ -3,7 +3,9 @@ The easiest way to customize your bot appearance is via RLBotGUI. To bring up th
 
 [![Image from Gyazo](https://i.gyazo.com/efbebc5e6b35e0131d4ee0639fa2c67b.gif)](https://gyazo.com/efbebc5e6b35e0131d4ee0639fa2c67b)
 
-It should automatically have the latest items (as soon as they are available in alphaconsole), it has a nice colorpicker for your team color and custom color and it lets you paint any paintable items. So you don't need to worry about item IDs, color IDs etc.
+[Video guide](https://www.youtube.com/watch?v=e9Puj6GU63I)
+
+The GUI should automatically have the latest items (as soon as they are available in alphaconsole), it has a nice colorpicker for your team color and custom color and it lets you paint any paintable items. So you don't need to worry about item IDs, color IDs etc.
 
 You can also click the greeen buttons to preview your loadout in-game instantly!
 
@@ -54,7 +56,10 @@ secondary_color_lookup = [100, 100, 250]
 ```
 
 ## Item IDs
-Item IDs can be found [here](https://github.com/RLBot/RLBot/wiki/Item-IDs).
+
+The GUI appearance editor uses the latest items from AlphaConsole. You can manually find the IDs by searching in this list: https://github.com/AlphaConsole/AlphaConsoleElectron/blob/public/items.json
+
+To see the items, you might want to browse at: https://rocket-league.com/items/
 
 ## Colors
 
