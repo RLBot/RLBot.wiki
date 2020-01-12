@@ -36,7 +36,7 @@ Language-specific wikis:
 # Misc. Useful Resources
 - [Field Coordinates and Other Values](https://github.com/RLBot/RLBot/wiki/Useful-Game-Values)
 - [Dropshot and Related Values](https://github.com/RLBot/RLBot/wiki/Dropshot)
-- [Item IDs](https://github.com/RLBot/RLBot/wiki/Item-IDs)
+- [Appearance Customization](https://github.com/RLBot/RLBot/wiki/Bot-Customization)
 - [Ball Path Prediction](https://github.com/RLBot/RLBot/wiki/Ball-Path-Prediction)
 - [RLBotPack](https://github.com/RLBot/RLBotPack)
 
