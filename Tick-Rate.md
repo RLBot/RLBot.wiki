@@ -1,11 +1,18 @@
 Bots have a function like `get_output(packet)` or something similar, depending on language. This gets called some number of times per second, I will refer to this as the tick rate.
 
-There are three factors which influence tick rate:
+There are several factors which influence tick rate:
 1. The frame rate of Rocket League. If Rocket League is running at 60 FPS, the tick rate will get capped at 60, regardless of any other settings.
 2. The PacketSendRate configuration in TARLBot.ini. This will also put a cap on your tick rate, regardless of any other settings. It is 60 by default. TARLBot.ini is typically located at `C:\Users\yourname\Documents\My Games\Rocket League\TAGame\Config\TARLBot.ini`.
 3. The desired tick rate that you've configured for your bot. Most languages allow you to add an additional cap.
+4. The tick rate can never be higher than 120, since this is the rate at which Rocket League simulates its physics.
 
-For tick rates 60 or under, it's safe to assume that the tick rate will be the minimum of these three factors. If you wish to use a tick rate above 60, things are a little more complicated: rocketLeagueFPS and packetSendRate start interfering with eachother. For example, if the packetSendRate is 120 and you have 180 FPS, the tick rate can drop as low as 60. To avoid this, it is best to set the packetSendRate to a high value, as the game is hard limited to sending 120 packets per second anyways. While doing this will make sure that pretty much every tick gets send to the bots, it does not guarantee that the interval between ticks is consistent. For the best results, it is recommended to also cap rocketLeagueFPS to a multiple of 120.
+This has the following implications:
+* To run bots at a tick rate of 60 or under, the tick rate can be approximated by the following formula:  
+`actualTickRate = min(rocketLeagueFPS, packetSendRate, desiredTickRate)`
+* for a tick rate of 120, the actualTickRate can be approximated by the following graph:  
+![](https://i.imgur.com/BFjihRD.png)  
+To achieve a tick rate of 120, one option would be to cap Rocket Leagues FPS to exactly a multiple of 120. However since the FPS can still vary slightly, this will still result in a small amount of packets that are lost. A better approach is to set `packetSendRate` to *at least* twice the value of the desired tick rate.
+
 
 ## Specifying desired tick rate
 
@@ -31,3 +38,4 @@ Here, 0 means that you wish to have your desired tick rate be unlimited. You may
 - You should probably specify a tick rate that divides into 120. Tournaments generally run at 120Hz or 60Hz, and if you specify something weird like 100Hz, your bot will get called at varying intervals to achieve that average.
 - In most languages, your choice of tick rate will not affect the 'freshness' of packets delivered. They should all be very fresh, about 1ms old, when they are delivered to you.
 - If your bot is slow to compute a frame, you will fall behind and potentially miss a frame, since bots generally loop on a single thread. If you desire consistency, you may wish to configure a desiredTickRate that always gives enough time for your bot logic.
+- To consistently give bots the same amount of execution time for every tick, rocket leagues fps should be locked to exactly the tick rate that you want the bots to run at. This is especially important if there are many bots running, for example in a tournament.
