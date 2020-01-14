@@ -5,7 +5,7 @@ There are three factors which influence tick rate:
 2. The PacketSendRate configuration in TARLBot.ini. This will also put a cap on your tick rate, regardless of any other settings. It is 60 by default. TARLBot.ini is typically located at `C:\Users\yourname\Documents\My Games\Rocket League\TAGame\Config\TARLBot.ini`.
 3. The desired tick rate that you've configured for your bot. Most languages allow you to add an additional cap.
 
-For tick rates 60 or under, it's safe to assume that the tick rate will be the minimum of these three factors. If you wish to use a tick rate above 60, things are a little more complicated: rocketLeagueFPS and packetSendRate start interfering with eachother: if the packetSendRate is 120 and you have 180 FPS, the tick rate can drop as low as 60. To avoid this, it is best to set the packetSendRate to a high value, as the game is hard limited to sending 120 packets per second anyways.
+For tick rates 60 or under, it's safe to assume that the tick rate will be the minimum of these three factors. If you wish to use a tick rate above 60, things are a little more complicated: rocketLeagueFPS and packetSendRate start interfering with eachother. For example, if the packetSendRate is 120 and you have 180 FPS, the tick rate can drop as low as 60. To avoid this, it is best to set the packetSendRate to a high value, as the game is hard limited to sending 120 packets per second anyways.
 
 ## Specifying desired tick rate
 
