@@ -5,6 +5,7 @@ Requirements:
 - Client:
   - Same VPN as host
   - A program which sets up Direct IP (e.g. Rocket Launcher, [available here](https://drive.google.com/file/d/1w7-z4JcdVOk97Ry1W8E6i8J7H56sjSVg/view?usp=sharing))
+    - Alternatively, the new Bakkesmod plugin [Rocket Plugin](https://bakkesplugins.com/plugins/view/26) can do the same thing.
 
 This example will be using Hamachi and Rocket Launcher.
 
