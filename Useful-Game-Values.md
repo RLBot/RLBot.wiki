@@ -35,7 +35,7 @@ Big boost pads:
   * Midfield: (3584, 0)
   * Corner: (3072, 4096)
 
-A car picks up a boost pad if car's position (center of car) enters their hitbox. This interaction is different when cars are standing still (see the [Rocket Science video on boost pad hitboxes](https://www.youtube.com/watch?v=xgfa-qZyInw))
+A car picks up a boost pad if car's position (not hitbox) enters their hitbox. This interaction is different when cars are standing still (see the [Rocket Science video on boost pad hitboxes](https://www.youtube.com/watch?v=xgfa-qZyInw))
 
 The coordinates of the 34 boost pads (in the order that RLBot uses):
 
