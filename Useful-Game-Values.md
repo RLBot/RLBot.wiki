@@ -21,21 +21,21 @@ Rocket League uses a coordinate system (X,Y,Z), where Z is upwards. Note also th
 
 ## Boost Pads
 Small boost pads:
-* Has a height of 165uu
-* A car has to be in the Radius of 144uu to pick it up
+* Hitbox is a cylinder, height of 165uu, radius of 144uu
 * 28 in total.
 * Gives 12 boost.
 * Takes 4 seconds to refresh.
 
 Big boost pads:
-* Has a height of 168uu
-* A car has to be in the Radius of 208uu to pick it up
+* Hitbox is a cylinder, height of 168uu, radius of 208uu
 * 6 in total.
 * Gives 100 boost.
 * Takes 10 seconds to refresh.
 * The pads with a z-component of 73.0 are the big pads. Mirror these coordinates to get all 6:
   * Midfield: (3584, 0)
   * Corner: (3072, 4096)
+
+A car picks up a boost pad if car's position (center of car) enters their hitbox.
 
 The coordinates of the 34 boost pads (in the order that RLBot uses):
 
