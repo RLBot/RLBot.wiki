@@ -25,7 +25,7 @@ https://github.com/RLBot/RLBotScratchInterface
 ## Community Supported Languages
 
 ### Nim
-
+https://github.com/Albus70007/NimExampleBot
 ### Go
 
 ### Lua
