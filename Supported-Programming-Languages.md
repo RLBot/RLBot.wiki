@@ -16,6 +16,7 @@ https://github.com/kipje13/CPPExampleBot
 
 ### Rust
 https://crates.io/crates/rlbot
+https://github.com/NicEastvillage/RLBotRustTemplateBot
 
 ### Scratch
 https://github.com/RLBot/RLBotScratchInterface
