@@ -8,7 +8,7 @@ https://github.com/RLBot/RLBotPythonExample
 ### Java
 https://github.com/RLBot/RLBotJavaExample
 
-### .NET
+### C# (and other .NET languages)
 https://github.com/RLBot/RLBotCSharpExample
 
 ### C++
