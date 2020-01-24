@@ -34,7 +34,10 @@ https://github.com/Albus70007/NimExampleBot
 
 Because who doesn't love drawing ascii art?
 
-Documentation:
+AsciiDots Documentation:
+https://ajanse.me/asciidots/
+
+Documentation for RLBot version of AsciiDots:
 https://docs.google.com/document/d/1z0VlHJo4bwZXGHiivSANtJAeEV2C3igEo_Mlvhcrp4U
 
 Example bot:
