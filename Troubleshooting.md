@@ -1,3 +1,44 @@
+# Problems that have no error message
+
+*Normally* there's an error message that you can search for in this wiki. In rare cases things will just crash, you can find solutions in this section.
+
+### Rocket League crashes
+
+Maybe it crashed right away, or maybe after you tried to start a match. Sometimes `std exception` will appear in the console, but that's just a side effect of the game crashing.
+
+Normally this is caused by either Alpha Console or BakkesMod. Try disabling both of those and try again.
+
+If that doesn't help, the next step in diagnosis is to look in the file at `My Documents\My Games\Rocket League\TAGame\Logs\Launch.log`. Avoid uploading it in public because it may include your real name, but you could DM it to a moderator. Normally at the end of the file there's a clue about why the game crashed.
+
+### When running a .bat the console just opens for a quick second then goes away
+
+There are a couple possible causes for this. We recommend taking these steps to get a proper error message:
+1. Open a command prompt.
+1. In the command prompt, navigate to the folder where the .bat file is located.
+1. Run the .bat file by typing `.\run-gui.bat`, for example. Any errors will stay there for you to read.
+
+### Nothing happens when hitting the Run button in the GUI
+
+If there's really no error or any extra output after you hit the run button: Certain antivirus programs, like McAfee, Norton, etc can cause this. Please see https://github.com/RLBot/RLBot/wiki/Antivirus-Notes for help dealing with this.
+
+### Frame stuttering when using RLBot
+#### Plan A
+First off, try restarting your computer or closing background applications. 
+#### Plan B
+Close or disable DropBox if you happen to be running it.
+
+#### Plan C
+If this doesn't work, you may need to start Rocket League in RLBot mode manually. To do this, simply:
+1. Open steam
+2. Right click on Rocket League in the steam library
+3. Select properties
+4. Click "Set Launch Properties"
+5. Type "-rlbot" into the box
+6. Launch Rocket League
+7. After Rocket League has started, launch RLBot and start a match.
+
+Note that after doing this you will need to reset your launch properties (Navigate to "Set Launch Properties" and remove the "-rlbot" text) in order to play Rocket League online.
+
 # Common error messages
 
 ### Encountered a std exception: listen
@@ -103,46 +144,7 @@ Try downloading these (fix not confirmed):
 ### Import errors:
 If you run into an import error that works fine when testing outside of rlbot but crashes when loading your agent, it can most often be solved by simply moving the import statement to your agent's init method. This is helpful for libraries such as tensorflow and rlutilities
 
-# Problems that have no error message
-
-### When running a .bat the console just opens for a quick second then goes away
-
-There are a couple possible causes for this. We recommend taking these steps to get a proper error message:
-1. Open a command prompt.
-1. In the command prompt, navigate to the folder where the .bat file is located.
-1. Run the .bat file by typing `.\run-gui.bat`, for example. Any errors will stay there for you to read.
-
-### Nothing happens when hitting the Run button in the GUI
-
-If there's really no error or any extra output after you hit the run button: Certain antivirus programs, like McAfee, Norton, etc can cause this. Please see https://github.com/RLBot/RLBot/wiki/Antivirus-Notes for help dealing with this.
-
-### Rocket League crashes right away
-
-RLBot version 1.15+ may be incompatible with Alpha Console. Try disabling Alpha Console and try again.
-
-### Import errors:
-If you run into an import error that works fine when testing outside of rlbot but crashes when loading your agent, it can most often be solved by simply moving the import statement to your agent's init method. This is helpful for libraries such as tensorflow and rlutilities
-
-### Frame stuttering when using RLBot
-#### Plan A
-First off, try restarting your computer or closing background applications. 
-#### Plan B
-Close or disable DropBox if you happen to be running it.
-
-#### Plan C
-If this doesn't work, you may need to start Rocket League in RLBot mode manually. To do this, simply:
-1. Open steam
-2. Right click on Rocket League in the steam library
-3. Select properties
-4. Click "Set Launch Properties"
-5. Type "-rlbot" into the box
-6. Launch Rocket League
-7. After Rocket League has started, launch RLBot and start a match.
-
-Note that after doing this you will need to reset your launch properties (Navigate to "Set Launch Properties" and remove the "-rlbot" text) in order to play Rocket League online.
-
-# Rare error messages
-## Cannot not import 'lib' from 'numpy'
+### Cannot not import 'lib' from 'numpy'
 This means that numpy failed to install correctly. To fix it: 
 1. Find the folder where RLBotGUI's Python is installed. The location probably appeared in the console, it will be something like `C:\Users\<you>\AppData\Local\RLBotGUI\Python\`
 2. Open a command prompt in that location. You can do it like this: https://gyazo.com/bf7f945fcec8dc10d042d98f1040689a
@@ -151,3 +153,5 @@ This means that numpy failed to install correctly. To fix it:
 ![Running install command](https://media.discordapp.net/attachments/348659150793736193/609127258468122634/unknown.png)
 
 Now try using RLBotGUI again.
+
+
