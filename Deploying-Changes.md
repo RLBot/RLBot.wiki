@@ -1,3 +1,5 @@
+NOTE: This page is for people working on RLBot. If you are only interested in making bots, this page does not concern you.
+
 The RLBot framework has a presence in several package repositories, e.g. [PyPI](https://pypi.org/project/rlbot/) for Python, [bintray](https://bintray.com/rlbotofficial/RLBotMaven/rlbot-framework) for Java, and [NuGet](https://www.nuget.org/packages/RLBot.Framework/) for .NET. Publishing to these repositories helps create a seamless experience for bot makers.
 
 ## Publishing Python to PyPI
