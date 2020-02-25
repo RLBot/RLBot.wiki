@@ -10,10 +10,7 @@ Publishing PyPI is done with the `publishToPyPI` gradle task.
 
 ### First time setup
 
-1. First, set up the prerequisites for running Gradle:
-   1. Make sure you've installed the Java 8 JDK or newer. Here's the [Java 10 JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk10-downloads-4416644.html).
-   1. Make sure you've [set the JAVA_HOME environment variable](https://javatutorial.net/set-java-home-windows-10).
-2. Next, create a .pypirc file in your home directory, e.g. `C:\Users\Tyler\.pypirc`. You'll need the password. See the sample file below. You can also read [the documentation](https://docs.python.org/3.6/distutils/packageindex.html#pypirc).
+1. Create a .pypirc file in your home directory, e.g. `C:\Users\Tyler\.pypirc`. You'll need the password. See the sample file below. You can also read [the documentation](https://docs.python.org/3.6/distutils/packageindex.html#pypirc).
 
 ```
 [distutils]
