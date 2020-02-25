@@ -10,7 +10,7 @@ Publishing PyPI is done with the `publishToPyPI` gradle task.
 
 ### First time setup
 
-1. Create a .pypirc file in your home directory, e.g. `C:\Users\Tyler\.pypirc`. You'll need the password. See the sample file below. You can also read [the documentation](https://docs.python.org/3.6/distutils/packageindex.html#pypirc).
+Create a .pypirc file in your home directory, e.g. `C:\Users\Tyler\.pypirc`. You'll need the password. See the sample file below. You can also read [the documentation](https://docs.python.org/3.6/distutils/packageindex.html#pypirc).
 
 ```
 [distutils]
@@ -36,14 +36,14 @@ Version and release notes are specified in https://github.com/RLBot/RLBot/blob/m
 
 You can skip this step if you're confident.
 
-1. Open a terminal in the root directory and run `gradlew.bat publishToTestPyPI`.
+1. Open a terminal in the root directory and run `publish-to-pypi-test.bat`.
 1. Verify that the new version appeared at https://test.pypi.org/project/rlbot/
 1. Run `pip uninstall rlbot` and then  `pip install --index-url https://test.pypi.org/simple/ rlbot`
 1. Verify that this version of rlbot works using a dummy project.
 
 ### Pushing the update
 
-Open a terminal in the root directory and run `gradlew.bat publishToPyPI`.
+Open a terminal in the root directory and run `publish-to-pypi-prod.bat`.
 
 ## Publishing Java to bintray
 
