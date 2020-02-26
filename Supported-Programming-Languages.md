@@ -24,10 +24,11 @@ https://github.com/RLBot/RLBotScratchInterface
 
 ## Community Supported Languages
 
+If you want to use a language not listed, Nim uses a socket intermediate bot as a bridge between the game and the Nim executable, this can be used by any other language (that can use sockets).
+
 ### Nim
 https://github.com/Albus70007/NimExampleBot
 
-If you want to use another language, Nim uses a socket intermediate bot as a bridge between the game and the Nim executable, this can be used by any other language (that can use sockets).
 ### Go
 
 ### Lua
