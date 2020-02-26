@@ -45,3 +45,13 @@ https://docs.google.com/document/d/1z0VlHJo4bwZXGHiivSANtJAeEV2C3igEo_Mlvhcrp4U
 
 Example bot:
 https://github.com/DaCoolOne/RLBotAsciiDotsExample
+
+### Brainfuck
+
+Scalable and efficient bot-making
+
+Brainfuck documentation:
+https://esolangs.org/wiki/Brainfuck
+
+Example bot:
+https://github.com/TheBlocks/RLBotBrainfuckExample
