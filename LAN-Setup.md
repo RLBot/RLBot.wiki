@@ -1,38 +1,30 @@
-Requirements:
-- Host:
-  - RLBot
-  - Any VPN for VLANs (e.g. Hamachi)
-- Client:
-  - Same VPN as host
-  - A program which sets up Direct IP (e.g. Rocket Launcher, [available here](https://drive.google.com/file/d/1w7-z4JcdVOk97Ry1W8E6i8J7H56sjSVg/view?usp=sharing))
-    - Alternatively, the new Bakkesmod plugin [Rocket Plugin](https://bakkesplugins.com/plugins/view/26) can do the same thing.
+### Requirements
+- [Hamachi](https://www.vpn.net/)
+- [BakkesMod](http://www.bakkesmod.com/)
+- [BakkesMod Rocket Plugin](https://bakkesplugins.com/plugins/view/26)
+- [RLBotGUI](http://d2aly1rinbxnx9.cloudfront.net/RLBotGUI_1.0.exe) (only needed for the host)
 
-This example will be using Hamachi and Rocket Launcher.
+### Instructions for Host
 
----
+Only the host can loads bots into the game!
 
-### The host
-The host will need to create a room in Hamachi, and allow others to join (tutorials can be found online)
-
-The host will also need to set up RLBot and RLBotGUI. 
-1. Start Rocket League with RLBot (launch a match & quit the match to the lobby).
-2. Start a LAN match manually in the Rocket League in-game menu.
-3. In RLBotGUI, you will need to set Extra -> Continue And Spawn.
-4. Set up whatever bots you want in RLBotGUI.
-5. Click Start Match in RLBot GUI.
-6. Human players can only join AFTER the bots have loaded in.
+1. Create a room in Hamachi and note the network id (tutorials can be found online).
+1. Start Rocket League with RLBotGUI (launch a match, then quit the match to the lobby).
+1. Use the Rocket Plugin to host a LAN match
+   - Setting a large team size helps, otherwise bots may de-spawn after demos.
+1. Tell your friends to join the match via Hamachi + Rocket Launcher (see below for details).
+1. In RLBotGUI, set Extra -> Existing Match Behaviour -> Continue And Spawn.
+1. Drag desired bots onto teams in RLBotGUI.
+   - Don't worry about adding human players, the bots will just be added to the existing teams. Adding human players here may actually cause problems.
+1. Click Start Match in RLBotGUI. Expect the bots to join the teams.
 
 
-> Note: Do NOT add human players to the GUI, this will potentially crash the game.
+### Instructions for Clients
 
-&nbsp;
+Use the standard procedure for joining a LAN match via Rocket Plugin. You can find more detailed tutorials elsewhere, here's a short summary:
 
-### Clients
-The clients will need to right-click the Host (after joining the network) and click "Copy IPv4 Address". This copies the IP of the host to clipboard.
-
-Clients need to set up Direct IP; To do so, run Rocket Launcher as administrator, then go to the Direct IP tab. Rocket Launcher requires WinPCap, so download and install it with the provided button.
-Once installed, simply enter the IP you copied previously, and press Run.
-
----
-
-After that you should be all set! Feel free to run any bot you'd like with your friends, and report back any bugs you find with this method!
+1. Open Hamachi and join the host's network via the network id they tell you.
+1. Right click on the host and click "Copy IPv4 Address".
+1. Open Rocket League
+1. Open the Rocket Plugin
+1. Paste the address into the "join" menu and click join.
