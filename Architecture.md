@@ -8,6 +8,10 @@
 
 ![](https://i.imgur.com/ORIVdYB.png)
 
+### Java Bot
+
+![](https://i.imgur.com/bcmmUad.png)
+
 ## Diagram Source Code
 Created at sequencediagram.org with:
 ```
