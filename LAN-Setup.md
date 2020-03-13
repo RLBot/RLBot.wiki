@@ -12,7 +12,7 @@ Only the host can loads bots into the game!
 1. Start Rocket League with RLBotGUI (launch a match, then quit the match to the lobby).
 1. Use the Rocket Plugin to host a LAN match
    - Setting a large team size helps, otherwise bots may de-spawn after demos.
-1. Tell your friends to join the match via Hamachi + Rocket Launcher (see below for details).
+1. Tell your friends to join the match via Hamachi + Rocket Plugin (see below for details).
 1. In RLBotGUI, set Extra -> Existing Match Behaviour -> Continue And Spawn.
 1. Drag desired bots onto teams in RLBotGUI.
    - Don't worry about adding human players, the bots will just be added to the existing teams. Adding human players here may actually cause problems.
