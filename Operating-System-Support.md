@@ -13,7 +13,10 @@ RLBot gained basic Linux support on 2019-09-03, and basic Mac support on 2019-12
 ### Instructions
 1. Make sure you have Python 3.6 or higher (`sudo apt install python3`).
 1. Make sure you have pip (`sudo apt install python3-pip`).
-1. `pip3 install rlbot`
-1. Clone https://github.com/RLBot/RLBotPythonExample
-1. Make sure Rocket League is **closed**.
-1. In that directory, execute `python3 run.py`.
+1. Make yourself a shell script with: 
+
+```
+pip install --upgrade rlbot rlbot_gui
+python -c "from rlbot_gui import gui; gui.start()"
+```
+Run it and expect the GUI to open. Check the windows video to see what to expect. Make sure Rocket League is **closed** before starting your first match.
