@@ -16,7 +16,7 @@ RLBot gained basic Linux support on 2019-09-03, and basic Mac support on 2019-12
 1. Make yourself a shell script with: 
 
 ```
-pip3 install --upgrade rlbot rlbot_gui
+python3 -m pip install --upgrade rlbot rlbot_gui
 python3 -c "from rlbot_gui import gui; gui.start()"
 ```
 Run it and expect the GUI to open. Check the windows video to see what to expect. Make sure Rocket League is **closed** before starting your first match.
