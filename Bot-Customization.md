@@ -141,7 +141,7 @@ class SampleLoadoutGenerator(BaseLoadoutGenerator):
     def generate_loadout(self, player_index: int, team: int) -> LoadoutConfig:
 
         # You could start with a loadout based on a cfg file in the same directory as this generator
-        loadout = self.load_cfg_file(Path('appearance'), team)
+        loadout = self.load_cfg_file(Path('appearance.cfg'), team)
 
         # Or you could start from scratch like this
         # loadout = LoadoutConfig()
