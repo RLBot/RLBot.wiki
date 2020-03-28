@@ -24,6 +24,9 @@ looks_config = ./appearance.cfg
 # Path to python file. Can use relative path from here.
 python_file = ./python_example.py
 
+# Path to a file that can dynamically generate your bot's appearance. Optional.
+loadout_generator = example_loadout_generator.py
+
 # Name of the bot in-game
 name = PythonExampleBot
 
@@ -118,6 +121,38 @@ goal_explosion_paint_id = 0
 
 [Bot Paint Orange]
 ...
+```
+
+## Loadout Generator
+**This is completely optional!**
+
+Recently we added the ability to generate your bot's loadout with a python script. This lets you choose different loadouts based on player index, randomize parts of your loadout, etc. The script is executed at the beginning of every match.
+
+To use this feature, put a line like `loadout_generator = loadout_generator_example.py` in your bot cfg file, in the [Locations] section. Then create a python file like this:
+```python
+import random
+from pathlib import Path
+
+from rlbot.agents.base_loadout_generator import BaseLoadoutGenerator
+from rlbot.matchconfig.loadout_config import LoadoutConfig
+
+
+class SampleLoadoutGenerator(BaseLoadoutGenerator):
+    def generate_loadout(self, player_index: int, team: int) -> LoadoutConfig:
+
+        # You could start with a loadout based on a cfg file in the same directory as this generator
+        loadout = self.load_cfg_file(Path('appearance'), team)
+
+        # Or you could start from scratch like this
+        # loadout = LoadoutConfig()
+
+        if player_index == 0:
+            loadout.antenna_id = 287  # use a Psyonix flag if you're the first player
+
+        loadout.team_color_id = player_index  # Different primary color depending on player index
+        loadout.paint_config.wheels_paint_id = random.choice([1, 2, 4, 5])  # Random wheel color
+
+        return loadout
 ```
 
 # Bot Logos
