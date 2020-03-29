@@ -88,24 +88,19 @@ NOTE: The shade of the colors may not be correspond exactly with following pictu
 
 You can use a number based on this list:
 - 0 - None
-- 1 - Red
-- 2 - Green
+- 1 - Crimson
+- 2 - Lime
 - 3 - Black
-- 4 - Blue
-- 5 - Other Blue
-- 6 - Brown
-- 7 - Green
+- 4 - Sky Blue
+- 5 - Cobalt
+- 6 - Burnt Sienna
+- 7 - Forest Green
 - 8 - Purple
 - 9 - Pink
 - 10 - Orange
 - 11 - Grey
-- 12 - White
-- 13 - Yellow
-- 14 - GoldMetal
-- 15 - RoseGoldMetal
-- 16 - WhiteGoldMetal
-- 17 - BlackMetal
-- 18 - PlatinumMetal
+- 12 - Titanium White
+- 13 - Saffron
 
 These are set in your appearance cfg file. Example:
 ```
