@@ -119,6 +119,7 @@ More information on car bodies [in this spreadsheet](https://onedrive.live.com/v
 * Supersonic speed threshold: 2200 uu/s
 * Max driving speed (Forward and backwards) with no boost: 1410 uu/s
 * Car mass: 180.0 (unit is arbitrary)
+* Ball mass: 30.0
 * Boost consumption rate: 33.3/s
 * Acceleration in the ground:
   * due to boost: 991.666 uu/s^2
