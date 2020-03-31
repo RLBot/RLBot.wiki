@@ -22,3 +22,7 @@ python3 -m pip install --user --upgrade rlbot rlbot_gui
 python3 -c "from rlbot_gui import gui; gui.start()"
 ```
 Run it and expect the GUI to open. Check the windows video to see what to expect. Make sure Rocket League is **closed** before starting your first match.
+
+### Troubleshooting
+- No module named setuptools: try https://stackoverflow.com/questions/14426491/python-3-importerror-no-module-named-setuptools
+- Header Python.h does not exist: try installing the package python-dev
