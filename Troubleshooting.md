@@ -2,6 +2,17 @@
 
 *Normally* there's an error message that you can search for in this wiki. In rare cases things will just crash, you can find solutions in this section.
 
+### After install, RLBot doesn't open (gets stuck updating/collecting packages)
+
+This usually happens because of:
+1. slow internet (try giving it 5 minutes)
+2. pip (python's package installer) broke
+
+If you've given it time and nothing's happened:
+1. Restart your computer and try again
+2. If that doesn't work, delete pip's cache (located in Appdata -> Local -> pip) and try again
+
+
 ### Rocket League crashes
 
 Maybe it crashed right away, or maybe after you tried to start a match. Sometimes `std exception` will appear in the console, but that's just a side effect of the game crashing.
