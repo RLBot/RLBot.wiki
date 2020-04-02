@@ -13,14 +13,6 @@ Most communication happens on our discord at https://discord.gg/zbaAKPt
 - Employ [yes-and](https://medium.com/improv4/saying-yes-and-a-principle-for-improv-business-life-fd050bccf7e3) whenever possible.
 - No power-tripping, no undue influence over people's projects. Be a servant.
 
-#### Bot-clips channel
-Bot clips is a special channel where people are encouraged to post gifs and videos of bot gameplay. We like the content to be "mostly clips" so that anybody dropping in doesn't need to scroll very far to see something cool.
-- Please don't start conversations in bot clips.
-- A few related messages after a cool clip are OK.
-- The mod team may delete non-clip messages in bot-clips without warning to maintain the balance.
-
-Tip: Post your gif in #general first so people can enjoy a discussion without pesky mod intervention, then cross-post to #bot-clips.
-
 #### Roles
 Discord users can be assigned roles, which is useful for granting privileges to different groups of people, contacting them all at once, etc.
 
