@@ -1,3 +1,16 @@
+## Announcing the Tournament
+
+Normally tournament organizers will publish some kind of rules document. Google docs has been popular for that so far. Consider including the following:
+
+- Tournament format
+- Submission deadline(s)
+- How to submit (upload to google drive folder is a popular technique)
+- Stream time and twitch channel
+- Your intended tick rate (read and understand https://github.com/RLBot/RLBot/wiki/Tick-Rate)
+- Whether or not hive mind style bots are allowed
+
+Here's an example document: https://docs.google.com/document/d/1sgaRh_KYlAUTdrSmCLFqTPUKhifiOTQiAFEPkHyOfsw/edit
+
 ## Gathering Submissions
 
 ### Python Bot Requirements
@@ -16,17 +29,18 @@ Also encourage them to do this, it'll make your life much easier: https://github
 
 ### Scratch Bot Requirements
 
-People who program their bots in Scratch should submit the following:
-- [scratch_bot.py](https://github.com/RLBot/RLBotScratchInterface/blob/master/scratch_bot/scratch_bot.py)
-- [scratch_bot.cfg](https://github.com/RLBot/RLBotScratchInterface/blob/master/scratch_bot/scratch_bot.cfg)
-- [appearance.cfg](https://github.com/RLBot/RLBotScratchInterface/blob/master/scratch_bot/appearance.cfg)
-- Their .sb3 file that they saved from scratch.rlbot.org.
+People who program their bots in Scratch should submit their whole folder.
 
 Scratch program (sb3) requirements
-- When submitting to a 1v1 tournament, the player-1 sprite should have a program that can run on blue, and the player-2 sprite should have a program that can run on orange.
+- All the tournament code should be in the player 1 sprite.
 - Clicking the green flag should be the only thing necessary to start your program.
 
-You may wish to vend a template .sb3 file for your tournament with only two player sprites. http://scratch.rlbot.org/?devMode=1 will allow you to delete the extra sprites.
+CFG file requirements
+```
+headless = True
+separate_browsers = True
+pretend_blue_team = True
+```
 
 ## Deadline Management
 
@@ -64,14 +78,9 @@ If you run into any trouble, consult https://www.youtube.com/watch?v=VHOkWVYlfa0
 
 ### Scratch Bots
 
-First, load the bot cfg files as you normally do for Python bots. If the person did not submit a cfg file and you're feeling kind, you can grab standard files from the RLBotScratchInterface repository (see links above).
+All recently-created Scratch bots should auto start with no issues, BUT often the process takes a while. Consider pausing the match until you see something like "received first input from scratch bot" in the console.
 
-You will need a browser *window* for every different .sb3 file involved in the match. Every window *must* be visible, otherwise the browser is likely to severely throttle the JavaScript.
-
-For each sb3 file:
-- Open http://scratch.rlbot.org/ and look at the checkboxes at the top. Uncheck everything except for the player number that the scratch player is supposed to be.
-- Ensure that the connection status symbol near the checkboxes turns green. It will only connect successfully if the RLBot framework is running on your computer and the cfg / py files in the submission are correct.
-- Click the green flag to start the Scratch program.
+If the bot is very old and does not auto run, they may need to do this: https://www.youtube.com/watch?v=4oK44syo49Y
 
 ## Streaming and Casting
 
@@ -89,7 +98,7 @@ A good way to do this is to start a Discord call and share your screen. If you h
 You can hit the [home] key to start rendering bot response rates in the upper left corner of Rocket League. You'll see a percentage that indicates how many of the rendered frames in Rocket League received fresh control inputs from a given bot.
 
 - If you have capped your framerate at 60fps, then you should expect to see 100% for all bots if they are performing well. - If your framerate is higher than 60, you will see percentages lower than 100 for some languages, and that's OK.
-- If you ever see a percentage above 100, that's a big concern. It may mean that there are multiple bot processes trying to control the same player. Make sure bots from the previous match are truly dead. If you're using Scratch, make sure you don't have any player numbers checked that shouldn't be.
+- If you ever see a percentage above 100, that's a big concern. It may mean that there are multiple bot processes trying to control the same player. Make sure bots from the previous match are truly dead.
 
 ## Running the tournament
 
@@ -97,10 +106,9 @@ You can hit the [home] key to start rendering bot response rates in the upper le
 
 All our bots are in their own league on Braacket on which you can also create tournaments with most formats. You can also use your own site of preference or own local program which looks more graphically pleasing. But it's recommended to keep your bracket updated during the tournament so people don't lose track.
 
-## Things to do in between games
+### Things to do in between games
 
-- Always kill all the bots using 'q' inorder to prevent ghost inputs
-- Make sure the FPS is capped to 60
+- Make sure the FPS is capped at the desired number (maybe 120)
 - Don't forget to press 'H' when the games start, so the remove the useless HUD
 - Try to check twitch/discord in case there is something wrong and do not be afraid to restart a match
 - Have fun!
