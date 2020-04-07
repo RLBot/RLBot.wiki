@@ -11,13 +11,20 @@ Rocket League uses a coordinate system (X,Y,Z), where Z is upwards. Note also th
 
 * Floor: 0
 * Center field: (0, 0)
-* Side wall: 4096
-* Back wall: 5120
-* Ceiling: 2044
-* Goal height: 642.775
+* Side wall: x=±4096
+* Side wall length: 7936
+* Back wall: y=±5120
+* Back wall length: 5888
+* Ceiling: z=2044
+* Goal height: z=642.775
 * Goal center-to-post: 892.755
+* Goal depth: 880
+* Corner wall length: 1629.174
+* The corner planes intersect the axes at ±8064 at a 45 degrees angle
 
-<img src="https://imgur.com/hrHKLnh.png" width="400" />
+For wall lengths the curvature at the intersections are ignored.
+
+<img src="https://imgur.com/IvjBEBl.png" width="600" />
 
 ## Boost Pads
 Small boost pads:
