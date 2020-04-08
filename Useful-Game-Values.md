@@ -114,6 +114,9 @@ More information on car bodies [in this spreadsheet](https://onedrive.live.com/v
 
 ## Physics
 
+**Conversion:** 1 uu = 1 cm
+(e.g. 2778 uu/s = 100 km/h)
+
 * Gravity: 650 uu/s^2
   * "Low" mutator: 325
   * "High" mutator: 1137.5
