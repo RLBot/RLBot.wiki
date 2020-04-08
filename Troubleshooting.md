@@ -152,6 +152,9 @@ Try downloading these (fix not confirmed):
 - https://go.microsoft.com/fwlink/?LinkId=746572
 - https://go.microsoft.com/fwlink/?LinkId=746571
 
+### Application Error: The application was unable to start correctly (0xc000007b).
+- Restart your computer
+
 ### Import errors:
 If you run into an import error that works fine when testing outside of rlbot but crashes when loading your agent, it can most often be solved by simply moving the import statement to your agent's init method. This is helpful for libraries such as tensorflow and rlutilities
 
