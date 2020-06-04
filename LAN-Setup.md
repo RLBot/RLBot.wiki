@@ -11,6 +11,7 @@ Only the host can loads bots into the game!
 1. Create a room in Hamachi and note the network id (tutorials can be found online).
 1. Start Rocket League with RLBotGUI (launch a match, then quit the match to the lobby).
 1. Use the Rocket Plugin to host a LAN match
+   - Press the "home" key to open the Rocket Plugin menu.
    - Setting a large team size helps, otherwise bots may de-spawn after demos.
 1. Tell your friends to join the match via Hamachi + Rocket Plugin (see below for details).
 1. In RLBotGUI, set Extra -> Existing Match Behaviour -> Continue And Spawn.
@@ -26,5 +27,5 @@ Use the standard procedure for joining a LAN match via Rocket Plugin. You can fi
 1. Open Hamachi and join the host's network via the network id they tell you.
 1. Right click on the host and click "Copy IPv4 Address".
 1. Open Rocket League
-1. Open the Rocket Plugin
+1. Open the Rocket Plugin menu with the "home" key.
 1. Paste the address into the "join" menu and click join.
