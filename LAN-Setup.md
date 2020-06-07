@@ -4,7 +4,7 @@
 - [BakkesMod Rocket Plugin](https://bakkesplugins.com/plugins/view/26)
 - [RLBotGUI](http://d2aly1rinbxnx9.cloudfront.net/RLBotGUI_1.0.exe) (only needed for the host)
 
-Quick Note: Hamachi isn't necessary if the host port forwards 7777. Then the host only has to provide their ip to the clients who enter it into rocket plugin to connect.
+Quick Note: Hamachi isn't necessary if the host port-forwards 7777. Then the host only has to provide their ip to the clients who enter it into rocket plugin to connect.
 
 ### Instructions for Host
 
