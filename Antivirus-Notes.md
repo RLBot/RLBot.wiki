@@ -34,7 +34,7 @@ You might also be having a problem with your firewall. Windows Defender Firewall
 3. Under Windows Defender Firewall, click "Allow an app through Windows Firewall"
 4. Click "Change settings" (In the top-left-ish)
 5. Click "Allow another app" (In the bottom-left-ish)
-6. Navigate to RLBotGUI.exe and select it. (The name of the file is "Created by BAT2EXE.net". I don't know why, but it is.)
+6. Navigate to RLBotGUI.exe and select it.
 7. Click "Network types..."
 8. Make sure that both Private and Public networks are checked
 9. Click "OK"
