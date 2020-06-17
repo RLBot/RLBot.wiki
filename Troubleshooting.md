@@ -50,6 +50,11 @@ If this doesn't work, you may need to start Rocket League in RLBot mode manually
 
 Note that after doing this you will need to reset your launch properties (Navigate to "Set Launch Properties" and remove the "-rlbot" text) in order to play Rocket League online.
 
+### Python Acting Super Weird
+Sometimes on Windows 10, `~\AppData\Local\Microsoft\WindowsApps` will end up on your system path, which supplies a fake python.exe taking you to the Microsoft Store. This causes bizarre things to happen, e.g. nothing at all being printed when you run `python --version`. Fix it like this:
+
+https://superuser.com/questions/1437590/typing-python-on-windows-10-version-1903-command-prompt-opens-microsoft-stor
+
 # Common error messages
 
 ### Encountered a std exception: listen
