@@ -5,6 +5,7 @@ RLBot was originally made for Windows, so Windows has the best support. Users ar
 ## Mac and Linux
 
 RLBot gained basic Linux support on 2019-09-03, and basic Mac support on 2019-12-07.
+
 RLBotGUI gained full support for Linux on 2020-06-21.
 
 - Tested in Ubuntu 18.04 and Mac High Sierra with basic python bots.
