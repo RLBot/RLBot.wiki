@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/RLBot/RLBotGUI/master/screenshots/rl-story-mode.PNG" width="700" />
+
 ## Playing Rocket League Story Mode
 
 To get started with Story Mode, install [RLBotGUI](https://github.com/RLBot/RLBotGUI#installation).
