@@ -132,6 +132,7 @@ More information on car bodies [in this spreadsheet](https://onedrive.live.com/v
 * Ball mass: 30.0
 * Boost consumption rate: 33.3/s
 * Acceleration in the ground:
+  * due to throttle: depends on velocity - https://samuelpmish.github.io/notes/RocketLeague/ground_control/#throttle
   * due to boost: 991.666 uu/s^2
   * due to braking (any amount): -3500.0 uu/s^2
   * due to slowing during zero-throttle coasting: -525.0 uu/s^2
@@ -147,7 +148,7 @@ More information on car bodies [in this spreadsheet](https://onedrive.live.com/v
   * Roll: 38.34 radians/s^2
 * Maximum car angular velocity: 5.5 radians/s
 * Maximum ball angular velocity: 6.0 radians/s
-* Turn radius can be found from the following approximation of the curvature:
+* Turn radius: https://samuelpmish.github.io/notes/RocketLeague/ground_control/#turning. Python implementation:
 ```python
 def turn_radius(v):
     if v == 0:
