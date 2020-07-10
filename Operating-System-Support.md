@@ -1,19 +1,19 @@
 ## Windows
 
-RLBot was originally made for Windows, so Windows has the best support. Users are encouraged to watch [this video](https://youtu.be/YJ69QZ-EX7k) to get started quick with RLBotGUI!
+RLBot was originally made for Windows, so Windows has the best support. Users are encouraged to watch [this video](https://youtu.be/YJ69QZ-EX7k) to get started quickly with RLBotGUI!
 
 ## Mac and Linux
 
 RLBot gained basic Linux support on 2019-09-03, and basic Mac support on 2019-12-07.
 
-RLBotGUI gained full support for Linux on 2020-06-21.
+RLBotGUI gained full support for Debian-based Linux distros on 2020-06-21.
 
 - Tested in Ubuntu 20.04 and Mac High Sierra with basic python bots.
 - Many bots and languages don't work yet.
 - Our Mac and Linux binaries may not be updated as frequently as the Windows ones.
 
-### Instructions for Linux
-RLBotGUI has it's own installer/launcher for Linux. Download [RLBotGUI.sh](https://raw.githubusercontent.com/RLBot/RLBotGUI/master/linux-install/RLBotGUI.sh) to get it.
+### Instructions for Debian-based Linux
+RLBotGUI has it's own installer/launcher for Debian-based Linux. Download [RLBotGUI.sh](https://raw.githubusercontent.com/RLBot/RLBotGUI/master/linux-install/RLBotGUI.sh) to get it.
 
 [View this page for more information](https://github.com/RLBot/RLBotGUI/tree/master/linux-install). This includes information on how to run shell scripts, and what commands need sudo in order to run.
 
