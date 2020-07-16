@@ -1,40 +1,59 @@
-Sometimes it can be useful to have access to game values, debug rendering or state setting while not being a bot playing within the match. The code below is some python boilerplate code to get you started implementing your own creations.
+Sometimes it can be useful to have access to game values, debug rendering or state setting while not being a bot playing within the match. The framework has an easy solution for that - scripts.
 
+# Scripts
+Scripts are very similiar to normal bots. They need a config file and a python executable. The config file can be loaded by RLBotGUI like a normal bot - to enable it, just click the checkbox next to its name. The script will be automatically started and terminated by the framework.
 
+Example config:
+```
+[Locations]
+script_file = ./my_script.py
+name = My Script
+
+[Details]
+description = Example script
+language = python
+```
+
+Example ``my_script.py``:
 ```python
 import time
 
-from rlbot.setup_manager import SetupManager
-from rlbot.utils.structures.game_data_struct import GameTickPacket
+from rlbot.agents.base_script import BaseScript
 from rlbot.utils.game_state_util import GameState
 
 
-class Observer():
+# Extending the BaseScript class is purely optional. It's just convenient / abstracts you away from
+# some strange classes like GameInterface
+class MyScript(BaseScript):
     def __init__(self):
-        self.manager = SetupManager()
-        self.manager.connect_to_game()
-        self.game_interface = self.manager.game_interface
-        self.main()
+        super().__init__("My Script")
 
-    def main(self):
+    def run(self):
         # state setting
-        self.game_interface.set_game_state(GameState(console_commands=["Stat FPS"]))
+        self.set_game_state(GameState(console_commands=["Stat FPS"]))
+
         while True:
+           time.sleep(0.5)
+
             # updating packet
-            packet = GameTickPacket()
-            self.game_interface.update_live_data_packet(packet)
+            packet = self.get_game_tick_packet()
+
             # rendering
-            color = self.game_interface.renderer.white()
+            color = self.renderer.white()
             text = f"seconds_elapsed : {packet.game_info.seconds_elapsed}"
             self.game_interface.renderer.begin_rendering()
             self.game_interface.renderer.draw_string_2d(20, 200, 2, 2, text, color)
             self.game_interface.renderer.end_rendering()
-            time.sleep(0.1)
 
-
+# You can use this __name__ == '__main__' thing to ensure that the script doesn't start accidentally if you
+# merely reference its module from somewhere
 if __name__ == "__main__":
-    obv = Observer()
+    script = MyScript()
+    script.run()
 ```
 
+If you want your loop to be run every frame, you might want to use a blocking call instead of ``time.sleep`` like this:
+```python
+```
 
-If you run the above code, it will remain idle until a match is launched and it can connect to a game. Then it will be given packet information the same as if it were an active bot and thus begin rendering the game time every 1/10th of a second. This in itself may not be very practical but it shows you how to gain access to the gameTickPacket, debug rendering and even state setting while not being an active participant in a match.
+For all available methods in the ``BaseScript`` class and their descriptions, see [its implementation here](https://github.com/RLBot/RLBot/blob/master/src/main/python/rlbot/agents/base_script.py).
