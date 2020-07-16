@@ -33,7 +33,7 @@ class MyScript(BaseScript):
         self.set_game_state(GameState(console_commands=["Stat FPS"]))
 
         while True:
-           time.sleep(0.5)
+            time.sleep(0.5)
 
             # updating packet
             packet = self.get_game_tick_packet()
@@ -45,6 +45,7 @@ class MyScript(BaseScript):
             self.game_interface.renderer.draw_string_2d(20, 200, 2, 2, text, color)
             self.game_interface.renderer.end_rendering()
 
+
 # You can use this __name__ == '__main__' thing to ensure that the script doesn't start accidentally if you
 # merely reference its module from somewhere
 if __name__ == "__main__":
@@ -52,8 +53,11 @@ if __name__ == "__main__":
     script.run()
 ```
 
-If you want your loop to be run every frame, you might want to use a blocking call instead of ``time.sleep`` like this:
+If you want your loop to be run every tick, you might want to use a blocking call instead of ``time.sleep`` like this:
 ```python
+while True:
+   packet = self.wait_game_tick_packet()
+   ...
 ```
 
 For all available methods in the ``BaseScript`` class and their descriptions, see [its implementation here](https://github.com/RLBot/RLBot/blob/master/src/main/python/rlbot/agents/base_script.py).
