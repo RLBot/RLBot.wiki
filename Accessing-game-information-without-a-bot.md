@@ -61,3 +61,5 @@ while True:
 ```
 
 For all available methods in the ``BaseScript`` class and their descriptions, see [its implementation here](https://github.com/RLBot/RLBot/blob/master/src/main/python/rlbot/agents/base_script.py).
+
+[Another fully functional script example](https://github.com/RLBot/RLBot/tree/master/src/test/python/agents/script)
