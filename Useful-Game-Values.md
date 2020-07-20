@@ -2,7 +2,7 @@ _If you are making a bot, some of these values are given in FieldInfo. You can f
 
 Rocket League is made in Unreal Engine, which means any dimensions will be in unreal units (uu).
 
-## Basic Dimensions
+# Basic Dimensions
 **WARNING:** Note that, the X axis is left and it is not the normal Cartesian layout.  Also, yaw is zero at the positive x-axis and increases clockwise.  Trig functions work out as usual because the two reversed conventions cancel each other.
 
 **Note:** For scratch divide the values by 32.
@@ -26,7 +26,7 @@ For wall lengths the curvature at the intersections are ignored.
 
 <img src="https://imgur.com/IvjBEBl.png" width="600" />
 
-## Boost Pads
+# Boost Pads
 Small boost pads:
 * Hitbox is a cylinder, height of 165uu, radius of 144uu
 * 28 in total.
@@ -86,7 +86,7 @@ The coordinates of the 34 boost pads (in the order that RLBot uses):
 ```
 **NOTE:** Some boost pad locations varies from map to map. It is recommended to use the [FieldInfo](https://github.com/RLBot/RLBotPythonExample/wiki/Input-and-Output-Data#field-info), if you want to have the correct locations for any map.
 
-## Spawn Locations
+# Spawn Locations
 | Kickoff         | Blue                              | Orange                            |
 |-----------------|-----------------------------------|-----------------------------------|
 | Right corner    | loc: (-2048, -2560), yaw: 0.25 pi | loc: (2048, 2560), yaw: -0.75 pi  |
@@ -102,7 +102,7 @@ The coordinates of the 34 boost pads (in the order that RLBot uses):
 | Left inside     | loc: (2304, -4608), yaw: 0.5 pi   | loc: (-2304, 4608), yaw: -0.5 pi  |
 | Left outside    | loc: (2688, -4608), yaw: 0.5 pi   | loc: (-2688, 4608), yaw: -0.5 pi  |
 
-## Elevation of Objects at Rest
+# Elevation of Objects at Rest
 * Ball: 92.75 (its radius)
 * Hybrid: 17.00
 * Octane: 17.01
@@ -112,8 +112,7 @@ The coordinates of the 34 boost pads (in the order that RLBot uses):
 
 More information on car bodies [in this spreadsheet](https://onedrive.live.com/view.aspx?resid=F0182A0BAEBB5DFF!14583&ithint=file%2cxlsx&app=Excel&authkey=!ALu0cMkDZDoWOws) by HalfwayDead.
 
-## Physics
-
+# Physics
 **Conversion:** 1 uu = 1 cm
 (e.g. 2778 uu/s = 100 km/h)
 
@@ -121,33 +120,41 @@ More information on car bodies [in this spreadsheet](https://onedrive.live.com/v
   * "Low" mutator: 325
   * "High" mutator: 1137.5
   * "Super High" mutator: 3250
-* Max car speed (boosting): 2300 uu/s
-* Max ball speed: 6000 uu/s
+
+## Ball
+* Max speed: 6000 uu/s
   * "Slow" mutator: 1500
   * "Fast" mutator: 9000
   * "Super Fast" mutator: 15000
+* Mass: 30.0 (unit is arbitrary)
+* Coefficient of restitution: 60% (it loses 40% of the component of its velocity that's toward the surface)
+* Maximum ball angular velocity: 6.0 radians/s
+
+## Car
+* Max car speed (boosting): 2300 uu/s
 * Supersonic speed threshold: 2200 uu/s
 * Max driving speed (Forward and backwards) with no boost: 1410 uu/s
 * Car mass: 180.0 (unit is arbitrary)
-* Ball mass: 30.0
 * Boost consumption rate: 33.3/s
 * Acceleration in the ground:
   * due to throttle: depends on velocity - https://samuelpmish.github.io/notes/RocketLeague/ground_control/#throttle
   * due to boost: 991.666 uu/s^2
   * due to braking (any amount): -3500.0 uu/s^2
   * due to slowing during zero-throttle coasting: -525.0 uu/s^2
-* Ball coefficient of restitution: 60% (it loses 40% of the component of its velocity that's toward the surface)
 * Jumping from flat ground
   * This only applies to the first jump, not the double jump
   * Jumping results in acceleration towards the roof of your car, whatever its orientation.
   * On the first physics tick, an instantaneous velocity increase of ~291.667 uu/s
   * As long as the button is held (up to 0.2s), continuous acceleration of ~1458.333374 uu/s^2 (not including gravity)
+* Minimum and maximum rotation (in radians):
+  * Pitch: [-pi/2, pi/2]
+  * Yaw: [-pi, pi]
+  * Roll: [-pi, pi]
 * Maximum car angular acceleration:
   * Yaw: 9.11 radians/s^2
   * Pitch: 12.46 radians/s^2
   * Roll: 38.34 radians/s^2
 * Maximum car angular velocity: 5.5 radians/s
-* Maximum ball angular velocity: 6.0 radians/s
 * Turn radius: https://samuelpmish.github.io/notes/RocketLeague/ground_control/#turning. Python implementation:
 ```python
 def turn_radius(v):
