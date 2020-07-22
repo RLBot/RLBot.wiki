@@ -20,14 +20,14 @@ no currency, then you can play previous matches to earn some more currency.
 
 When you start Story Mode, you can choose your difficulty between easy, default and custom.
 
-- Easy is best for gold/plat players
-- Default is best for diamond/champ players
+- Easy is best for **gold/plat** players
+- Default is best for **diamond/champ** players
 
 Custom allows you to provide a JSON file that is used as the story configuration. [This](https://github.com/RLBot/RLBotGUI/blob/master/rlbot_gui/story/story-default.json) is what the default configurations looks like.
 
 Here are some example custom configurations:
 
-- [Psyonix-only bots](https://gist.github.com/azeemba/b45b553ea3d87d057e99a18d37084c13): Best for bronze/silver players who find the default bots too difficult
+- [Psyonix-only bots](https://gist.github.com/azeemba/b45b553ea3d87d057e99a18d37084c13): Best for **bronze/silver** players who find the default bots too difficult
 - [No teammates/Unfair](https://gist.github.com/azeemba/e858750fc36616ab8ca313d5f17b9f7b): Best for players who find "default" configuration too easy or find bot teammates annoying.
 
 ## Creating Custom Configurations
