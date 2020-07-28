@@ -38,4 +38,4 @@ Make sure that:
 
 **_Q: How can I access game information without being a participant?_**
 
-A: I suggest you take a look at this handy page over here: [Accessing game information without a bot](https://github.com/RLBot/RLBot/wiki/Accessing-game-information-without-a-bot)
+A: You can make a [script](https://github.com/RLBot/RLBot/wiki/Scripts)
