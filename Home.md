@@ -9,7 +9,8 @@ Join our [Discord server](https://discord.gg/q9pbsWz) to get bot help, discuss s
 
 When you're ready to code:
 - [Programming Setup Guides](http://www.rlbot.org/)
-- [Setup/Python Tutorials by GooseFairy](https://www.youtube.com/playlist?list=PL2MGDOTjPtl8fuoXmqxTmASW1ZtrPEXQ2)
+- [Setup/Python/GoslingUtils Tutorials by GooseFairy](https://www.youtube.com/playlist?list=PL2MGDOTjPtl8fuoXmqxTmASW1ZtrPEXQ2)
+- [VirxERLU Tutorial by VirxEC (make sure to watch GooseFairy's tutorial first)](https://www.youtube.com/watch?v=UpwiAgcAKgs)
 - [Python video tutorials from Learn Code By Gaming](https://www.youtube.com/watch?v=DwBB7871rX0)
 - [Python text tutorials by @Redox](https://www.reddit.com/r/RocketLeagueBots/comments/6vu1tr/how_to_create_a_rocket_league_bot_part_1/)
 - [Quickchat tutorial](https://github.com/RLBot/RLBotPythonExample/wiki/Quickchat)
@@ -42,3 +43,5 @@ Language-specific wikis:
 
 # Unofficial but Helpful Code Repositories
 - [Utilities by @Chip](https://github.com/samuelpmish/Utilities/tree/868e203bd3b2562b5dc071f168ed31c7e411da35) 
+- [GoslingUtils by GooseFairy](https://github.com/ddthj/GoslingUtils)
+- [VirxERLU (aka GoslingUtils 2.0) by VirxEC](https://github.com/VirxEC/VirxERLU)
