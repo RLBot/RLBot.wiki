@@ -17,6 +17,7 @@ AllowPerFrameSleep=True
 ```
 
 ## Other Useful Settings For Bot Testing
+in [SystemSettings]:
 * ResX=1280 (Change the x value of your resolution)
 * ResY=720 (Change the y value of your resolution)
 * Fullscreen=False (False for window mode, True for fullscreen)
