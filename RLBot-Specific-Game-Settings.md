@@ -15,3 +15,9 @@ This is useful to create the most consistent environment for RLBot. See [Tick Ra
 [SystemSettings]
 AllowPerFrameSleep=True
 ```
+
+## Other Useful Settings For Bot Testing
+* ResX=1280 (Change the x value of your resolution)
+* ResY=720 (Change the y value of your resolution)
+* Fullscreen=False (False for window mode, true for fullscreen)
+* Borderless=True (enable borderless for windowed mode aka Fullscreen=False)
