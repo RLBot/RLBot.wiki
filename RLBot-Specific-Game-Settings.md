@@ -10,7 +10,7 @@ The remainder of this page contains some example use cases.
 This is useful to create the most consistent environment for RLBot. See [Tick Rate](https://github.com/RLBot/RLBot/wiki/Tick-Rate) for more info.
 * The FPS will have to be uncapped during normal play. This is achieved by setting `AllowPerFrameSleep=False` in *TASystemSettings.ini*.
 * In the game pause screen, the fps cap has to be set to 120 exactly.
-* *TASystemSettings.RLBot.ini* should contain the following configuration to turn the FPS cap back in for RLBot:
+* *TASystemSettings.RLBot.ini* should contain the following configuration to turn the FPS cap back on for RLBot:
 ```
 [SystemSettings]
 AllowPerFrameSleep=True
