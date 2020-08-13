@@ -42,6 +42,6 @@ Language-specific wikis:
 - [RLBotPack](https://github.com/RLBot/RLBotPack)
 
 # Unofficial but Helpful Code Repositories
-- [Utilities by @Chip](https://github.com/samuelpmish/Utilities/tree/868e203bd3b2562b5dc071f168ed31c7e411da35) 
+- [Utilities by @Chip](https://github.com/samuelpmish/RLUtilities) 
 - [GoslingUtils by GooseFairy](https://github.com/ddthj/GoslingUtils)
 - [VirxERLU (aka GoslingUtils 2.0) by VirxEC](https://github.com/VirxEC/VirxERLU)
