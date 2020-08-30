@@ -148,7 +148,7 @@ More information on car bodies [in this spreadsheet](https://onedrive.live.com/v
   * 1.25s after releasing the button, you can no longer do a second jump/dodge.
 * Dodging
   * Dodging accelerates the cars towards it's roof
-  * The acceleration is ~437 uu/s (this is actually 1.5x the instantaneous velocity increase on the first physics tick of a jump, and it works really well)
+  * The acceleration is ~437 uu/s, when going straight up and accounting for gravity (this is actually 1.5x the instantaneous velocity increase on the first physics tick of a jump, and it works really well)
   * Video on how dodges work in RL: [youtube.com/watch?v=pX950bhGhJE](https://www.youtube.com/watch?v=pX950bhGhJE)
 * Minimum and maximum rotation (in radians):
   * Pitch: [-pi/2, pi/2]
