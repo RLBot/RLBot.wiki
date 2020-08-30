@@ -147,7 +147,7 @@ More information on car bodies [in this spreadsheet](https://onedrive.live.com/v
   * As long as the button is held (up to 0.2s), continuous acceleration of ~1458.333374 uu/s^2 (not including gravity)
   * 1.25s after releasing the button, you can no longer do a second jump/dodge.
 * Double jump
-  * The acceleration is ~291.667 uu/s
+  * An instantaneous velocity increase of ~291.667 uu/s
 * Minimum and maximum rotation (in radians):
   * Pitch: [-pi/2, pi/2]
   * Yaw: [-pi, pi]
