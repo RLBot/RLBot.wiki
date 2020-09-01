@@ -28,7 +28,7 @@ If you want to use a language not listed, Nim uses a socket intermediate bot as 
 
 
 ### Nim
-https://github.com/Recruit_main707/NimExampleBot
+https://github.com/RecruitMain707/NimExampleBot
 
 ### Go
 
