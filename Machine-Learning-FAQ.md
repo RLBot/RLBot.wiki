@@ -18,7 +18,7 @@ A: Player inputs aren't available in replays but can be estimated via tools like
 
 Q: is it possible to get controls from replays so I can train a model to copy humans?:
 
-A: Training controls directly from replays has not been very successful.
+A: Training controls directly from replays has not been very successful. It is recommended to create your own replay format instead. See [here](https://github.com/DanielDowns/ArtificialIntelligence/blob/master/RocketLeagueBots/TensorBot/dataFormat.txt) for an example format.
 
 We think the reason for this is that certain failure situations are not present in the replays.
 The trained model will always get into these situations as ML models are not perfect but only an approximation of their training data.
