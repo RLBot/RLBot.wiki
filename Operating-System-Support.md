@@ -17,7 +17,7 @@ RLBotGUI has it's own installer/launcher for Debian-based Linux. Download [RLBot
 
 [View this page for more information](https://github.com/RLBot/RLBotGUI/tree/master/linux-install). This includes information on how to run shell scripts, and what commands need sudo in order to run.
 
-### Instructions for Mac
+### Instructions for Mac and non-Debian based Linux
 1. Make sure you have Python 3.6 or higher (`sudo apt install python3`).
 1. Make sure you have pip (`sudo apt install python3-pip`).
 1. Make yourself a shell script with: 
