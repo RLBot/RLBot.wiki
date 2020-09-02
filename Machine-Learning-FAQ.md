@@ -14,11 +14,13 @@ Q: Can something be done with the replays available at [calculated.gg](https://c
 
 A: Player inputs aren't available in replays but can be estimated via tools like [carball](https://github.com/SaltieRL/carball). Tools like [Training Data Extractor](https://github.com/oxrock/TrainingDataExtractor) can be used to reformat replay data into something similar to a game tick packets used in rlbot. 
 
+It is recommended to create your own replay format to get around the problem of inferring data from existing replays. See [here](https://github.com/DanielDowns/ArtificialIntelligence/blob/master/RocketLeagueBots/TensorBot/dataFormat.txt) for an example.
+
 ***
 
 Q: is it possible to get controls from replays so I can train a model to copy humans?:
 
-A: Training controls directly from replays has not been very successful. It is recommended to create your own replay format instead. See [here](https://github.com/DanielDowns/ArtificialIntelligence/blob/master/RocketLeagueBots/TensorBot/dataFormat.txt) for an example format.
+A: Training controls directly from replays has not been very successful.
 
 We think the reason for this is that certain failure situations are not present in the replays.
 The trained model will always get into these situations as ML models are not perfect but only an approximation of their training data.
