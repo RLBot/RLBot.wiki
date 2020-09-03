@@ -12,6 +12,7 @@ When you're ready to code:
 - [Setup/Python/GoslingUtils Tutorials by GooseFairy](https://www.youtube.com/playlist?list=PL2MGDOTjPtl8fuoXmqxTmASW1ZtrPEXQ2)
 - [VirxERLU Tutorial by VirxEC (make sure to watch GooseFairy's tutorial first)](https://www.youtube.com/watch?v=UpwiAgcAKgs)
 - [Python video tutorials from Learn Code By Gaming](https://www.youtube.com/watch?v=DwBB7871rX0)
+- [VirxERLU Wiki](https://github.com/VirxEC/VirxERLU/wiki)
 - [Python text tutorials by @Redox](https://www.reddit.com/r/RocketLeagueBots/comments/6vu1tr/how_to_create_a_rocket_league_bot_part_1/)
 - [Quickchat tutorial](https://github.com/RLBot/RLBotPythonExample/wiki/Quickchat)
 - [Rendering tutorial](https://github.com/RLBot/RLBot/wiki/Rendering)
@@ -20,9 +21,12 @@ When you're ready to code:
 - [Troubleshooting](https://github.com/RLBot/RLBot/wiki/Troubleshooting)
 
 Language-specific wikis:
+* [Supported Programming Languages](https://github.com/RLBot/RLBot/wiki/Supported-Programming-Languages)
 * [Python](https://github.com/RLBot/RLBotPythonExample/wiki)
 * [Java](https://github.com/RLBot/RLBotJavaExample/wiki)
 * [C#](https://github.com/RLBot/RLBotCSharpExample/wiki)
+* [C++](https://github.com/kipje13/CPPExampleBot/wiki)
+* [Nim](https://github.com/RecruitMain707/NimExampleBot/wiki)
 
 # Physics
 - [Ball Physics by @Chip](https://samuelpmish.github.io/notes/RocketLeague/ball_bouncing/)
