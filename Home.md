@@ -18,6 +18,7 @@ When you're ready to code:
 - [Rendering tutorial](https://github.com/RLBot/RLBot/wiki/Rendering)
 - [Playing on LAN](https://github.com/RLBot/RLBot/wiki/LAN-Setup)
 - [Frequently Asked Questions](https://github.com/RLBot/RLBot/wiki/Frequently-Asked-Questions)
+- [Machine Learning FAQ](https://github.com/RLBot/RLBot/wiki/Machine-Learning-FAQ)
 - [Troubleshooting](https://github.com/RLBot/RLBot/wiki/Troubleshooting)
 
 Language-specific wikis:
