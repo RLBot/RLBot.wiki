@@ -26,6 +26,7 @@ Language-specific wikis:
 * [Java](https://github.com/RLBot/RLBotJavaExample/wiki)
 * [C#](https://github.com/RLBot/RLBotCSharpExample/wiki)
 * [C++](https://github.com/kipje13/CPPExampleBot/wiki)
+* [Rust](https://docs.rs/rlbot/0.5.0/rlbot/)
 * [Nim](https://github.com/RecruitMain707/NimExampleBot/wiki)
 
 # Physics
