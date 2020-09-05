@@ -2,6 +2,10 @@
 
 *Normally* there's an error message that you can search for in this wiki. In rare cases things will just crash, you can find solutions in this section.
 
+### Fails to start match, no error in console
+
+Try hitting 'enter' in the console, sometimes that gets it unstuck.
+
 ### After install, RLBot doesn't open (gets stuck updating/collecting packages)
 
 This usually happens because of:
@@ -59,6 +63,10 @@ https://superuser.com/questions/1437590/typing-python-on-windows-10-version-1903
 
 ### Encountered a std exception: listen
 RLBot needs to open a port to work properly. If it can't find one, you'll get stuck at the menu screen when you try to start a match, and you'll see `Encountered a std exception: listen` in the console. Sometimes rebooting can fix this. If it doesn't, there may be some other program that interferes with the port, or windows might be preventing you from using that port. We're still trying to find the best advice for this situation.
+
+### Encountered a std exception:
+
+Sometimes accompanied by BufferOverfilledError. Most common cause of this is having BakkesMod running at the same time as RLBot. In most cases this is fine, but it seems like certain BM plugins might cause issues, we don't know which.
 
 ### FileNotFoundError [WinError 2]: The system cannot find the file specified
 This is usually an antivirus issue, especially if this error is preceded by `subprocess.Popen([os.path.join(get_dll_directory(), "RLBot.exe")])`. Please see https://github.com/RLBot/RLBot/wiki/Antivirus-Notes for help dealing with this.
