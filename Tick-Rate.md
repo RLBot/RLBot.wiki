@@ -9,7 +9,7 @@ There are several factors which influence tick rate:
 This has the following implications:
 * To run bots at a tick rate of 60 or under, the tick rate can be approximated by the following formula:  
 `actualTickRate = min(rocketLeagueFPS, packetSendRate, desiredTickRate)`
-* for a tick rate of 120, the actualTickRate can be approximated by the following graph:  
+* for a tick rate of 120, due to a bug in RL's hook for RLBOT, the actualTickRate can be approximated by the following graph:  
 ![](https://i.imgur.com/BFjihRD.png)  
 To achieve a tick rate of 120, one option would be to cap Rocket Leagues FPS to exactly a multiple of 120. However since the FPS can still vary slightly, this will still result in a small amount of packets that are lost. A better approach is to set `packetSendRate` to *at least* twice the value of the desired tick rate.
 
@@ -33,6 +33,14 @@ In .NET, you can configure your bot manager as seen in this example:
 https://github.com/RLBot/RLBot/blob/652b8c3fd94b347fdc04daeb3e2c90702be30073/src/test/cs/TestBot/Program.cs#L16
 
 Here, 0 means that you wish to have your desired tick rate be unlimited. You may also pass numbers like 60 or 120.
+
+## Speeding up the game
+
+It can be useful to speed up the game for machine learning purposes. The RLBot framework is currently not well suited for this, as dropping ticks is unavoidable when speeding up beyond 3x-4x.
+
+For this purpose, an alternative framework [SuperSonicML](https://github.com/GodGamer029/SuperSonicML) has been created by GodGamer029. It inserts the bot code directly into the game code using bakkesmod, speedups as much as 170x have been achieved. For information about how to achieve this speed up, feel free to ask in the discord.
+
+It is also possible to run multiple instances of rocket league in parallel using steamless.
 
 ## Tips
 - You should probably specify a tick rate that divides into 120. Tournaments generally run at 120Hz or 60Hz, and if you specify something weird like 100Hz, your bot will get called at varying intervals to achieve that average.
