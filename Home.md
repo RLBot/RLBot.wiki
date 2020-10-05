@@ -3,25 +3,23 @@ Welcome to the RLBot wiki!
 # Getting Started
 
 Download our new GUI [for Windows](https://github.com/RLBot/RLBotGUI/releases/download/v1.0/RLBotGUI.exe) or [see our OS support](https://github.com/RLBot/RLBot/wiki/Operating-System-Support)
- to try out some bots quick and easy!
+ to try out some bots quick and easy! We also have [LAN support](https://github.com/RLBot/RLBot/wiki/LAN-Setup).
 
 Join our [Discord server](https://discord.gg/rlbot) to get bot help, discuss strategies, and keep up to date with bot tournaments!
 
-When you're ready to code:
-- [Programming Setup Guides](http://www.rlbot.org/)
+**Coding a bot (setup and tutorials):**
+- [Botmaking Setup Guides](http://www.rlbot.org/)
 - [Setup/Python/GoslingUtils Tutorials by GooseFairy](https://www.youtube.com/playlist?list=PL2MGDOTjPtl8fuoXmqxTmASW1ZtrPEXQ2)
 - [VirxERLU Tutorial by VirxEC (make sure to watch GooseFairy's tutorial first)](https://www.youtube.com/watch?v=UpwiAgcAKgs)
 - [Python video tutorials from Learn Code By Gaming](https://www.youtube.com/watch?v=DwBB7871rX0)
-- [VirxERLU Wiki](https://github.com/VirxEC/VirxERLU/wiki)
 - [Python text tutorials by @Redox](https://www.reddit.com/r/RocketLeagueBots/comments/6vu1tr/how_to_create_a_rocket_league_bot_part_1/)
 - [Quickchat tutorial](https://github.com/RLBot/RLBotPythonExample/wiki/Quickchat)
 - [Rendering tutorial](https://github.com/RLBot/RLBot/wiki/Rendering)
-- [Playing on LAN](https://github.com/RLBot/RLBot/wiki/LAN-Setup)
-- [Frequently Asked Questions](https://github.com/RLBot/RLBot/wiki/Frequently-Asked-Questions)
 - [Machine Learning FAQ](https://github.com/RLBot/RLBot/wiki/Machine-Learning-FAQ)
+- [Frequently Asked Questions](https://github.com/RLBot/RLBot/wiki/Frequently-Asked-Questions)
 - [Troubleshooting](https://github.com/RLBot/RLBot/wiki/Troubleshooting)
 
-Language-specific wikis:
+**Language-specific wikis:**
 * [Supported Programming Languages](https://github.com/RLBot/RLBot/wiki/Supported-Programming-Languages)
 * [Python](https://github.com/RLBot/RLBotPythonExample/wiki)
 * [Java](https://github.com/RLBot/RLBotJavaExample/wiki)
@@ -30,7 +28,15 @@ Language-specific wikis:
 * [Rust](https://docs.rs/rlbot/0.5.0/rlbot/)
 * [Nim](https://github.com/RecruitMain707/NimExampleBot/wiki)
 
-# Physics
+# Commonly Used Resources
+**General:**
+- [Field Size, Boost Pad Locations, and Other Values](https://github.com/RLBot/RLBot/wiki/Useful-Game-Values)
+- [Dropshot and Related Information](https://github.com/RLBot/RLBot/wiki/Dropshot)
+- [Appearance Customization](https://github.com/RLBot/RLBot/wiki/Bot-Customization)
+- [Ball Prediction](https://github.com/RLBot/RLBot/wiki/Ball-Path-Prediction)
+- [The RLBotPack](https://github.com/RLBot/RLBotPack)
+
+**Physics:**
 - [Ball Physics by @Chip](https://samuelpmish.github.io/notes/RocketLeague/ball_bouncing/)
 - [Ball Collision by @Chip](https://samuelpmish.github.io/notes/RocketLeague/field_geometry/)
 - [Ground Car Control by @Chip](https://samuelpmish.github.io/notes/RocketLeague/ground_control/)
@@ -40,14 +46,8 @@ Language-specific wikis:
 - [How Car and Ball Interact by @Chip](https://samuelpmish.github.io/notes/RocketLeague/car_ball_interaction/)
 - [How to Analyze Drivable Paths by @Chip](https://samuelpmish.github.io/notes/RocketLeague/path_analysis/)
 
-# Misc. Useful Resources
-- [Field Coordinates and Other Values](https://github.com/RLBot/RLBot/wiki/Useful-Game-Values)
-- [Dropshot and Related Values](https://github.com/RLBot/RLBot/wiki/Dropshot)
-- [Appearance Customization](https://github.com/RLBot/RLBot/wiki/Bot-Customization)
-- [Ball Path Prediction](https://github.com/RLBot/RLBot/wiki/Ball-Path-Prediction)
-- [RLBotPack](https://github.com/RLBot/RLBotPack)
-
 # Unofficial but Helpful Code Repositories
 - [Utilities by @Chip](https://github.com/samuelpmish/RLUtilities) 
 - [GoslingUtils by GooseFairy](https://github.com/ddthj/GoslingUtils)
 - [VirxERLU (aka GoslingUtils 2.0) by VirxEC](https://github.com/VirxEC/VirxERLU)
+- [Source code to East's Java Tutorial](https://github.com/NicEastvillage/RLBotJavaTutorialSourceCode)
