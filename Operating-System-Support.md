@@ -6,7 +6,9 @@ RLBot was originally made for Windows, so Windows has the best support. Users ar
 
 RLBot gained basic Linux support on 2019-09-03, and basic Mac support on 2019-12-07.
 
-RLBotGUI gained full support for Debian-based Linux distros on 2020-06-21.
+RLBotGUI (not the RLBot Framework!) gained full support for Debian-based Linux distros on 2020-06-21.
+
+2020-9-23 - Running Rocket League Mac and Linux is not possible if you have Rocket League on the Epic Games Launcher. Therefore in order to use Rocket League (and RLBot), you must have bought Rocket League before this date on Steam.
 
 - Tested in Ubuntu 20.04 and Mac High Sierra with basic python bots.
 - Many bots and languages don't work yet.
