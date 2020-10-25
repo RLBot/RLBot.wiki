@@ -6,9 +6,12 @@
 This section is poorly named at this point, but oh well. It includes:
 - looks_config: The location of your bot's appearance config, relative to the cfg file.
 - python_file: The location of your bot's python file, relative to the cfg file.
-- logo_file: The location of an image that will represent your bot in RLBotGUI, tournament overlays, etc.
+- logo_file: Optional. The location of an image that will represent your bot in RLBotGUI, tournament overlays, etc.
 - name: The name of your bot in-game.
-- supports_early_start: Indicates whether your bot can handle the early start system. Read below for details.
+- supports_early_start: Optional. Indicates whether your bot can handle the early start system. Read below for details.
+- requirements_file: Optional. The location of a requirements.txt for your bot. If specified, RLBotGUI will use it to warn people if there's a missing dependency, and they'll have the option to install your requirements.txt file.
+- loadout_generator: Optional. Location of a script that can influence your bot's appearance on startup for randomization / index-dependent changes. See https://github.com/RLBot/RLBot/wiki/Bot-Customization#loadout-generator
+- requires_tkinter: Optional. Set it to true if your bot needs tkinter, and if the user is running a GUI which lacks tkinter, they will be warned.
 
 ### Bot Parameters
 This is mainly for bot makers to add arbitrary config values useful to them. Generally the framework doesn't care what you put here, except in the case of Scratch bots.
