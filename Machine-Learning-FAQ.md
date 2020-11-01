@@ -40,7 +40,7 @@ Something similar would have to be done to be able to train on rocket league rep
 
 Q: Can I make a clone of Rocket League for training and then transfer it to the real game?
 
-A: It would be quite the project to clone Rocket League, but there is no reason that would not work with a little elbow grease! @Roboserg#9216 is also already working on it with quite good progress, an open source WIP version coming soon (tm). Here's a sneak peak: https://twitter.com/RobosergTV/status/1242117123406581760?s=20
+A: It would be quite the project to clone Rocket League, but there is no reason that would not work with a little elbow grease! @Roboserg#9216 is also already working on it with quite good progress, it's open source and can be found here: https://github.com/roboserg/RoboLeague
 
 ***
 
