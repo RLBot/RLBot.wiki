@@ -3,11 +3,11 @@ _If you are making a bot, some of these values are given in FieldInfo. You can f
 Rocket League is made in Unreal Engine, which means any dimensions will be in unreal units (uu).
 
 # Basic Dimensions
-**WARNING:** Note that, the X axis is left and it is not the normal Cartesian layout.  Also, yaw is zero at the positive x-axis and increases clockwise.  Trig functions work out as usual because the two reversed conventions cancel each other.
+**WARNING:** Note that the X-axis is left and it is not the normal Cartesian layout.  Also, yaw is zero at the positive x-axis and increases clockwise.  Trig functions work out as usual because the two reversed conventions cancel each other.
 
 **Note:** For scratch divide the values by 32.
 
-Rocket League uses a coordinate system (X,Y,Z), where Z is upwards. Note also that **negative Y is towards Blue's goal (team 0)**.
+Rocket League uses a coordinate system (X, Y, Z), where Z is upwards. Note also that **negative Y is towards Blue's goal (team 0)**.
 
 * Floor: 0
 * Center field: (0, 0)
@@ -22,7 +22,7 @@ Rocket League uses a coordinate system (X,Y,Z), where Z is upwards. Note also th
 * Corner wall length: 1629.174
 * The corner planes intersect the axes at ±8064 at a 45 degrees angle
 
-For wall lengths the curvature at the intersections are ignored.
+For wall lengths, the curvature at the intersections is ignored.
 
 <img src="https://imgur.com/IvjBEBl.png" width="600" />
 
@@ -42,7 +42,7 @@ Big boost pads:
   * Midfield: (3584, 0)
   * Corner: (3072, 4096)
 
-A car picks up a boost pad if car's position (not hitbox) enters the pad's hitbox. This interaction is different when cars are standing still (see the [Rocket Science video on boost pad hitboxes](https://www.youtube.com/watch?v=xgfa-qZyInw))
+A car picks up a boost pad if the car's position (not hitbox) enters the pad's hitbox. This interaction is different when cars are standing still (see the [Rocket Science video on boost pad hitboxes](https://www.youtube.com/watch?v=xgfa-qZyInw))
 
 The coordinates of the 34 boost pads (in the order that RLBot uses):
 
@@ -84,7 +84,7 @@ The coordinates of the 34 boost pads (in the order that RLBot uses):
 [ 1792.0,  4184.0, 70.0] (32)
 [    0.0,  4240.0, 70.0] (33)
 ```
-**NOTE:** Some boost pad locations varies from map to map. It is recommended to use the [FieldInfo](https://github.com/RLBot/RLBotPythonExample/wiki/Input-and-Output-Data#field-info), if you want to have the correct locations for any map.
+**NOTE:** Some boost pad locations vary from map to map. It is recommended to use the [FieldInfo](https://github.com/RLBot/RLBotPythonExample/wiki/Input-and-Output-Data#field-info), if you want to have the correct locations for any map.
 
 # Spawn Locations
 | Kickoff         | Blue                              | Orange                            |
@@ -136,6 +136,7 @@ More information on car bodies [in this spreadsheet](https://onedrive.live.com/v
 * Max driving speed (Forward and backwards) with no boost: 1410 uu/s
 * Car mass: 180.0 (unit is arbitrary)
 * Boost consumption rate: 33.3/s
+* Acceleration due to throttle while in the air: 100.667 uu/s^2
 * Acceleration in the ground:
   * due to throttle: depends on velocity - https://samuelpmish.github.io/notes/RocketLeague/ground_control/#throttle
   * due to boost: 991.666 uu/s^2
