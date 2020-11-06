@@ -42,23 +42,23 @@ These are a bunch of directions, and they're fairly well described just by the v
 Next, we need some way to change `car_to_ball_direction` so that it's between `ball_to_left_target_direction` and `ball_to_right_target_direction`. That's what the following function `clamp2D` does.
 
 ```c
-Vector clamp2D(Vector direction, Vector left_most_direction, Vector right_most_direction) {
-    bool is_right = dotProduct(direction, crossProduct(right_most_direction, [0, 0, -1])) < 0
-    bool is_left = dotProduct(direction, crossProduct(left_most_direction, [0, 0, -1])) > 0
+Vector clamp2D(Vector direction, Vector start, Vector end) {
+    bool is_right = dotProduct(direction, crossProduct(end, [0, 0, -1])) < 0
+    bool is_left = dotProduct(direction, crossProduct(start, [0, 0, -1])) > 0
 
-    if ((dotProduct(right_most_direction, crossProduct(left_most_direction, [0, 0, -1])) > 0) ? (is_right && is_left) : (is_right || is_left))
+    if ((dotProduct(end, crossProduct(start, [0, 0, -1])) > 0) ? (is_right && is_left) : (is_right || is_left))
         return direction
 
-    if (dotProduct(left_most_direction, direction) < dotProduct(right_most_direction, direction))
-        return right_most_direction
+    if (dotProduct(start, direction) < dotProduct(end, direction))
+        return end
 
-    return left_most_direction
+    return start
 }
 ```
 
 You will also have to implement your own dotProduct and crossProduct functions. [See here to learn how to find the dot product of two vectors](https://www.mathsisfun.com/algebra/vectors-dot-product.html) and [see here to learn how to find the cross product of two vectors](https://www.mathsisfun.com/algebra/vectors-cross-product.html). *Many example bots, including the ones for Python and Java, already have vector classes that have implemented this for you!*
 
-* Similar to integer clamping, clamp2D forces a direction between `left_most_direction` and `right_most_direction`, such that `left_most_direction` < `direction` < `right_most_direction` in terms of clockwise rotation.
+* Similar to integer clamping, clamp2D forces a direction between `start` and `end`, such that `start` < `direction` < `end` in terms of clockwise rotation.
 * Note that this is only in the x-axis and y-axis - clamping the z-axis isn't necessary for this problem.
 
 Now we can use the `clamp2D` function.
@@ -83,7 +83,7 @@ Vector offset_ball_location = ball_location - (direction_of_approach * 92.75)
 
 ### Aligning with the direction of approach
 
-This is where the math gets into approximations. What we need to do is cause the car the slowly circle around `offset_ball_location` until our direction to the ball matches or is close to `direction_of_approach` while also getting closer and closer to the target.
+This is where the math gets into approximations. What we need to do is cause the car to slowly circle around `offset_ball_location` until our direction to the ball matches or is close to `direction_of_approach` while also getting closer and closer to the target.
 
 ```c
 Vector side_of_approach_direction = sign(dotProduct(crossProduct(direction_of_approach, [0, 0, 1]), ball_location - car_location))
