@@ -13,6 +13,7 @@ Join our [Discord server](https://discord.gg/rlbot) to get bot help, discuss str
 - [VirxERLU Tutorial by VirxEC (make sure to watch GooseFairy's tutorial first)](https://www.youtube.com/watch?v=UpwiAgcAKgs)
 - [Python video tutorials from Learn Code By Gaming](https://www.youtube.com/watch?v=DwBB7871rX0)
 - [Python text tutorials by @Redox](https://www.reddit.com/r/RocketLeagueBots/comments/6vu1tr/how_to_create_a_rocket_league_bot_part_1/)
+- [Shooting the ball at a target](https://github.com/RLBot/RLBot/wiki/Shooting-the-ball-at-a-target)
 - [Quickchat tutorial](https://github.com/RLBot/RLBotPythonExample/wiki/Quickchat)
 - [Rendering tutorial](https://github.com/RLBot/RLBot/wiki/Rendering)
 - [Machine Learning FAQ](https://github.com/RLBot/RLBot/wiki/Machine-Learning-FAQ)
