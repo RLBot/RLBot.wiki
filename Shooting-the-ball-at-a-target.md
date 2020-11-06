@@ -20,7 +20,7 @@ For example, our left-most target vector could be `[800, 5213, 228.5]` (orange's
 
 ### Direction of approach
 
-Now we need to find the direction that we need to hit the ball in. It wouldn't be fun if we ended up hitting the ball away from the goal!
+Now we need to find the direction that we need to hit the ball in. It wouldn't be fun if we ended up hitting the ball away from our target!
 
 In order to do this, we need the following information:
 * Left-most target
@@ -58,14 +58,15 @@ Vector clamp2D(Vector direction, Vector left_most_direction, Vector right_most_d
 
 You will also have to implement your own dotProduct and crossProduct functions. [See here to learn how to find the dot product of two vectors](https://www.mathsisfun.com/algebra/vectors-dot-product.html) and [see here to learn how to find the cross product of two vectors](https://www.mathsisfun.com/algebra/vectors-cross-product.html). *Many example bots, including the ones for Python and Java, already have vector classes that have implemented this for you!*
 
-* Similar to integer clamping, clamp2D forces a direction between `left_most_direction` and `right_most_direction`.
-* Such that `left_most_direction` < `direction` < `left_most_direction` in terms of clockwise rotation.
+* Similar to integer clamping, clamp2D forces a direction between `left_most_direction` and `right_most_direction`, such that `left_most_direction` < `direction` < `right_most_direction` in terms of clockwise rotation.
 * Note that this is only in the x-axis and y-axis - clamping the z-axis isn't necessary for this problem.
 
 Now we can use the `clamp2D` function.
 
 ```c
-Vector direction_of_approach = clamp2D(direction, ball_to_left_target_direction, ball_to_right_target_direction)
+Vector left_vector = normalize(sub(ball_to_left_target_direction, ball_location))
+Vector right_vector = normalize(sub(ball_to_right_target_direction, ball_location))
+Vector direction_of_approach = clamp2D(direction, left_vector, right_vector)
 ```
 
 This is the direction that our bot should approach the ball at.
