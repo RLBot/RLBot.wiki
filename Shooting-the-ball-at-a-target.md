@@ -64,9 +64,7 @@ You will also have to implement your own dotProduct and crossProduct functions. 
 Now we can use the `clamp2D` function.
 
 ```c
-Vector left_vector = normalize(sub(ball_to_left_target_direction, ball_location))
-Vector right_vector = normalize(sub(ball_to_right_target_direction, ball_location))
-Vector direction_of_approach = clamp2D(direction, left_vector, right_vector)
+Vector direction_of_approach = clamp2D(direction, ball_to_left_target_direction, ball_to_right_target_direction)
 ```
 
 This is the direction that our bot should approach the ball at.
