@@ -1,6 +1,14 @@
 ## This tutorial is NOT language-specific!
 
-Get ready for an onslaught of vector math!
+Get ready for an onslaught of vector math! This tutorial is based on the systems used by [VirxERLU](https://github.com/VirxEC/VirxERLU) which is a fork of [GoslingUtils](https://github.com/ddthj/GoslingUtils).
+
+### TOC
+
+1. [Targets](#targets)
+2. [Direction of approach](#direction-of-approach)
+3. [Ball location offset](#ball-location-offset)
+4. [Aligning with the direction of approach](#aligning-with-the-direction-of-approach)
+5. [Driving](#driving)
 
 ### Targets
 
@@ -29,7 +37,7 @@ Vector ball_to_left_target_direction = normalize(left_target_location - ball_loc
 Vector ball_to_right_target_direction = normalize(right_target_location - ball_location)
 ```
 
-These are a bunch of directions, and they're fairly well described just by the variable names. You will have to implement your own normalize function, but [here the math behind it if you didn't know](http://www.fundza.com/vectors/normalize/). *Many example bots, including the ones for Python and Java, already have vector classes that have implemented this for you!*
+These are a bunch of directions, and they're fairly well described just by the variable names. You will have to implement your own normalize function, but [here's the math behind it if you didn't know](http://www.fundza.com/vectors/normalize/). *Many example bots, including the ones for Python and Java, already have vector classes that have implemented this for you!*
 
 Next, we need some way to change `car_to_ball_direction` so that it's between `ball_to_left_target_direction` and `ball_to_right_target_direction`. That's what the following function `clamp2D` does.
 
@@ -77,16 +85,26 @@ Vector offset_ball_location = ball_location - (direction_of_approach * 92.75)
 This is where the math gets into approximations. What we need to do is cause the car the slowly circle around `offset_ball_location` until our direction to the ball matches or is close to `direction_of_approach` while also getting closer and closer to the target.
 
 ```c
-Vector side_of_vector = sign(dotProduct(crossProduct(direction_of_approach, [0, 0, 1]), ball_location - car_location))
-Vector car_to_target_perp = normalize(crossProduct(car_to_target, [0, 0, side_of_vector]))
+Vector side_of_approach_direction = sign(dotProduct(crossProduct(direction_of_approach, [0, 0, 1]), ball_location - car_location))
+Vector car_to_target_perpendicular = normalize(crossProduct(car_to_target, [0, 0, side_of_approach_direction]))
 Vector adjustment = angle(flatten(car_to_target), flatten(direction_of_approach)) * magnitude(flatten(offset_ball_location - car_location)) / 3.14
-Vector final_target = offset_ball_location + (car_to_target_perp * adjustment)
+Vector final_target = offset_ball_location + (car_to_target_perpendicular * adjustment)
 ```
 
 * You will need to implement your own sign. This returns -1 if the value is negative, 0 is the value is 0, and 1 if the value is positive.
 * You will also need to implement your own flatten and angle functions. Flatten makes the z value of a vector equal to 0. [See here to learn how to find the angle between two vectors](https://onlinemschool.com/math/library/vector/angl/). *Many example bots, including the ones for Python and Java, already have vector classes that have implemented this for you!*
 
-***THIS TUTORIAL IS A WIP***
+### Driving
 
+Once you have `final_target`, all you have to do is face it and drive towards it. It will automatically adjust itself as your bot starts moving.
 
+If you want to get to the target at a specific time - for example, if you're using the ball prediction - then you need the required speed in order to get to the target at that exact time. This is fairly simple, as we just need to find the distance that we need to travel and divide by the remaining time.
 
+```c
+distance_remaining = magnitude(final_target - car_location)
+time_remaining = intercept_time - current_time
+
+speed_required = distance_remaining / time_remaining
+```
+
+This also has another benefit: you can easily know whether or not it's possible to reach the target in a given time. If the required speed is greater than 1410 (which is the max speed of a car without boost) or 2300 (if the car does have boost) then it's impossible to reach the target in the given time.
