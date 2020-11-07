@@ -4,7 +4,7 @@ This tutorial is based on the systems used by [VirxERLU](https://github.com/Virx
 
 ### TOC
 
-1. [Targets and anti-targets](#targets)
+1. [Targets and anti-targets](#targets-and-anti-targets)
 2. [Direction of approach](#direction-of-approach)
 3. [Ball location offset](#ball-location-offset)
 4. [Aligning with the direction of approach](#aligning-with-the-direction-of-approach)
