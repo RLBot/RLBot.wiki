@@ -4,15 +4,18 @@ Get ready for an onslaught of vector math! This tutorial is based on the systems
 
 ### TOC
 
-1. [Targets](#targets)
+1. [Targets and anti-targets](#targets)
 2. [Direction of approach](#direction-of-approach)
 3. [Ball location offset](#ball-location-offset)
 4. [Aligning with the direction of approach](#aligning-with-the-direction-of-approach)
 5. [Driving](#driving)
 
-### Targets
+### Targets and anti-targets
 
-Firstly, we need our targets. This will be a list of two vectors. The first vector will be the left-most target, and the second will be the right-most target.
+Firstly, a *target* is something that we want to hit the ball towards, and an *anti-target* is something that we want to hit the ball away from.
+
+* Targets: This will be a list of two vectors. The first vector will be the left-most target, and the second will be the right-most target.
+* Anti-targets: This is the same as targets, but you swap the left-most and right-most targets **before giving them to the algorithm, and *all the following code stays the same***! This causes the algorithm to shoot the ball anywhere but between the two targets.
 
 [Useful game values](https://github.com/RLBot/RLBot/wiki/Useful-Game-Values)
 
