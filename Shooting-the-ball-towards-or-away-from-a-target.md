@@ -1,6 +1,6 @@
 ## This tutorial is NOT language-specific!
 
-Get ready for an onslaught of vector math! This tutorial is based on the systems used by [VirxERLU](https://github.com/VirxEC/VirxERLU) which is a fork of [GoslingUtils](https://github.com/ddthj/GoslingUtils).
+This tutorial is based on the systems used by [VirxERLU](https://github.com/VirxEC/VirxERLU) which is a fork of [GoslingUtils](https://github.com/ddthj/GoslingUtils).
 
 ### TOC
 
@@ -16,6 +16,8 @@ Firstly, a *target* is something that we want to hit the ball towards, and an *a
 
 * Targets: This will be a list of two vectors. The first vector will be the left-most target, and the second will be the right-most target.
 * Anti-targets: This is the same as targets, but you swap the left-most and right-most targets **before giving them to the algorithm, and *all the following code stays the same***! This causes the algorithm to shoot the ball anywhere but between the two targets.
+
+We're using two points instead of just one, central point that represents the target because just one point is unrealistic and restricts our options. Two points, however, gives us a range to work with and some room for error.
 
 [Useful game values](https://github.com/RLBot/RLBot/wiki/Useful-Game-Values)
 
