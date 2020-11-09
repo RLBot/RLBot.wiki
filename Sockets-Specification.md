@@ -1,3 +1,5 @@
+# This specification is in ALPHA! Expect breaking changes, and the only person you could complain to is me tarehart, and I will chuckle softly
+
 ## Connecting
 Prerequisites (handled automatically by RLBotGUI / the RLBot framework):
 - Rocket League must be running under the `-rlbot` flag.
