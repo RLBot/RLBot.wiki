@@ -36,7 +36,8 @@ In order to do this, we need the following information:
 Let's get started!
 
 ```c
-Vector car_to_ball_direction = normalize(ball_location - car_location)
+Vector car_to_ball = ball_location - car_location
+Vector car_to_ball_direction = normalize(car_to_ball)
 
 Vector ball_to_left_target_direction = normalize(left_target_location - ball_location)
 Vector ball_to_right_target_direction = normalize(right_target_location - ball_location)
