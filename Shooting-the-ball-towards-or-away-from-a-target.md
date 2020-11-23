@@ -91,9 +91,9 @@ This is where the math gets into approximations. What we need to do is cause the
 
 ```c
 Vector side_of_approach_direction = sign(dotProduct(crossProduct(direction_of_approach, [0, 0, 1]), ball_location - car_location))
-Vector car_to_target_perpendicular = normalize(crossProduct(car_to_target, [0, 0, side_of_approach_direction]))
+Vector car_to_ball_perpendicular = normalize(crossProduct(car_to_ball, [0, 0, side_of_approach_direction]))
 Vector adjustment = angle(flatten(car_to_target), flatten(direction_of_approach)) * magnitude(flatten(offset_ball_location - car_location)) / 3.14
-Vector final_target = offset_ball_location + (car_to_target_perpendicular * adjustment)
+Vector final_target = offset_ball_location + (car_to_ball_perpendicular * adjustment)
 ```
 
 * You will need to implement your own sign. This returns -1 if the value is negative, 0 is the value is 0, and 1 if the value is positive.
