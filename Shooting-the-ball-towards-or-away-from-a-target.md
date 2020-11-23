@@ -90,7 +90,7 @@ Vector offset_ball_location = ball_location - (direction_of_approach * 92.75)
 This is where the math gets into approximations. What we need to do is cause the car to slowly circle around `offset_ball_location` until our direction to the ball matches or is close to `direction_of_approach` while also getting closer and closer to the target.
 
 ```c
-Vector side_of_approach_direction = sign(dotProduct(crossProduct(direction_of_approach, [0, 0, 1]), ball_location - car_location))
+int side_of_approach_direction = sign(dotProduct(crossProduct(direction_of_approach, [0, 0, 1]), ball_location - car_location))
 Vector car_to_ball_perpendicular = normalize(crossProduct(car_to_ball, [0, 0, side_of_approach_direction]))
 Vector adjustment = angle(flatten(car_to_target), flatten(direction_of_approach)) * magnitude(flatten(offset_ball_location - car_location)) / 3.14
 Vector final_target = offset_ball_location + (car_to_ball_perpendicular * adjustment)
