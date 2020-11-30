@@ -1,6 +1,6 @@
 ## Windows
 
-RLBot was originally made for Windows, so Windows has the best support. Users are encouraged to watch [this video](https://youtu.be/YJ69QZ-EX7k) to get started quickly with RLBotGUI!
+RLBot was originally made for Windows, so Windows has the best support. Users are encouraged to watch [this video](https://youtu.be/lPkID_IH88U) to get started quickly with RLBotGUI!
 
 ## Mac and Linux
 
