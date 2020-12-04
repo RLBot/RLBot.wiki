@@ -1,4 +1,4 @@
-### Setup 1 Requirements (Steam or Epic)
+### Setup 1 Requirements (Steam or Epic, online splitscreen)
 - [Parsec](https://parsecgaming.com/)
 
 ### Instructions for Host
@@ -17,7 +17,7 @@ Only the host can loads bots into the game!
 
 ----------------------------------------------------------------------------------
 
-### Setup 2 Requirements  (Steam only)
+### Setup 2 Requirements  (Steam only, online private matches)
 - [Hamachi](https://www.vpn.net/)
 - [BakkesMod](http://www.bakkesmod.com/)
 - [BakkesMod Rocket Plugin](https://bakkesplugins.com/plugins/view/26)
