@@ -11,8 +11,8 @@ Only the host can loads bots into the game!
 
 ### Instructions for Clients
 
-1. Create a Parsec room and have your friends join
-1. Press Start to join local lobby
+1. Join Parsec room
+1. Press Start to join local Rocket League lobby
 1. Join appropriate team
 
 ----------------------------------------------------------------------------------
