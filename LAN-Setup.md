@@ -1,23 +1,4 @@
-### Setup 1 Requirements (Steam or Epic, online splitscreen)
-- [Parsec](https://parsecgaming.com/)
-
-### Instructions for Host
-
-Only the host can loads bots into the game!
-1. Start Rocket League with RLBotGUI (launch a match, then quit the match to the lobby).
-1. Create a Parsec room and have your friends join
-1. Start new match with bots and players
-1. Have friends join appropriate team
-
-### Instructions for Clients
-
-1. Join Parsec room
-1. Press Start to join local Rocket League lobby
-1. Join appropriate team
-
-----------------------------------------------------------------------------------
-
-### Setup 2 Requirements  (Steam only, online private matches)
+### Setup 1 Requirements  (Steam only, online private matches)
 - [Hamachi](https://www.vpn.net/)
 - [BakkesMod](http://www.bakkesmod.com/)
 - [BakkesMod Rocket Plugin](https://bakkesplugins.com/plugins/view/26)
@@ -50,3 +31,22 @@ Use the standard procedure for joining a LAN match via Rocket Plugin. You can fi
 1. Open Rocket League
 1. Open the Rocket Plugin menu with the "home" key.
 1. Paste the address into the "join" menu and click join.
+
+----------------------------------------------------------------------------------
+
+### Setup 2 Requirements (Steam or Epic, online splitscreen)
+- [Parsec](https://parsecgaming.com/)
+
+### Instructions for Host
+
+Only the host can loads bots into the game!
+1. Start Rocket League with RLBotGUI (launch a match, then quit the match to the lobby).
+1. Create a Parsec room and have your friends join
+1. Start new match with bots and players
+1. Have friends join appropriate team
+
+### Instructions for Clients
+
+1. Join Parsec room
+1. Press Start to join local Rocket League lobby
+1. Join appropriate team
