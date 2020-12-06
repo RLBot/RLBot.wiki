@@ -1,4 +1,5 @@
-### Setup 1 Requirements  (Steam only, online private matches)
+## Option 1 - online private match (Steam only)
+### Requirements
 - [Hamachi](https://www.vpn.net/)
 - [BakkesMod](http://www.bakkesmod.com/)
 - [BakkesMod Rocket Plugin](https://bakkesplugins.com/plugins/view/26)
@@ -32,9 +33,8 @@ Use the standard procedure for joining a LAN match via Rocket Plugin. You can fi
 1. Open the Rocket Plugin menu with the "home" key.
 1. Paste the address into the "join" menu and click join.
 
-----------------------------------------------------------------------------------
-
-### Setup 2 Requirements (Steam or Epic, online splitscreen)
+## Option 2 - online splitscreen (Steam or Epic)
+### Requirements
 - [Parsec](https://parsecgaming.com/)
 
 ### Instructions for Host
