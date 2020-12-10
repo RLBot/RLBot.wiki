@@ -1,6 +1,8 @@
 # This specification is in ALPHA! Expect breaking changes, and the only person you could complain to is me tarehart, and I will chuckle softly
 
-Sockets are currently available on test pypi (https://test.pypi.org/project/rlbot/) with Windows support only. Linux coming soon.
+Sockets are currently available with Windows support only. Linux coming soon.
+
+You can use https://github.com/RLBot/RLBot/tree/master/src/main/cpp/RLBotInterface/src as a reference implementation in c++.
 
 ## Connecting
 Prerequisites (handled automatically by RLBotGUI / the RLBot framework):
