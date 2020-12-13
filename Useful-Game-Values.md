@@ -176,7 +176,7 @@ def curvature(v):
     if 1500.0 <= v < 1750.0:
         return 0.003025 - 1.1e-6 * v
     if 1750.0 <= v < 2500.0:
-        return 0.001800 - 4e-8 * v
+        return 0.001800 - 4e-7 * v
 
     return 0.0
 ```
