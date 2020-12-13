@@ -169,14 +169,14 @@ def turn_radius(v):
 def curvature(v):
     if 0.0 <= v < 500.0:
         return 0.006900 - 5.84e-6 * v
-    elif 500.0 <= v < 1000.0:
+    if 500.0 <= v < 1000.0:
         return 0.005610 - 3.26e-6 * v
-    elif 1000.0 <= v < 1500.0:
+    if 1000.0 <= v < 1500.0:
         return 0.004300 - 1.95e-6 * v
-    elif 1500.0 <= v < 1750.0:
-        return 0.003025 - 1.10e-6 * v
-    elif 1750.0 <= v < 2500.0:
-        return 0.001800 - 0.40e-6 * v
-    else:
-        return 0.0
+    if 1500.0 <= v < 1750.0:
+        return 0.003025 - 1.1e-7 * v
+    if 1750.0 <= v < 2500.0:
+        return 0.001800 - 4e-8 * v
+
+    return 0.0
 ```
