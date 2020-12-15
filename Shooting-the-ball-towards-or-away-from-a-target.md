@@ -21,7 +21,7 @@ We're using two points instead of just one, central point that represents the ta
 
 [Useful game values](https://github.com/RLBot/RLBot/wiki/Useful-Game-Values)
 
-For example, our left-most target vector could be `[800, 5213, 321.3875]` (orange's left goal post) and our right-most target vector could be `[-800, 5123, 321.3875]` (orange's right goal post). These values have been adjusted to account for the ball's radius (which is 92.75).
+For example, our left-most target vector could be `[800, 5213, 321.3875]` (orange's left goal post) and our right-most target vector could be `[-800, 5213, 321.3875]` (orange's right goal post). These values have been adjusted to account for the ball's radius (which is 92.75).
 
 ### Direction of approach
 
