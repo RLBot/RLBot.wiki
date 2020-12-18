@@ -31,6 +31,7 @@ Join our [Discord server](https://discord.gg/rlbot) to get bot help, discuss str
 
 # Commonly Used Resources
 **General:**
+- [GameTickPacket, FieldInfo, and Controllers](https://github.com/RLBot/RLBot/wiki/Input-and-Output-Data-(current))
 - [Field Size, Boost Pad Locations, and Other Values](https://github.com/RLBot/RLBot/wiki/Useful-Game-Values)
 - [Dropshot and Related Information](https://github.com/RLBot/RLBot/wiki/Dropshot)
 - [Appearance Customization](https://github.com/RLBot/RLBot/wiki/Bot-Customization)
