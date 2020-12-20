@@ -77,7 +77,7 @@ Your computer may be missing some important files, which you can download from h
 
 
 ### Application Error: The application was unable to start correctly (0xc000007b).
-- Restart your computer
+1. Restart your computer
 
 
 ### Frame stuttering when using RLBot
