@@ -4,7 +4,7 @@ If RLBotGUI can't open, won't start a match, or acts in other strange ways it ma
 ### If you suspect your antivirus has broken RLBot:
 
 1. Press `Windows + R`, and type in `%localappdata%\RLBotGUIX` and then press Enter
-2. Delete the folders Python37 and venv
+2. Delete the `venv` folder
 3. Redownload RLBotGUI.exe if necessary
 4. Create an exception for RLBotGUI.exe in your antivirus software
 5. Launch RLBotGUI.exe
