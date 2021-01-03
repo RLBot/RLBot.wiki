@@ -1,4 +1,4 @@
-## Option 1 - online private match (Steam only)
+## Option 1 - online private match (Steam or Epic)
 ### Requirements
 - [Hamachi](https://www.vpn.net/)
 - [BakkesMod](http://www.bakkesmod.com/)
