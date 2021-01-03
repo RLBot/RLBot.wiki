@@ -26,6 +26,7 @@ Types expected to flow from RLBot to the client are in bold. Some are bi-directi
 9. **[Quick chat](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L466-L478)**
 10. **[Ball prediction](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L514-L519)** (sent every time the ball diverges from the previous prediction, or when the previous prediction no longer gives a full 6 seconds into the future).
 11. [Ready Message](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L806-L816) (clients must send this after connecting to the socket)
+12. [Message Packet](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L869-L878)
 
 ## Connecting
 Prerequisites (handled automatically by RLBotGUI / the RLBot framework):
