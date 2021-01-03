@@ -9,23 +9,23 @@ You can use https://github.com/RLBot/RLBot/tree/master/src/main/cpp/RLBotInterfa
 Unless otherwise specified, data is sent and received on the socket in this format:
 - First two bytes are an integer (big-endian) which specifies the data type (see list below).
 - Next two bytes are an integer (big endian) which specifies the number of bytes in the payload.
-- Remaining bytes are a payload. The logic for parsing it will depend on the data type, but generally it will be binary data in [flatbuffer format](https://google.github.io/flatbuffers/). Using tools provided by Google (i.e. flatc.exe) and [rlbot.fbs](https://github.com/RLBot/RLBot/blob/5b1f3310993d75a33ea96c3516de0a0f2c4eb47b/src/main/flatbuffers/rlbot.fbs) you can auto-generate code in various languages suitable for writing / parsing the payload data.
+- Remaining bytes are a payload. The logic for parsing it will depend on the data type, but generally it will be binary data in [flatbuffer format](https://google.github.io/flatbuffers/). Using tools provided by Google (i.e. flatc.exe) and [rlbot.fbs](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs) you can auto-generate code in various languages suitable for writing / parsing the payload data.
 
 ## Data Types
 
 Types expected to flow from RLBot to the client are in bold. Some are bi-directional.
 
-1. **[Game tick packet](https://github.com/RLBot/RLBot/blob/5b1f3310993d75a33ea96c3516de0a0f2c4eb47b/src/main/flatbuffers/rlbot.fbs#L201-L208)** (arrives at a high rate according to https://github.com/RLBot/RLBot/wiki/Tick-Rate except "desired tick rate" is not relevant here)
-2. **[Field info](https://github.com/RLBot/RLBot/blob/5b1f3310993d75a33ea96c3516de0a0f2c4eb47b/src/main/flatbuffers/rlbot.fbs#L256-L259)** (sent once when a match starts, or when you first connect)
-3. **[Match settings](https://github.com/RLBot/RLBot/blob/5b1f3310993d75a33ea96c3516de0a0f2c4eb47b/src/main/flatbuffers/rlbot.fbs#L784-L796)** (sent once when a match starts, or when you first connect)
-4. [Player input](https://github.com/RLBot/RLBot/blob/5b1f3310993d75a33ea96c3516de0a0f2c4eb47b/src/main/flatbuffers/rlbot.fbs#L33-L36)
+1. **[Game tick packet](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L205-L212)** (arrives at a high rate according to https://github.com/RLBot/RLBot/wiki/Tick-Rate except "desired tick rate" is not relevant here)
+2. **[Field info](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L260-L263)** (sent once when a match starts, or when you first connect)
+3. **[Match settings](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L788-L800)** (sent once when a match starts, or when you first connect)
+4. [Player input](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L33-L36)
 5. Actor mapping data (deprecated, related to https://github.com/RLBot/RLBot/wiki/Remote-RLBot)
 6. Computer id (deprecated, related to https://github.com/RLBot/RLBot/wiki/Remote-RLBot)
-7. [Desired game state](https://github.com/RLBot/RLBot/blob/5b1f3310993d75a33ea96c3516de0a0f2c4eb47b/src/main/flatbuffers/rlbot.fbs#L323-L329)
-8. [Render group](https://github.com/RLBot/RLBot/blob/5b1f3310993d75a33ea96c3516de0a0f2c4eb47b/src/main/flatbuffers/rlbot.fbs#L367-L371)
-9. **[Quick chat](https://github.com/RLBot/RLBot/blob/5b1f3310993d75a33ea96c3516de0a0f2c4eb47b/src/main/flatbuffers/rlbot.fbs#L462-L474)**
-10. **[Ball prediction](https://github.com/RLBot/RLBot/blob/5b1f3310993d75a33ea96c3516de0a0f2c4eb47b/src/main/flatbuffers/rlbot.fbs#L510-L515)** (sent every time the ball diverges from the previous prediction, or when the previous prediction no longer gives a full 6 seconds into the future).
-11. [Ready Message](https://github.com/RLBot/RLBot/blob/09e2f55ebd8c0c40c62ea0b92e25c408471551ae/src/main/flatbuffers/rlbot.fbs#L806-L816) (clients must send this after connecting to the socket)
+7. [Desired game state](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L327-L333)
+8. [Render group](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L371-L375)
+9. **[Quick chat](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L466-L478)**
+10. **[Ball prediction](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L514-L519)** (sent every time the ball diverges from the previous prediction, or when the previous prediction no longer gives a full 6 seconds into the future).
+11. [Ready Message](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L806-L816) (clients must send this after connecting to the socket)
 
 ## Connecting
 Prerequisites (handled automatically by RLBotGUI / the RLBot framework):
@@ -33,7 +33,7 @@ Prerequisites (handled automatically by RLBotGUI / the RLBot framework):
 - RLBot.exe must be running. After it successfully connects to Rocket League, it will start listening on TCP port 23234.
 
 1. As a client, connect to TCP port 23234. **Note: please expect to receive the port as a parameter in the future rather than hard coding**
-2. Send a 'ready' message, as defined [here](https://github.com/RLBot/RLBot/blob/09e2f55ebd8c0c40c62ea0b92e25c408471551ae/src/main/flatbuffers/rlbot.fbs#L806-L816). Be sure to use the data format explained above (two bytes for data type, two bytes for size...)
+2. Send a 'ready' message, as defined [here](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L806-L816). Be sure to use the data format explained above (two bytes for data type, two bytes for size...)
 
 Some attributes in the ready message are not used yet. Once you're connected, you will start receiving data on the socket, with one of the data types specified above.
 
