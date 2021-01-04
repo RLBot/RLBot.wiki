@@ -49,6 +49,7 @@ This currently happens to people with strange letters/characters in their Steam 
 * `Windows: OSError: [WinError 1450] Insufficient system resources exist to complete the requested service`
 * `Encountered exception:  [WinError 5] Access is denied`
 * `[WinError 225] Operation did not complete successfully because the file contains a virus or potentially unwanted software`
+
 For all of the above:
 1. Check out our other wiki page for this issue: [Antivirus Notes](https://github.com/RLBot/RLBot/wiki/Antivirus-Notes)
 
@@ -65,7 +66,7 @@ Your computer may be missing some important files, which you can download from h
 
 ### Frame stuttering when using RLBot
 1. Restart your computer
-2. Close or disable DropBox if you are runnin 
+2. Close or disable DropBox if it is running
 
 
 # Bot development Issues
