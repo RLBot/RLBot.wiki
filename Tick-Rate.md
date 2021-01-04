@@ -2,16 +2,12 @@ Bots have a function like `get_output(packet)` or something similar, depending o
 
 There are several factors which influence tick rate:
 1. The frame rate of Rocket League. If Rocket League is running at 60 FPS, the tick rate will get capped at 60, regardless of any other settings.
-2. The PacketSendRate configuration in TARLBot.ini. This will also put a cap on your tick rate, regardless of any other settings. It is 60 by default. TARLBot.ini is typically located at `C:\Users\yourname\Documents\My Games\Rocket League\TAGame\Config\TARLBot.ini`.
-3. The desired tick rate that you've configured for your bot. Most languages allow you to add an additional cap.
-4. The tick rate can never be higher than 120, since this is the rate at which Rocket League simulates its physics.
+2. The desired tick rate that you've configured for your bot. Most languages allow you to add an additional cap.
+3. The tick rate can never be higher than 120, since this is the rate at which Rocket League simulates its physics.
 
-This has the following implications:
-* To run bots at a tick rate of 60 or under, the tick rate can be approximated by the following formula:  
-`actualTickRate = min(rocketLeagueFPS, packetSendRate, desiredTickRate)`
-* for a tick rate of 120, the actualTickRate can be approximated by the following graph:  
-![](https://i.imgur.com/BFjihRD.png)  
-To achieve a tick rate of 120, one option would be to cap Rocket Leagues FPS to exactly a multiple of 120. However since the FPS can still vary slightly, this will still result in a small amount of packets that are lost. A better approach is to set `packetSendRate` to *at least* twice the value of the desired tick rate.
+In other words, the tick rate is `min(rocketLeagueFPS, desiredTickRate)`
+
+There used to be another factor, the PacketSendRate configuration. There's a file at `C:\Users\yourname\Documents\My Games\Rocket League\TAGame\Config\TARLBot.ini` where you could write down a PacketSendRate, but RLBot now ignores it and sets 240 no matter what, so it's a non-issue.
 
 
 ## Specifying desired tick rate
