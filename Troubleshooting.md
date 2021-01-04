@@ -4,23 +4,6 @@ RLBotGUI may open for a second before closing, it may install but fail to work, 
 A list of known antivirus-related error messages is listed down below under Miscellaneous Issues
 1. Check out our other wiki page: [Antivirus Notes](https://github.com/RLBot/RLBot/wiki/Antivirus-Notes)
 
-
-### 'pip 'is not recognized as an internal or external command
-Something blocked RLBotGUI from installing Python on the first try, and you have to reinstall by following these steps:
-1. Press `Windows + R`, and type in `%localappdata%\RLBotGUIX` and then press Enter
-2. Delete the folders `Python37` and `venv`
-3. Relaunch RLBotGUI.exe
-
-
-### The term 'Expand-Archive' is not recognized as the name of a cmdlet
-You are using an older version of Windows and must manually perform some of the installation with the following steps:
-1. Download our copy of Python from [here](https://github.com/RLBot/RLBotGUI/blob/master/alternative-install/python-3.7.9-custom-amd64.zip)
-3. Press `Windows + R`, type in `%localappdata%\RLBotGUIX` and then press Enter
-4. Create a new folder called `Python37` and open the folder
-5. Find the zip file of Python you downloaded and double click it
-6. Drag the contents from the zip file into the folder Python37
-
-
 ### RLBotGUI gets stuck updating/collecting packages during installation
 This usually happens because of:
 1. slow internet (try giving it 5 minutes)
@@ -30,9 +13,9 @@ If you've given it time and nothing's happened:
 1. Restart your computer and try again
 2. If that doesn't work, delete pip's cache folder located in `%localappdata%/pip` and try again
 
-
-
 # Problems starting a match
+Check the console window for any error messages.
+
 ### Encountered a std Exception: listen
 Another program is preventing RLBot from talking to Rocket League.
 1. Restart your computer
@@ -136,3 +119,20 @@ gui {"validationError":"Could not parse as a valid SB2 or SB3 project.","sb2Erro
 
 ### Import errors:
 If you run into an import error that works fine when testing outside of rlbot but crashes when loading your agent, it can most often be solved by simply moving the import statement to your agent's init method. This is helpful for libraries such as tensorflow and rlutilities
+
+# Old issues that are probably irrelevant
+
+### 'pip 'is not recognized as an internal or external command
+Something blocked RLBotGUI from installing Python on the first try, and you have to reinstall by following these steps:
+1. Press `Windows + R`, and type in `%localappdata%\RLBotGUIX` and then press Enter
+2. Delete the folders `Python37` and `venv`
+3. Relaunch RLBotGUI.exe
+
+
+### The term 'Expand-Archive' is not recognized as the name of a cmdlet
+You are using an older version of Windows and must manually perform some of the installation with the following steps:
+1. Download our copy of Python from [here](https://github.com/RLBot/RLBotGUI/blob/master/alternative-install/python-3.7.9-custom-amd64.zip)
+3. Press `Windows + R`, type in `%localappdata%\RLBotGUIX` and then press Enter
+4. Create a new folder called `Python37` and open the folder
+5. Find the zip file of Python you downloaded and double click it
+6. Drag the contents from the zip file into the folder Python37
