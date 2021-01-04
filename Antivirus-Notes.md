@@ -6,7 +6,7 @@ If RLBotGUI can't open, won't start a match, or acts in other strange ways it ma
 1. Press `Windows + R`, and type in `%localappdata%\RLBotGUIX` and then press Enter
 2. Delete the `venv` folder
 3. Redownload RLBotGUI if necessary
-4. Create an exception for RLBotGUI in your antivirus software. The executable is located at `C:\Program Files\RLBot
+4. Create an exception for RLBotGUI in your antivirus software. The executable is located at `C:\Program Files\RLBot`
 5. Launch RLBotGUI
 
 You might also be having a problem with your firewall. Windows Defender Firewall has been known to wrongly block RLBotGUI.exe in the past. To fix this problem:
