@@ -9,7 +9,7 @@ Quick Note: If the host can forward port 7777 / configure their firewall, then n
 
 ### Instructions for Host
 
-Only the host can loads bots into the game!
+Only the host can load bots into the game!
 
 1. Create a room in Hamachi and note the network id (tutorials can be found online).
 1. Start Rocket League with RLBotGUI (launch a match, then quit the match to the lobby).
