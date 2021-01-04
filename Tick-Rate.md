@@ -5,7 +5,7 @@ There are several factors which influence tick rate:
 2. The desired tick rate that you've configured for your bot. Most languages allow you to add an additional cap.
 3. The tick rate can never be higher than 120, since this is the rate at which Rocket League simulates its physics.
 
-In other words, the tick rate is `min(rocketLeagueFPS, desiredTickRate)`
+In other words, the tick rate is `min(rocketLeagueFPS, desiredTickRate)`. You can see the tick rate you're getting during a game by hitting the 'home' key and looking for a line like `ticks: 120.0 tps`
 
 There used to be another factor, the PacketSendRate configuration. There's a file at `C:\Users\yourname\Documents\My Games\Rocket League\TAGame\Config\TARLBot.ini` where you could write down a PacketSendRate, but RLBot now ignores it and sets 240 no matter what, so it's a non-issue.
 
