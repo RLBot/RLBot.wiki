@@ -53,6 +53,8 @@ Using code from other people with permission is good, as long as you make it pub
 - If they find that there is copied code, there must be a public disclosure before entering the event.
 
 #### The Fork Rule
+If you forked your bot from a publically recognized bot utility package, the fork rule doesn't apply to you. 
+
 If you fork a bot (except for a tutorial bot), your bot is in fork mode, which means:
 - You can't enter league play or official tournaments or ranked games on braacket.com.
 - You must give your bot a name that makes it clear you're a fork (small events might choose to allow fork-mode competitors). The name should be formatted as “YourBot [OriginalBot]”.
