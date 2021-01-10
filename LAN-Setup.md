@@ -3,7 +3,7 @@
 - [Hamachi](https://www.vpn.net/)
 - [BakkesMod](http://www.bakkesmod.com/)
 - [BakkesMod Rocket Plugin](https://bakkesplugins.com/plugins/view/26)
-- [RLBotGUI](http://d2aly1rinbxnx9.cloudfront.net/RLBotGUI_1.0.exe) (only needed for the host)
+- [RLBotGUI](http://rlbot.org/) (only needed for the host)
 
 Quick Note: If the host can forward port 7777 / configure their firewall, then neither the host nor the clients need to use Hamachi. Then the host only has to provide their ip to the clients who enter it into rocket plugin to connect. This allows more connections than the free version of Hamachi.
 
