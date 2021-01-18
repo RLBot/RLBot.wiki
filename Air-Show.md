@@ -15,13 +15,15 @@ https://www.youtube.com/watch?v=F3OpOdUavfw
 **Video release:** When it's ready!
 
 ## Rules
+You may enter solo or as a team.
+
 In order to win, your must be one of Sledge's personal picks to include in the showcase video on his channel, and then within that group, you must get the most votes from viewers via a google form, similar to [the one from last year](https://docs.google.com/forms/d/e/1FAIpQLSeR8-4XD2K_DK6xOcJZ7YpsazTU0Dyzmt0mrEiA_5KSRMUPBQ/viewanalytics).
 
 **All music must be sourced from Epidemic Sound ONLY.** You can create a month long trial account and download your music here: https://www.epidemicsound.com/subscriptions/choose/. Music outside of this service will not be permitted even if it is “copyright free”. Epidemic sound has an amazing search filter and every genre of music. It is the same music service used by almost every major RL Youtuber.
 
 Participation or inclusion in the video is not guaranteed at this point. Quality is important, refer to the original video as an example of what we are looking for. The first goal is to have a basic idea in progress by the February 15th check in date.
 
-**No part of your entry may be shared or posted until the video has been live for at least 2 weeks.** Going forward you are also agreeing that Sledge may use parts of your entry in future videos and promotions. Also you entry will most likely be stolen and posted to tiktok multiple times... welcome to the internet!
+**No part of your entry may be shared or posted until Sledge's showcase video has been live for at least 2 weeks.** Going forward you are also agreeing that Sledge may use parts of your entry in future videos and promotions. Also you entry will most likely be stolen and posted to tiktok multiple times... welcome to the internet!
 
 Please save test replay files and bloopers for possible inclusion in secondary video.
 
