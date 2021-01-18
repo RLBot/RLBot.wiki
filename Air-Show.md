@@ -1,7 +1,7 @@
 ## Summary
 Rocket League, Music, and Programming: It all comes together in the 2021 Rocket League Air Show, hosted by [Rocket Sledge](https://www.youtube.com/channel/UC9t5ff1rz71eC4ZObmq6Yqg)!
 
-The best bot choreography presentation will win **$1000**! Open to both team and solo entries. The bar has been set high by the [original video](https://www.youtube.com/watch?v=x53kCucaLlI) in February 2020. What will you do to rise above the rest and earn the viewers votes?
+The best bot choreography presentation will win **$1000**! Open to both team and solo entries. The bar has been set high by the [original video](https://www.youtube.com/watch?v=x53kCucaLlI) in February 2020. What will you do to rise above the rest and earn the viewer's votes?
 
 ## Dates
 **February 15th:** Check-in and progress report with Sledge. At this time we may be able to indicate how many spots are available for the video and even confirmation of your entry (based on quality and progress).
@@ -23,10 +23,12 @@ The code from last year's entries is open source!
 
 You shouldn't lift entire scenes, but feel free to borrow code and concepts.
 
+RLBotChoreography: [github.com/tarehart/RLBotChoreography](https://github.com/tarehart/RLBotChoreography)
+
 ## Rules
 You may enter solo or as a team.
 
-In order to win, your must be one of Sledge's personal picks to include in the showcase video on his channel, and then within that group, you must get the most votes from viewers via a google form, similar to [the one from last year](https://docs.google.com/forms/d/e/1FAIpQLSeR8-4XD2K_DK6xOcJZ7YpsazTU0Dyzmt0mrEiA_5KSRMUPBQ/viewanalytics).
+In order to win, you must be one of Sledge's personal picks to include in the showcase video on his channel, and then within that group, you must get the most votes from viewers via a google form, similar to [the one from last year](https://docs.google.com/forms/d/e/1FAIpQLSeR8-4XD2K_DK6xOcJZ7YpsazTU0Dyzmt0mrEiA_5KSRMUPBQ/viewanalytics).
 
 **All music must be sourced from Epidemic Sound ONLY.** You can create a month long trial account and download your music here: https://www.epidemicsound.com/subscriptions/choose/. Music outside of this service will not be permitted even if it is “copyright free”. Epidemic sound has an amazing search filter and every genre of music. It is the same music service used by almost every major RL Youtuber.
 
