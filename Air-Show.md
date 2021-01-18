@@ -1,8 +1,32 @@
 ## Summary
-We're going to do a second Air Show since the last one was such a success! (https://www.youtube.com/watch?v=x53kCucaLlI)
+Rocket League, Music, and Programming: It all comes together in the 2021 Rocket League Air Show, hosted by [Rocket Sledge](https://www.youtube.com/channel/UC9t5ff1rz71eC4ZObmq6Yqg)!
 
-## Dates
+The best bot choreography presentation will win **$1000**! Open to both team and solo entries. The bar has been set high by the [original video](https://www.youtube.com/watch?v=x53kCucaLlI) in February 2020. What will you do to rise above the rest and earn the viewers votes?
 
-## Tutorial
+## Getting Started
 
 https://www.youtube.com/watch?v=F3OpOdUavfw
+
+## Dates
+**February 15th:** Check-in and progress report with Sledge. At this time we may be able to indicate how many spots are available for the video and even confirmation of your entry (based on quality and progress).
+
+**March 15th:** Full Submission due.
+
+**Video release:** When it's ready!
+
+## Rules
+In order to win, your must be one of Sledge's personal picks to include in the showcase video on his channel, and then within that group, you must get the most votes from viewers via a google form, similar to [the one from last year](https://docs.google.com/forms/d/e/1FAIpQLSeR8-4XD2K_DK6xOcJZ7YpsazTU0Dyzmt0mrEiA_5KSRMUPBQ/viewanalytics).
+
+**All music must be sourced from Epidemic Sound ONLY.** You can create a month long trial account and download your music here: https://www.epidemicsound.com/subscriptions/choose/. Music outside of this service will not be permitted even if it is “copyright free”. Epidemic sound has an amazing search filter and every genre of music. It is the same music service used by almost every major RL Youtuber.
+
+Participation or inclusion in the video is not guaranteed at this point. Quality is important, refer to the original video as an example of what we are looking for. The first goal is to have a basic idea in progress by the February 15th check in date.
+
+**No part of your entry may be shared or posted until the video has been live for at least 2 weeks.** Going forward you are also agreeing that Sledge may use parts of your entry in future videos and promotions. Also you entry will most likely be stolen and posted to tiktok multiple times... welcome to the internet!
+
+Please save test replay files and bloopers for possible inclusion in secondary video.
+
+## Prizes
+
+- 1st = $1000
+- 2nd = TBD
+- 3rd = TBD
