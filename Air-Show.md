@@ -3,16 +3,23 @@ Rocket League, Music, and Programming: It all comes together in the 2021 Rocket 
 
 The best bot choreography presentation will win **$1000**! Open to both team and solo entries. The bar has been set high by the [original video](https://www.youtube.com/watch?v=x53kCucaLlI) in February 2020. What will you do to rise above the rest and earn the viewers votes?
 
-## Getting Started
-
-https://www.youtube.com/watch?v=F3OpOdUavfw
-
 ## Dates
 **February 15th:** Check-in and progress report with Sledge. At this time we may be able to indicate how many spots are available for the video and even confirmation of your entry (based on quality and progress).
 
 **March 15th:** Full Submission due.
 
 **Video release:** When it's ready!
+
+## Getting Started
+
+Tutorial: https://www.youtube.com/watch?v=F3OpOdUavfw
+
+The code from last year's entries is open source!
+- [Scripted](https://github.com/tarehart/RLBotChoreography/tree/scripted)
+- [\_Fool\_](https://github.com/DaCoolOne/HiveWriter)
+- [Awakening](https://github.com/Darxeal/Choreography)
+
+You shouldn't lift entire scenes, but feel free to borrow code and concepts.
 
 ## Rules
 You may enter solo or as a team.
@@ -26,6 +33,8 @@ Participation or inclusion in the video is not guaranteed at this point. Quality
 **No part of your entry may be shared or posted until Sledge's showcase video has been live for at least 2 weeks.** Going forward you are also agreeing that Sledge may use parts of your entry in future videos and promotions. Also you entry will most likely be stolen and posted to tiktok multiple times... welcome to the internet!
 
 Please save test replay files and bloopers for possible inclusion in secondary video.
+
+You are welcome to use "state setting" to teleport cars / make them move unnaturally. Some viewers last year loved stuff like that, some thought it was cheap, up to you how you want to chase those votes.
 
 ## Prizes
 
