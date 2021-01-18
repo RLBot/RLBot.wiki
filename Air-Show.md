@@ -14,6 +14,8 @@ The best bot choreography presentation will win **$1000**! Open to both team and
 
 Tutorial: https://www.youtube.com/watch?v=F3OpOdUavfw
 
+You can chat / get help / form teams in the [special air show discord channel](https://discord.gg/XhqP5PNfeq).
+
 The code from last year's entries is open source!
 - [Scripted](https://github.com/tarehart/RLBotChoreography/tree/scripted)
 - [\_Fool\_](https://github.com/DaCoolOne/HiveWriter)
