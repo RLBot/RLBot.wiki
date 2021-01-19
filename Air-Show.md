@@ -27,6 +27,7 @@ You shouldn't lift entire scenes, but feel free to borrow code and concepts.
 - Ask questions on the [RLBot #air-show chat room](https://discord.gg/XhqP5PNfeq)
 - We've heard interest from a few video editing experts, you might be able to team up! Check in the chat room.
 - The folks at the [Rocket League Mapmaking Discord](https://discord.gg/Bby3tZrMhk) might want to collaborate if you have a cool idea.
+- You can watch the teams from last year talking shop about what worked and what didn't: https://www.youtube.com/watch?v=4oMdXBO9I3A
 
 ## Rules
 You may enter solo or as a team.
