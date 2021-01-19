@@ -1,7 +1,7 @@
 ## Summary
 Rocket League, Music, and Programming: It all comes together in the 2021 Rocket League Air Show, hosted by [Rocket Sledge](https://www.youtube.com/channel/UC9t5ff1rz71eC4ZObmq6Yqg)!
 
-The best bot choreography presentation will win **$1000**! Open to both team and solo entries. The bar has been set high by the [original video](https://www.youtube.com/watch?v=x53kCucaLlI) in February 2020. What will you do to rise above the rest and earn the viewer's votes?
+The best bot choreography presentation will win **$1000**! Open to both team and solo entries. The bar has been set high by the [original video](https://www.youtube.com/watch?v=x53kCucaLlI) in February 2020. What will you do to rise above the rest and earn the viewers' votes?
 
 ## Dates
 **February 15th:** Check-in and progress report with Sledge. At this time we may be able to indicate how many spots are available for the video and even confirmation of your entry (based on quality and progress).
@@ -23,7 +23,10 @@ The code from last year's entries is open source!
 
 You shouldn't lift entire scenes, but feel free to borrow code and concepts.
 
-RLBotChoreography: [github.com/tarehart/RLBotChoreography](https://github.com/tarehart/RLBotChoreography)
+## Getting Help
+- Ask questions on the [RLBot #air-show chat room](https://discord.gg/XhqP5PNfeq)
+- We've heard interest from a few video editing experts, you might be able to team up! Check in the chat room.
+- The folks at the [Rocket League Mapmaking Discord](https://discord.gg/Bby3tZrMhk) might want to collaborate if you have a cool idea.
 
 ## Rules
 You may enter solo or as a team.
