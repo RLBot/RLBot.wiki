@@ -44,6 +44,8 @@ Please save test replay files and bloopers for possible inclusion in secondary v
 
 You are welcome to use "state setting" to teleport cars / make them move unnaturally. Some viewers last year loved stuff like that, some thought it was cheap, up to you how you want to chase those votes.
 
+Also fine to use custom maps / any other mods.
+
 ## Prizes
 
 - 1st = $1000
