@@ -55,7 +55,7 @@ Using code from other people with permission is good, as long as you make it pub
 #### The Fork Rule
 If you forked your bot from a publicly recognized bot utility package, the fork rule doesn't apply to you. 
 
-Copying a bot an not changing it and submitting with permission of the creator is allowed.
+Copying a bot and not changing it and submitting with permission of the creator is allowed.
 
 If you fork a bot (except for a tutorial bot), your bot is in fork mode, which means:
 - You can't enter league play or official tournaments or ranked games on braacket.com.
