@@ -70,7 +70,7 @@ You will also have to implement your own dotProduct and crossProduct functions. 
 Now we can use the `clamp2D` function.
 
 ```c
-Vector direction_of_approach = clamp2D(direction, ball_to_left_target_direction, ball_to_right_target_direction)
+Vector direction_of_approach = clamp2D(car_to_ball_direction, ball_to_left_target_direction, ball_to_right_target_direction)
 ```
 
 This is the direction that our bot should approach the ball at.
@@ -92,7 +92,7 @@ This is where the math gets into approximations. What we need to do is cause the
 ```c
 int side_of_approach_direction = sign(dotProduct(crossProduct(direction_of_approach, [0, 0, 1]), ball_location - car_location))
 Vector car_to_ball_perpendicular = normalize(crossProduct(car_to_ball, [0, 0, side_of_approach_direction]))
-Vector adjustment = angle(flatten(car_to_target), flatten(direction_of_approach)) * magnitude(flatten(offset_ball_location - car_location)) / 3.14
+Vector adjustment = angle(flatten(car_to_ball), flatten(direction_of_approach)) * magnitude(flatten(offset_ball_location - car_location)) / 3.14
 Vector final_target = offset_ball_location + (car_to_ball_perpendicular * adjustment)
 ```
 
