@@ -14,6 +14,10 @@ Currently, while in beta, TMCP operates on an honor system. Your bot shouldn't l
 
 Please aim for your bot to send packets at a maximum of 10hz (0.1 seconds). ONLY SEND A PACKET WHEN SOMETHING HAS CHANGED. For TIME, a CHANGE > 0.1 SECONDS warrants a new packet being sent.
 
+## Receiving packets
+
+Packets will only be received when something has changed. If you haven't received a packet from another bot, assume that nothing as changed.
+
 ## TMCP 0.3
 
 ```
