@@ -1,0 +1,67 @@
+# TMCP is currently a BETA concept!
+
+This is meant as a guide for implementing this in your own bot.
+
+## About
+
+Currently, the match communication system is only supported by Python bots. See [RLBot/wiki/Matchcomms](https://github.com/RLBot/RLBot/wiki/Matchcomms) for more information on how to use the match communication system.
+
+From now on, the match communication system will be referred to as "match comms" or "mcs".
+
+Currently, while in beta, TMCP operates on an honor system. Your bot shouldn't look at packets from bots from the other team. This is temporary, a proper team-only match comms system will be implemented into RL
+
+## TMCP 0.1
+
+```
+{
+  'tmcp_version': 0.1,
+  'team': int,
+  'index': int,
+  'action': int,
+  'action_time': float
+}
+```
+
+### tmcp_version
+
+#### Major
+
+0 for beta, and 1 for not beta.
+
+#### Minor
+
+Revision number
+
+### team
+
+The team of the bot that sent the packet. 0 for blue and 1 for orange. This will exist until the TMCP gets rid of the honors system. 
+
+### index
+
+The index of the bot that sent the packet.
+
+### action
+
+The current action that the bot is taking. This is a number, which can be represented by an enum. Current options are:
+
+```
+BALL = 0
+BOOST = 1
+WAIT = 2
+```
+
+#### BALL
+
+The bot is going for the ball.
+
+#### BOOST
+
+The bot is going for boost.
+
+#### WAIT
+
+The bot is waiting for a chance to go for the ball or boost. Some examples are positioning (retreating/shadowing) and recovering.
+
+### action_time
+
+The estimated time until said action is completed. This could be the time that the bot is going to arrive at the ball/boost. Send `-1` if you don't know when the action will be completed, or if it isn't applicable.
