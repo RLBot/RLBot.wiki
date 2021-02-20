@@ -13,16 +13,17 @@ Currently, while in beta, TMCP operates on an honor system. Your bot shouldn't l
 
 ## Sending packets
 
-Please aim for your bot to send packets at a maximum of 10hz (0.1 seconds). ONLY SEND A PACKET WHEN SOMETHING HAS CHANGED. For example, if you're shooting, then find a new shot that's just a few ticks faster, this doesn't warrant sending a new packet!
+Please aim for your bot to send packets at a maximum of 10hz (0.1 seconds). ONLY SEND A PACKET WHEN SOMETHING HAS CHANGED. For TIME, a CHANGE > 0.1 SECONDS warrants a new packet being sent.
 
-## TMCP 0.1
+## TMCP 0.2
 
 ```
 {
-  'tmcp_version': 0.1,
+  'tmcp_version': 0.2,
   'team': int,
   'index': int,
-  'action': int,
+  'action': string,
+  'action_target': int,
   'action_time': float
 }
 ```
@@ -47,25 +48,40 @@ The index of the bot that sent the packet.
 
 ### action
 
-The current action that the bot is taking. This is a number, which can be represented by an enum. Current options are:
+The current action that the bot is taking. This is a string. Current options are:
 
-```
-BALL = 0
-BOOST = 1
-WAIT = 2
-```
++ `"BALL"`
++ `"BOOST"`
++ `"DEMO"`
++ `"WAIT"`
 
-#### BALL
+#### "BALL"
 
 The bot is going for the ball.
 
-#### BOOST
+#### "BOOST"
 
 The bot is going for boost.
 
-#### WAIT
+#### "DEMO"
+
+The bot is going to demolish another car.
+
+#### "WAIT"
 
 The bot is waiting for a chance to go for the ball or boost. Some examples are positioning (retreating/shadowing) and recovering.
+
+### action_target
+
+This is an integer, and it shouldn't be used if the action is "BALL" or "WAIT".
+
+#### "BOOST"
+
+This should be the index of the boost that's going to be collected.
+
+#### "DEMO"
+
+This should be the index of the car that's going to demo'd.
 
 ### action_time
 
