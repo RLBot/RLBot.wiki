@@ -9,7 +9,7 @@ Currently, the match communication system is only supported by Python bots. See 
 
 From now on, the match communication system will be referred to as "match comms" or "mcs".
 
-Currently, while in beta, TMCP operates on an honor system. Your bot shouldn't look at packets from bots from the other team. This is temporary, a proper team-only match comms system will be implemented into RL.
+Currently, while in beta, TMCP operates on an honor system. Your bot shouldn't look at packets from bots from the other team. This is temporary, a proper team-only match comms system will be implemented into RLBot.
 
 ## Sending packets
 
