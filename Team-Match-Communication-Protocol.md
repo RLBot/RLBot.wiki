@@ -18,11 +18,11 @@ Please aim for your bot to send packets at a maximum of 10hz (0.1 seconds). ONLY
 
 Packets will only be received when something has changed. If you haven't received a packet from another bot, assume that nothing as changed.
 
-## TMCP 0.3
+## TMCP 0.4
 
 ```
 {
-  'tmcp_version': 0.3,
+  'tmcp_version': 0.4,
   'team': int,
   'index': int,
   'action': {
@@ -102,9 +102,6 @@ The bot is waiting for a chance to go for the ball or boost. Some examples are p
 
 ```
 {
-  'type': "WAIT",
-  'time': float
+  'type': "WAIT"
 }
 ```
-
-+ `time` - Estimated game time that this action will be completed. `-1` for unknown or inapplicable.
