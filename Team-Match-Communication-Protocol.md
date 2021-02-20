@@ -1,7 +1,6 @@
 # TMCP is currently a BETA concept!
 
-This is meant as a guide for implementing this in your own bot.
-It is also under VERY ACTIVE development, currently getting updated every few minutes.
+This is meant as a guide for implementing this in your own bot, and is semi-frequently updated!
 
 ## About
 
