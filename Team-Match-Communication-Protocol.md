@@ -13,7 +13,7 @@ Currently, while in beta, TMCP operates on an honor system. Your bot shouldn't l
 
 ## Sending packets
 
-Please aim for your bot to send packets at a maximum of 10hz. ONLY SEND A PACKET WHEN SOMETHING HAS CHANGED. For example, if you're shooting, then find a new shot that's just a few ticks faster, this doesn't warrant sending a new packet!
+Please aim for your bot to send packets at a maximum of 10hz (0.1 seconds). ONLY SEND A PACKET WHEN SOMETHING HAS CHANGED. For example, if you're shooting, then find a new shot that's just a few ticks faster, this doesn't warrant sending a new packet!
 
 ## TMCP 0.1
 
