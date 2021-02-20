@@ -64,4 +64,4 @@ The bot is waiting for a chance to go for the ball or boost. Some examples are p
 
 ### action_time
 
-The estimated time until said action is completed. This could be the time that the bot is going to arrive at the ball/boost. Send `-1` if you don't know when the action will be completed, or if it isn't applicable.
+The estimated time that said action is completed. This is NOT relative; it should be the game time that it will be completed, even if it's only an estimation. This could be the time that the bot is going to arrive at the ball/boost. Send `-1` if you don't know when the action will be completed, or if it isn't applicable.
