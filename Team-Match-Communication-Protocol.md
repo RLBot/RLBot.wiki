@@ -101,3 +101,50 @@ The bot is waiting for a chance to go for the ball or boost. Some examples are p
   'type': "WAIT"
 }
 ```
+
+## Example TMCP Implementation
+
+```
+class MyBot(BaseAgent):
+    def initialize_agent(self):
+        self.ally_actions={}
+
+    def receive_coms(self):
+        for i in range(50):  # limit the amount of messages processed per tick.
+            try:
+                msg = self.matchcomms.incoming_broadcast.get_nowait() #grab a message from the queue
+            except Empty:
+                break
+
+            if 'tmcp_version' not in msg or msg['team'] != self.team: #This message either isn't following the standard protocol or is intended for the other team. DO NOT spy on the other team for information
+                continue
+
+            #If we made it here we know it's information relevant to our team. Let's save it in a dictionary for reference later.
+            self.ally_actions[msg['index']] = msg
+
+    def send_coms(self):
+        #for this example scenario let's assume that our bot is attacking the ball and aiming for prediction slice 100
+        outgoing_msg = {
+            'tmcp_version':[0,5],
+            'team': self.team,
+            'index': self.index,
+            'action': {
+                'type': "BALL",
+                'time': self.get_ball_prediction_struct().slices[100].game_seconds #You'll likely have the ball predictions cached locally. This implementation is for demonstration purposes only
+            }
+}
+        self.matchcomms.outgoing_broadcast.put_nowait(outgoing_msg)    
+
+    def get_output(self, packet: GameTickPacket):
+        self.receive_coms() #get all the latest information from the network
+        """
+        all your packet processing logic goes here 
+        """
+        
+        if plan != old_plan: #Ideally you only send out communications when your plans change. Sending 120 messages a second for example is just overkill and will eat into the processing time of your allies. Please take proper precautions to prevent excessive spam.
+            self.send_coms()
+
+        return self.controls
+
+
+```
