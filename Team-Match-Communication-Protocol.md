@@ -132,7 +132,7 @@ class MyBot(BaseAgent):
                 'type': "BALL",
                 'time': self.get_ball_prediction_struct().slices[100].game_seconds #You'll likely have the ball predictions cached locally. This implementation is for demonstration purposes only
             }
-}
+        }
         self.matchcomms.outgoing_broadcast.put_nowait(outgoing_msg)    
 
     def get_output(self, packet: GameTickPacket):
