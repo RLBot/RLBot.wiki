@@ -104,6 +104,16 @@ The bot is waiting for a chance to go for the ball or boost. Some examples are p
 
 # TMCP Implementations
 
+## VirxERLU
+
+If you use VirxERLU, your bot automatically sends out TMCP packets. To process incoming ones, add this to your bot in `main.py`:
+
+```python
+def handle_tmcp_packet(self, packet):
+    super().handle_tmcp_packet(packet)
+    # process the packet here
+```
+
 ## TMCP Handler
 
 Will made a TMCP Handler class which nicely handles all the protocol related stuff. You can see it [here](https://github.com/ViliamVadocz/Otter/blob/master/src/utils/tmcp.py).
