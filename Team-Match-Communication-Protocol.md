@@ -102,9 +102,39 @@ The bot is waiting for a chance to go for the ball or boost. Some examples are p
 }
 ```
 
-# Example TMCP Implementation
+# TMCP Implementations
 
+## TMCP Handler
+
+Will made a TMCP Handler class which nicely handles all the protocol related stuff. You can see it [here](https://github.com/ViliamVadocz/Otter/blob/master/src/utils/tmcp.py).
+
+```python
+from tmcp import TMCPHandler, TMCPMessage, ActionType
+
+class MyBot(BaseAgent):
+    def initialize_agent(self):
+        self.tmcp_handler = TMCPHandler(self)
+
+    def get_output(self, packet: GameTickPacket) -> SimpleControllerState:
+        new_messages: List[TMCPMessage] = self.tmcp_handler.recv()
+        for message in new_messages:
+            # Handle TMCPMessages.
+            if message.action_type == ActionType.BALL:
+                if message.time < ...
+
+        # You can send messages like this.
+        self.tmcp_handler.send_boost_action(4)
+
+        # Or you can create them and send them more directly:
+        my_message = TMCPMessage.ball_action(self.team, self.index, 123.45)
+        self.send(my_message)
 ```
+
+## Doing it yourself
+
+Here is how you could do it without the handler:
+
+```python
 class MyBot(BaseAgent):
     def initialize_agent(self):
         self.ally_actions={}
