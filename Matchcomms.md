@@ -14,3 +14,8 @@ Currently only broadcasting to all participants is supported.
 [Python example for reading and replying to messages in a bot.](https://github.com/RLBot/RLBotTraining/blob/master/rlbottraining/example_bots/tweak_demonstration_bot/tweaked_bot.py)
 
 [Example training exercise which sets parameters on the bot](https://github.com/RLBot/RLBotTraining/blob/master/tests/test_on_briefing_tweak.py)
+
+### Supported Languages
+- Python has strong support, as described above
+- Java bots will receive args like `--matchcomms-url ws://localhost:53970` when starting up. No library support yet for creating / managing the connection.
+- C# bots will receive args like `--matchcomms-url ws://localhost:53970` when starting up. No library support yet for creating / managing the connection.
