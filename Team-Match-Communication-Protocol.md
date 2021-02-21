@@ -102,7 +102,7 @@ The bot is waiting for a chance to go for the ball or boost. Some examples are p
 }
 ```
 
-## Example TMCP Implementation
+# Example TMCP Implementation
 
 ```
 class MyBot(BaseAgent):
