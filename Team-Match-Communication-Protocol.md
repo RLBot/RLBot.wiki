@@ -46,7 +46,7 @@ This is what a packet following TMCP looks like:
 
 - `team` - The team of the bot that sent the packet. 0 for blue and 1 for orange. This will be removed once match comms allows for team-only communication.
 
-- `index` - The index of the bot that sent the packet.
+- `index` - The index of the bot that sent the packet. If you are using the hivemind, make this the index of the bot which is carrying out the action.
 
 - `action` - The current action that the bot is taking. This is an object. The types can be seen below.
 
