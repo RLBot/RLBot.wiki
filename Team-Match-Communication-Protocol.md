@@ -28,7 +28,7 @@ Packets will only be received when something has changed. If you haven't receive
 
 This is what a packet following TMCP looks like:
 
-```json
+```
 {
   "tmcp_version": [0, 7],
   "team": int,
@@ -55,7 +55,7 @@ This is what a packet following TMCP looks like:
 
 The bot is going for the ball.
 
-```json
+```
 {
   "type": "BALL",
   "time": float
@@ -68,7 +68,7 @@ The bot is going for the ball.
 
 The bot is going for boost.
 
-```json
+```
 {
   "type": "BOOST",
   "target": int
@@ -81,7 +81,7 @@ The bot is going for boost.
 
 The bot is going to demolish another car.
 
-```json
+```
 {
   "type": "DEMO",
   "time": float,
@@ -96,7 +96,7 @@ The bot is going to demolish another car.
 
 The bot is waiting for a chance to go for the ball or boost. Some examples are positioning (retreating/shadowing) and recovering.
 
-```json
+```
 {
   "type": "WAIT",
   "ready": float
@@ -111,14 +111,11 @@ The bot is going to/is at the net, as is planning to sit there. If you're instea
 
 An example of when to use "DEFEND" is when the ball is in the opponent's half and the bot is acting as a goalie (like St. Peter).
 
-```json
+```
 {
   "type": "DEFEND",
-  "ready": boolean
 }
 ```
-
-+ `ready` - True signifies that the bot is in or near the net, and False signifies that the bot is heading towards the net.
 
 # TMCP Implementations
 
@@ -203,6 +200,4 @@ class MyBot(BaseAgent):
             self.send_coms()
 
         return self.controls
-
-
 ```
