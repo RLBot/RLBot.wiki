@@ -94,7 +94,7 @@ The bot is going to demolish another car.
 
 ### "WAIT"
 
-The bot is waiting for a chance to go for the ball or boost. Some examples are positioning (retreating/shadowing) and recovering.
+The bot is waiting for a chance to go for the ball. Some examples are positioning (retreating/shadowing) and recovering.
 
 ```
 {
