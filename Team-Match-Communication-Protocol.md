@@ -24,13 +24,13 @@ Packets will only be received when something has changed. If you haven't receive
 
 ***
 
-# TMCP 0.6
+# TMCP 0.7
 
 This is what a packet following TMCP looks like:
 
 ```json
 {
-  "tmcp_version": [0, 6],
+  "tmcp_version": [0, 7],
   "team": int,
   "index": int,
   "action": {
@@ -99,13 +99,10 @@ The bot is waiting for a chance to go for the ball or boost. Some examples are p
 ```json
 {
   "type": "WAIT",
-  "ready": boolean,
-  "time":float
-}
+  "ready": float
 ```
 
-+ `ready` - Signifies that the bot is ready to go for the ball, and is waiting on its teammate to rotate out.
-+ `time` - Signifies the time the waiting bot WOULD hit the ball if they were to rotate in to the #1 spot.
++ `ready` - A value of -1 signifies that the bot is NOT ready to go for the ball. Otherwise the ready value indicates the projected intercept time in game time if the bot was to go for the ball.
 
 # TMCP Implementations
 
