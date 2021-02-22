@@ -99,11 +99,13 @@ The bot is waiting for a chance to go for the ball or boost. Some examples are p
 ```json
 {
   "type": "WAIT",
-  "ready": boolean
+  "ready": boolean,
+  "time":float
 }
 ```
 
 + `ready` - Signifies that the bot is ready to go for the ball, and is waiting on its teammate to rotate out.
++ `time` - Signifies the time the waiting bot WOULD hit the ball if they were to rotate in to the #1 spot.
 
 # TMCP Implementations
 
