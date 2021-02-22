@@ -100,9 +100,25 @@ The bot is waiting for a chance to go for the ball or boost. Some examples are p
 {
   "type": "WAIT",
   "ready": float
+}
 ```
 
-+ `ready` - A value of -1 signifies that the bot is NOT ready to go for the ball. Otherwise the ready value indicates the projected intercept time in game time if the bot was to go for the ball.
++ `ready` - A value of -1 signifies that the bot is NOT ready to go for the ball. Otherwise, the ready value indicates the projected intercept time in game time if the bot was to go for the ball.
+
+### "DEFEND"
+
+The bot is going to/is at the net, as is planning to sit there. If you're instead planning to go for the ball, switch to "WAIT".
+
+An example of when to use "DEFEND" is when the ball is in the opponent's half and the bot is acting as a goalie (like St. Peter).
+
+```json
+{
+  "type": "DEFEND",
+  "ready": boolean
+}
+```
+
++ `ready` - True signifies that the bot is in or near the net, and False signifies that the bot is heading towards the net.
 
 # TMCP Implementations
 
