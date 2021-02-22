@@ -24,17 +24,17 @@ Packets will only be received when something has changed. If you haven't receive
 
 ***
 
-# TMCP 0.5
+# TMCP 0.6
 
 This is what a packet following TMCP looks like:
 
-```
+```json
 {
-  'tmcp_version': [0, 5],
-  'team': int,
-  'index': int,
-  'action': {
-    'type': string,
+  "tmcp_version": [0, 6],
+  "team": int,
+  "index": int,
+  "action": {
+    "type": string,
     ...
   }
 }
@@ -55,10 +55,10 @@ This is what a packet following TMCP looks like:
 
 The bot is going for the ball.
 
-```
+```json
 {
-  'type': "BALL",
-  'time': float
+  "type": "BALL",
+  "time": float
 }
 ```
 
@@ -68,10 +68,10 @@ The bot is going for the ball.
 
 The bot is going for boost.
 
-```
+```json
 {
-  'type': "BOOST",
-  'target': int
+  "type": "BOOST",
+  "target": int
 }
 ```
 
@@ -81,11 +81,11 @@ The bot is going for boost.
 
 The bot is going to demolish another car.
 
-```
+```json
 {
-  'type': "DEMO",
-  'time': float,
-  'target': int
+  "type": "DEMO",
+  "time": float,
+  "target": int
 }
 ```
 
@@ -96,11 +96,14 @@ The bot is going to demolish another car.
 
 The bot is waiting for a chance to go for the ball or boost. Some examples are positioning (retreating/shadowing) and recovering.
 
-```
+```json
 {
-  'type': "WAIT"
+  "type": "WAIT",
+  "ready": boolean
 }
 ```
+
++ `ready` - Signifies that the bot is ready to go for the ball, and is waiting on its teammate to rotate out.
 
 # TMCP Implementations
 
