@@ -107,9 +107,9 @@ The bot is waiting for a chance to go for the ball. Some examples are positionin
 
 ### "DEFEND"
 
-The bot is going to/is at the net, as is planning to sit there. If you're instead planning to go for the ball, switch to "WAIT".
+The bot is in a position to defend the goal and is not planning to move up. If the bot decides to leave net, signal this using either "BALL" (if going for a touch) or "WAIT" (if moving upfield).
 
-An example of when to use "DEFEND" is when the ball is in the opponent's half and the bot is acting as a goalie (like St. Peter).
+A bot should use "DEFEND" to let its teammates know it is safe to move up a bit without worrying about an open net.
 
 ```
 {
