@@ -131,7 +131,14 @@ def handle_tmcp_packet(self, packet):
 
 ## TMCP Handler
 
-Will made a TMCP Handler class which nicely handles all the protocol related stuff. You can see it [here](https://github.com/ViliamVadocz/Otter/blob/master/src/utils/tmcp.py).
+Will made a [TMCP python package](https://pypi.org/project/tmcp/) with helper classes that handle everything protocol related.
+
+To install, just do
+```
+pip install tmcp
+```
+
+Then you can use it like this:
 
 ```python
 from tmcp import TMCPHandler, TMCPMessage, ActionType
@@ -141,18 +148,21 @@ class MyBot(BaseAgent):
         self.tmcp_handler = TMCPHandler(self)
 
     def get_output(self, packet: GameTickPacket) -> SimpleControllerState:
+        # Receive and parse all new matchcomms messages into TMCPMessage objects.
         new_messages: List[TMCPMessage] = self.tmcp_handler.recv()
+        # Handle TMCPMessages.
         for message in new_messages:
-            # Handle TMCPMessages.
             if message.action_type == ActionType.BALL:
-                if message.time < ...
+                print(message.time)
+        
+        ...
 
         # You can send messages like this.
-        self.tmcp_handler.send_boost_action(4)
+        self.tmcp_handler.send_boost_action(pad_index)
 
         # Or you can create them and send them more directly:
-        my_message = TMCPMessage.ball_action(self.team, self.index, 123.45)
-        self.send(my_message)
+        my_message = TMCPMessage.ball_action(self.team, self.index, estimated_time_of_arrival)
+        self.tmcp_handler.send(my_message)
 ```
 
 ## Doing it yourself
