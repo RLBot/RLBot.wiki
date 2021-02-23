@@ -113,7 +113,7 @@ A bot should use "DEFEND" to let its teammates know it is safe to move up a bit 
 
 ```python
 {
-  "type": "DEFEND",
+  "type": "DEFEND"
 }
 ```
 
