@@ -28,7 +28,7 @@ Packets will only be received when something has changed. If you haven't receive
 
 This is what a packet following TMCP looks like:
 
-```
+```python
 {
   "tmcp_version": [0, 7],
   "team": int,
@@ -55,7 +55,7 @@ This is what a packet following TMCP looks like:
 
 The bot is going for the ball.
 
-```
+```python
 {
   "type": "BALL",
   "time": float
@@ -68,7 +68,7 @@ The bot is going for the ball.
 
 The bot is going for boost.
 
-```
+```python
 {
   "type": "BOOST",
   "target": int
@@ -81,7 +81,7 @@ The bot is going for boost.
 
 The bot is going to demolish another car.
 
-```
+```python
 {
   "type": "DEMO",
   "time": float,
@@ -96,7 +96,7 @@ The bot is going to demolish another car.
 
 The bot is waiting for a chance to go for the ball. Some examples are positioning (retreating/shadowing) and recovering.
 
-```
+```python
 {
   "type": "WAIT",
   "ready": float
@@ -111,7 +111,7 @@ The bot is in a position to defend the goal and is not planning to move up. If t
 
 A bot should use "DEFEND" to let its teammates know it is safe to move up a bit without worrying about an open net.
 
-```
+```python
 {
   "type": "DEFEND",
 }
