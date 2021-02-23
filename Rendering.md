@@ -4,11 +4,11 @@ Rendering in other languages: [Java](https://github.com/RLBot/RLBotJavaExample/w
 
 [Example gif of rendering](https://gfycat.com/PrestigiousNaiveAndalusianhorse)
 
-**Enabling/disabling of rendering:**
+### Enabling/disabling of rendering
 
 When installing the RLBotGUI, rendering will be disabled by default. You can turn it on by clicking 'Extra' and ticking 'Enable Rendering' in the GUI. However, rendering can also be enabled or disabled any time using the `page up` and `page down` keys, respectively. So if your rendering isn't appearing, make sure to press `page up` before panicking.
 
-**The basics of use:**
+### The basics
 
 The renderer object is built into the BaseAgent class, so you don't need to import anything other than the BaseAgent. Each time you want to render something, you start with `self.renderer.begin_rendering()` and end with `self.renderer.end_rendering()`. The rendering code goes in between the `begin_rendering()` and `end_rendering()`. Let's take a look at an example:
 
