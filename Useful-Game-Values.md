@@ -117,15 +117,16 @@ More information on car bodies [in this spreadsheet](https://onedrive.live.com/v
 (e.g. 2778 uu/s = 100 km/h)
 
 * Gravity: 650 uu/s^2
-  * "Low" mutator: 325
-  * "High" mutator: 1137.5
-  * "Super High" mutator: 3250
+  * "Low" mutator: 325 uu/s^2
+  * "High" mutator: 1137.5 uu/s^2
+  * "Super High" mutator: 3250 uu/s^2
 
 ## Ball
+* Radius: 92.75 uu
 * Max speed: 6000 uu/s
-  * "Slow" mutator: 1500
-  * "Fast" mutator: 9000
-  * "Super Fast" mutator: 15000
+  * "Slow" mutator: 1500 uu/s
+  * "Fast" mutator: 9000 uu/s
+  * "Super Fast" mutator: 15000 uu/s
 * Mass: 30.0 (unit is arbitrary)
 * Coefficient of restitution: 60% (it loses 40% of the component of its velocity that's toward the surface)
 * Maximum ball angular velocity: 6.0 radians/s
