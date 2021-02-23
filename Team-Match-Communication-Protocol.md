@@ -180,7 +180,7 @@ class MyBot(BaseAgent):
     def send_coms(self):
         #for this example scenario let's assume that our bot is attacking the ball and aiming for prediction slice 100
         outgoing_msg = {
-            'tmcp_version':[0,5],
+            'tmcp_version':[0,7],
             'team': self.team,
             'index': self.index,
             'action': {
