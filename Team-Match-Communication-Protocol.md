@@ -170,6 +170,7 @@ class MyBot(BaseAgent):
 Here is how you could do it without the handler:
 
 ```python
+from queue import Empty
 class MyBot(BaseAgent):
     def initialize_agent(self):
         self.ally_actions={}
