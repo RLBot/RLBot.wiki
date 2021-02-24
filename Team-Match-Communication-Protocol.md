@@ -165,49 +165,65 @@ class MyBot(BaseAgent):
         self.tmcp_handler.send(my_message)
 ```
 
-## Doing it yourself
+## Under the hood
 
-Here is how you could do it without the handler:
+The following example shows how you could send and receive matchcomms without a handler. This is shown to give you a better idea of what's going on under the hood. We do still recommend that you use an existing handler instead because it will be up to date and do a lot of error checking for you.
 
 ```python
 from queue import Empty
+
 class MyBot(BaseAgent):
     def initialize_agent(self):
-        self.ally_actions={}
+        self.ally_actions = {}
 
     def receive_coms(self):
-        for i in range(50):  # limit the amount of messages processed per tick.
+        # Process up to 50 messages per tick.
+        for _ in range(50):
             try:
-                msg = self.matchcomms.incoming_broadcast.get_nowait() #grab a message from the queue
+                # Grab a message from the queue.
+                msg = self.matchcomms.incoming_broadcast.get_nowait()
             except Empty:
                 break
 
-            if 'tmcp_version' not in msg or msg['team'] != self.team: #This message either isn't following the standard protocol or is intended for the other team. DO NOT spy on the other team for information
+            # This message either isn't following the standard protocol
+            # or is intended for the other team.
+            # DO NOT spy on the other team for information!
+            if "tmcp_version" not in msg or msg["team"] != self.team:
                 continue
 
-            #If we made it here we know it's information relevant to our team. Let's save it in a dictionary for reference later.
-            self.ally_actions[msg['index']] = msg
+            # Will's handler checks to make sure the message is valid.
+            # Here we are keeping it as simple as possible.
+
+            # If we made it here we know it's information relevant to our team.
+            # Let's save it in a dictionary for reference later.
+            self.ally_actions[msg["index"]] = msg
 
     def send_coms(self):
-        #for this example scenario let's assume that our bot is attacking the ball and aiming for prediction slice 100
+        # Let's assume that our bot is attacking the ball and aiming for prediction slice 100.
         outgoing_msg = {
-            'tmcp_version':[0,7],
-            'team': self.team,
-            'index': self.index,
-            'action': {
-                'type': "BALL",
-                'time': self.get_ball_prediction_struct().slices[100].game_seconds #You'll likely have the ball predictions cached locally. This implementation is for demonstration purposes only
-            }
+            "tmcp_version": [0, 7],
+            "team": self.team,
+            "index": self.index,
+            "action": {
+                "type": "BALL",
+                # You'll likely have the ball predictions cached locally.
+                # This implementation is for demonstration purposes only.
+                "time": self.get_ball_prediction_struct().slices[100].game_seconds,
+            },
         }
-        self.matchcomms.outgoing_broadcast.put_nowait(outgoing_msg)    
+        self.matchcomms.outgoing_broadcast.put_nowait(outgoing_msg)
 
     def get_output(self, packet: GameTickPacket):
-        self.receive_coms() #get all the latest information from the network
-        """
-        all your packet processing logic goes here 
-        """
-        
-        if plan != old_plan: #Ideally you only send out communications when your plans change. Sending 120 messages a second for example is just overkill and will eat into the processing time of your allies. Please take proper precautions to prevent excessive spam.
+        # Get the latest information from matchcomms.
+        self.receive_coms()
+
+        # Your bot code goes here:
+        ...
+
+        # Ideally you only send out communications when your plans change.
+        # Sending 120 messages a second is just overkill and will eat into the processing time of your allies.
+        # Please take proper precautions to prevent excessive spam.
+        if new_plan != old_plan:
             self.send_coms()
 
         return self.controls
