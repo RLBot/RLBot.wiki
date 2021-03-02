@@ -4,7 +4,7 @@ Expect frequent changes to the protocol while it is still being developed.
 
 ## About
 
-*TMCP* stands for the *Team Match Communication Protocol*. It is attempt at standardising inter-bot communication.
+*TMCP* stands for the *Team Match Communication Protocol*. It is attempt at standardizing inter-bot communication.
 
 Currently, the match communication system, or match comms, is only supported by Python bots. See [RLBot/wiki/Matchcomms](https://github.com/RLBot/RLBot/wiki/Matchcomms) for more information on how to use it.
 
@@ -24,13 +24,13 @@ Packets will only be received when something has changed. If you haven't receive
 
 ***
 
-# TMCP 0.7
+# TMCP 0.8
 
 This is what a packet following TMCP looks like:
 
 ```python
 {
-  "tmcp_version": [0, 7],
+  "tmcp_version": [0, 8],
   "team": int,
   "index": int,
   "action": {
@@ -92,22 +92,22 @@ The bot is going to demolish another car.
 + `time` - Game time that the bot will demo the other bot. `-1` for unknown.
 + `target` - Index of the bot that will be demoed.
 
-### "WAIT"
+### "READY" -Replacing WAIT
 
 The bot is waiting for a chance to go for the ball. Some examples are positioning (retreating/shadowing) and recovering.
 
 ```python
 {
-  "type": "WAIT",
-  "ready": float
+  "type": "READY",
+  "time": float
 }
 ```
 
-+ `ready` - A value of -1 signifies that the bot is NOT ready to go for the ball. Otherwise, the ready value indicates the projected intercept time in game time if the bot was to go for the ball.
++ `time` - The time value indicates the projected intercept time in game time if the bot was to go for the ball. If you're unsure then send a time value of -1.
 
 ### "DEFEND"
 
-The bot is in a position to defend the goal and is not planning to move up. If the bot decides to leave net, signal this using either "BALL" (if going for a touch) or "WAIT" (if moving upfield).
+The bot is in a position to defend the goal and is not planning to move up. Only use DEFEND if your bot is in place to defend, not if still enroute. If the bot decides to leave net, signal this using either "BALL" (if going for a touch) or "READY" (if moving upfield).
 
 A bot should use "DEFEND" to let its teammates know it is safe to move up a bit without worrying about an open net.
 
