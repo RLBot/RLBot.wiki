@@ -129,6 +129,15 @@ def handle_tmcp_packet(self, packet):
     # process the packet here
 ```
 
+However, you will have to implement your own 'minimum time to ball' function. This is the default:
+
+```python
+def get_minimum_game_time_to_ball(self):
+    return -1
+```
+
+It should return -1 if you can't find a shot and the game time of the shot if you could. It should be noted that all shots (except for short_shot) have a property called `intercept_time` which is the game time that they will intercept the ball at.
+
 ## TMCP Handler
 
 Will made a [TMCP python package](https://pypi.org/project/tmcp/) with helper classes that handle everything protocol-related.
