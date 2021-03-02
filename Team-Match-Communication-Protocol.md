@@ -131,7 +131,7 @@ def handle_tmcp_packet(self, packet):
 
 ## TMCP Handler
 
-Will made a [TMCP python package](https://pypi.org/project/tmcp/) with helper classes that handle everything protocol related.
+Will made a [TMCP python package](https://pypi.org/project/tmcp/) with helper classes that handle everything protocol-related.
 
 To install, just do
 ```
