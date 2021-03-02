@@ -103,11 +103,11 @@ The bot is waiting for a chance to go for the ball. Some examples are positionin
 }
 ```
 
-+ `time` - The time value indicates the projected intercept time in game time if the bot was to go for the ball. If you're unsure then send a time value of -1.
++ `time` - Game time when the bot could arrive at the ball (if it was to go for it). `-1` for unknown.
 
 ### "DEFEND"
 
-The bot is in a position to defend the goal and is not planning to move up. Only use DEFEND if your bot is in place to defend, not if still enroute. If the bot decides to leave net, signal this using either "BALL" (if going for a touch) or "READY" (if moving upfield).
+The bot is in a position to defend the goal and is not planning to move up. Only use DEFEND if your bot is in place to defend, not if still en-route. If the bot decides to leave net, signal this using either "BALL" (if going for a touch) or "READY" (if moving upfield).
 
 A bot should use "DEFEND" to let its teammates know it is safe to move up a bit without worrying about an open net.
 
