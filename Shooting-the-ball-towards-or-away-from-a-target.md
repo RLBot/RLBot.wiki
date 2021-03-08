@@ -92,7 +92,7 @@ This is where the math gets into approximations. What we need to do is cause the
 ```c
 int side_of_approach_direction = sign(dotProduct(crossProduct(direction_of_approach, [0, 0, 1]), ball_location - car_location))
 Vector car_to_ball_perpendicular = normalize(crossProduct(car_to_ball, [0, 0, side_of_approach_direction]))
-Vector adjustment = angle(flatten(car_to_ball), flatten(direction_of_approach)) * magnitude(flatten(offset_ball_location - car_location)) / 3.14
+Vector adjustment = angle(flatten(car_to_ball), flatten(direction_of_approach)) * 2560
 Vector final_target = offset_ball_location + (car_to_ball_perpendicular * adjustment)
 ```
 
@@ -106,10 +106,10 @@ Once you have `final_target`, all you have to do is face it and drive towards it
 If you want to get to the target at a specific time - for example, if you're using the ball prediction - then you need the required speed in order to get to the target at that exact time. This is fairly simple, as we just need to find the distance that we need to travel and divide by the remaining time.
 
 ```c
-distance_remaining = magnitude(final_target - car_location)
-time_remaining = intercept_time - current_time
+double distance_remaining = magnitude(final_target - car_location)
+double time_remaining = intercept_time - current_time
 
-speed_required = distance_remaining / time_remaining
+double speed_required = distance_remaining / time_remaining
 ```
 
 This also has another benefit: you can easily know whether or not it's possible to reach the target in a given time. If the required speed is greater than 1410 (which is the max speed of a car without boost) or 2300 (if the car does have boost) then it's impossible to reach the target in the given time.
