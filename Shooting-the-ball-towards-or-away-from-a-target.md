@@ -106,7 +106,7 @@ Once you have `final_target`, all you have to do is face it and drive towards it
 If you want to get to the target at a specific time - for example, if you're using the ball prediction - then you need the required speed in order to get to the target at that exact time. This is fairly simple, as we just need to find the distance that we need to travel and divide by the remaining time.
 
 ```c
-double distance_remaining = magnitude(final_target - car_location)
+double distance_remaining = magnitude(final_target - car_location) // an ESTIMATION of how far we need to drive - this might be spot-on or fairly far off
 double time_remaining = intercept_time - current_time
 
 double speed_required = distance_remaining / time_remaining
