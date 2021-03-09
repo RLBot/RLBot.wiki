@@ -3,7 +3,9 @@ _If you are making a bot, some of these values are given in FieldInfo. You can f
 Rocket League is made in Unreal Engine, which means any dimensions will be in unreal units (uu).
 
 # Basic Dimensions
-**WARNING:** Note that the X-axis is left and it is not the normal Cartesian layout.  Also, yaw is zero at the positive x-axis and increases clockwise.  Trig functions work out as usual because the two reversed conventions cancel each other.
+**WARNING:** Note that the X-axis is left and it is not the normal Cartesian layout. Also, yaw is zero at the positive x-axis and increases clockwise. Trig functions work out as usual because the two reversed conventions cancel each other.
+
+Rotations are represented as ZYX-ordered, Tait–Bryan angles. 
 
 **Note:** For scratch divide the values by 32.
 
