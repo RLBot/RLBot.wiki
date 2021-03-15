@@ -1,5 +1,3 @@
-# This specification is in ALPHA! Expect breaking changes, and the only person you could complain to is me tarehart, and I will chuckle softly
-
 Sockets are currently available with Windows and Mac support only. Linux coming soon.
 
 You can use https://github.com/RLBot/RLBot/tree/master/src/main/cpp/RLBotInterface/src as a reference implementation in c++.
@@ -46,3 +44,9 @@ Consult https://google.github.io/flatbuffers/ to learn how to construct the byte
 
 ## Future plans
 - Allow clients to connect on a different port and exchange data in json format instead of flatbuffers.
+
+## Who's Using Sockets
+- The core RLBot framework uses sockets from Python to start matches.
+- The core RLBot framework uses sockets from within RLBotInterface.dll to run bots.
+- Javascript / Typescript: https://github.com/SWZ-github/EasyRLBot
+- https://github.com/RLBot/RLBotControllerOverlay
