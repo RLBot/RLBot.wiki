@@ -24,13 +24,13 @@ Packets will only be received when something has changed. If you haven't receive
 
 ***
 
-# TMCP 0.8
+# TMCP 0.9
 
 This is what a packet following TMCP looks like:
 
 ```python
 {
-  "tmcp_version": [0, 8],
+  "tmcp_version": [0, 9],
   "team": int,
   "index": int,
   "action": {
