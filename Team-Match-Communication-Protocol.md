@@ -59,10 +59,12 @@ The bot is going for the ball.
 {
   "type": "BALL",
   "time": float
+  "direction": [float,float,float] 
 }
 ```
 
 + `time` - Game time that your bot will arrive at the ball. Set to `-1` if this is unknown.
++ 'direction' - Anticipated normalized direction of ball travel AFTER contact is made. [0,0,0] for unknown
 
 ### "BOOST"
 
@@ -92,7 +94,7 @@ The bot is going to demolish another car.
 + `time` - Game time that the bot will demo the other bot. `-1` for unknown.
 + `target` - Index of the bot that will be demoed.
 
-### "READY" -Replacing WAIT
+### "READY" 
 
 The bot is waiting for a chance to go for the ball. Some examples are positioning (retreating/shadowing) and recovering.
 
