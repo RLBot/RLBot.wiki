@@ -58,13 +58,13 @@ The bot is going for the ball.
 ```python
 {
   "type": "BALL",
-  "time": float
-  "direction": [float,float,float] 
+  "time": float,
+  "direction": [float, float, float] 
 }
 ```
 
 + `time` - Game time that your bot will arrive at the ball. Set to `-1` if this is unknown.
-+ `direction` - Anticipated normalized direction of ball travel AFTER contact is made. [0,0,0] for unknown
++ `direction` - Anticipated normalized direction of ball travel AFTER contact is made. `[0, 0, 0]` for unknown.
 
 ### "BOOST"
 
