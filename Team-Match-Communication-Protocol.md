@@ -212,7 +212,7 @@ class MyBot(BaseAgent):
     def send_coms(self):
         # Let's assume that our bot is attacking the ball and aiming for prediction slice 100.
         outgoing_msg = {
-            "tmcp_version": [0, 7],
+            "tmcp_version": [0, 9],
             "team": self.team,
             "index": self.index,
             "action": {
@@ -220,6 +220,7 @@ class MyBot(BaseAgent):
                 # You'll likely have the ball predictions cached locally.
                 # This implementation is for demonstration purposes only.
                 "time": self.get_ball_prediction_struct().slices[100].game_seconds,
+                "direction": [0, 0, 0]
             },
         }
         self.matchcomms.outgoing_broadcast.put_nowait(outgoing_msg)
