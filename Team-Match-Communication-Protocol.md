@@ -2,13 +2,15 @@
 
 Expect frequent changes to the protocol while it is still being developed.
 
+TMCP is expected to soon come out of its beta phase.
+
 ## About
 
-*TMCP* stands for the *Team Match Communication Protocol*. It is attempt at standardizing inter-bot communication.
+*TMCP* stands for the *Team Match Communication Protocol*. It is an attempt at standardizing inter-bot communication.
 
 Currently, the match communication system, or match comms, is only supported by Python bots. See [RLBot/wiki/Matchcomms](https://github.com/RLBot/RLBot/wiki/Matchcomms) for more information on how to use it.
 
-Match comms do not allow for team-only messages. Until this is implemented, TMCP operates on an honour system: a bot should not look at packets from bots on another team.
+Match comms do not allow for team-only messages. Until this is implemented, TMCP operates on an honor system: a bot should not look at packets from bots on another team.
 
 ## Sending packets
 
@@ -20,7 +22,7 @@ If you want to refine a time estimate sent in a previous message, only do so if 
 
 ## Receiving packets
 
-Packets will only be received when something has changed. If you haven't received a packet from another bot, assume that nothing as changed.
+Packets will only be received when something has changed. If you haven't received a packet from another bot, assume that nothing has changed.
 
 ***
 
@@ -44,7 +46,7 @@ This is what a packet following TMCP looks like:
   - Major: 0 for beta, and 1 for not beta.
   - Minor: Revision number
 
-- `team` - The team of the bot that sent the packet. 0 for blue and 1 for orange. This will be removed once match comms allows for team-only communication.
+- `team` - The team of the bot that sent the packet. 0 for blue and 1 for orange. This will be removed once match comms allow for team-only communication.
 
 - `index` - The index of the bot that sent the packet. If you are using the hivemind, make this the index of the bot which is carrying out the action.
 
@@ -105,11 +107,11 @@ The bot is waiting for a chance to go for the ball. Some examples are positionin
 }
 ```
 
-+ `time` - Game time when the bot could arrive at the ball (if it was to go for it). `-1` for unknown.
++ `time` - The game time when the bot could arrive at the ball (if it was to go for it). `-1` for unknown.
 
 ### "DEFEND"
 
-The bot is in a position to defend the goal and is not planning to move up. Only use DEFEND if your bot is in place to defend, not if still en-route. If the bot decides to leave net, signal this using either "BALL" (if going for a touch) or "READY" (if moving upfield).
+The bot is in a position to defend the goal and is not planning to move up. Only use DEFEND if your bot is in place to defend, not if still en-route. If the bot decides to leave the net, signal this using either "BALL" (if going for a touch) or "READY" (if moving upfield).
 
 A bot should use "DEFEND" to let its teammates know it is safe to move up a bit without worrying about an open net.
 
@@ -178,7 +180,7 @@ class MyBot(BaseAgent):
 
 ## Under the hood
 
-The following example shows how you could send and receive matchcomms without a handler. This is shown to give you a better idea of what's going on under the hood. We do still recommend that you use an existing handler instead because it will be up to date and do a lot of error checking for you.
+The following example shows how you could send and receive match comms without a handler. This is shown to give you a better idea of what's going on under the hood. We do still recommend that you use an existing handler instead because it will be up to date and do a lot of error checking for you.
 
 ```python
 from queue import Empty
