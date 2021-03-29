@@ -15,6 +15,12 @@ Currently only broadcasting to all participants is supported.
 
 [Example training exercise which sets parameters on the bot](https://github.com/RLBot/RLBotTraining/blob/master/tests/test_on_briefing_tweak.py)
 
+### TMCP
+
+*TMCP* stands for the *Team Match Communication Protocol*. It is an attempt at standardizing inter-bot communication via the match comms system.
+
+[See this wiki page for implementation details](https://github.com/RLBot/RLBot/wiki/Team-Match-Communication-Protocol).
+
 ### Supported Languages
 - Python has strong support, as described above
 - Java bots will receive args like `--matchcomms-url ws://localhost:53970` when starting up. No library support yet for creating / managing the connection.
