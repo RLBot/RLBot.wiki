@@ -8,7 +8,8 @@ The best bot choreography presentation will win **$1000**! Open to both team and
 
 **March 15th:** Full Submission due.
 
-**Video release:** When it's ready!
+**Video:**
+https://www.youtube.com/watch?v=zUfq-Fe9BZk
 
 ## Getting Started
 
@@ -16,7 +17,10 @@ Tutorial: https://www.youtube.com/watch?v=F3OpOdUavfw
 
 You can chat / get help / form teams in the [special air show discord channel](https://discord.gg/XhqP5PNfeq).
 
+## Previous year's submissions
 The code from last year's entries is open source!
+
+#### 2020
 - [Scripted](https://github.com/tarehart/RLBotChoreography/tree/scripted)
 - [\_Fool\_](https://github.com/DaCoolOne/HiveWriter)
 - [Awakening](https://github.com/Darxeal/Choreography)
@@ -27,7 +31,10 @@ You shouldn't lift entire scenes, but feel free to borrow code and concepts.
 - Ask questions on the [RLBot #air-show chat room](https://discord.gg/XhqP5PNfeq)
 - We've heard interest from a few video editing experts, you might be able to team up! Check in the chat room.
 - The folks at the [Rocket League Mapmaking Discord](https://discord.gg/Bby3tZrMhk) might want to collaborate if you have a cool idea.
-- You can watch the teams from last year talking shop about what worked and what didn't: https://www.youtube.com/watch?v=4oMdXBO9I3A
+- You can watch the teams from previous years talking shop about what worked and what didn't:
+
+2020: https://www.youtube.com/watch?v=4oMdXBO9I3A
+2021: TBA
 
 ## Rules
 You may enter solo or as a team.
