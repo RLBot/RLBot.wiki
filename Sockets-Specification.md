@@ -48,8 +48,13 @@ Consult https://google.github.io/flatbuffers/ to learn how to construct the byte
 ## Future plans
 - Allow clients to connect on a different port and exchange data in json format instead of flatbuffers.
 
+## Client Libraries
+### Python
+- https://github.com/RLBot/RLBot/tree/master/src/main/python/rlbot/socket
+
 ## Who's Using Sockets
 - The core RLBot framework uses sockets from Python to start matches.
 - The core RLBot framework uses sockets from within RLBotInterface.dll to run bots.
 - Javascript / Typescript: https://github.com/SWZ-github/EasyRLBot
 - https://github.com/RLBot/RLBotControllerOverlay
+- This little test script: https://github.com/RLBot/RLBot/blob/master/src/test/python/agents/script/socket_script.py
