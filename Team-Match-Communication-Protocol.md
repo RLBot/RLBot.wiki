@@ -1,8 +1,4 @@
-# TMCP is in BETA
-
-Expect frequent changes to the protocol while it is still being developed.
-
-TMCP is expected to soon come out of its beta phase.
+# TMCP
 
 ## About
 
@@ -26,13 +22,13 @@ Packets will only be received when something has changed. If you haven't receive
 
 ***
 
-# TMCP 0.9
+# TMCP 1.0
 
 This is what a packet following TMCP looks like:
 
 ```python
 {
-  "tmcp_version": [0, 9],
+  "tmcp_version": [1, 0],
   "team": int,
   "index": int,
   "action": {
@@ -43,8 +39,8 @@ This is what a packet following TMCP looks like:
 ```
 
 - `tmcp_version`
-  - Major: 0 for beta, and 1 for not beta.
-  - Minor: Revision number
+  - Major: Breaking revision number
+  - Minor: Non-breaking revision number
 
 - `team` - The team of the bot that sent the packet. 0 for blue and 1 for orange. This will be removed once match comms allow for team-only communication.
 
@@ -214,7 +210,7 @@ class MyBot(BaseAgent):
     def send_coms(self):
         # Let's assume that our bot is attacking the ball and aiming for prediction slice 100.
         outgoing_msg = {
-            "tmcp_version": [0, 9],
+            "tmcp_version": [1, 0],
             "team": self.team,
             "index": self.index,
             "action": {
