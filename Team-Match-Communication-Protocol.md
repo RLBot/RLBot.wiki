@@ -2,7 +2,7 @@
 
 ## About
 
-*TMCP* stands for the *Team Match Communication Protocol*. It is an attempt at standardizing inter-bot communication.
+*TMCP* stands for the *Team Match Communication Protocol*. It is an attempt at standardizing inter-bot communication. It is also known as the Team Group Data Sharing Medium & Electronic Local Link System (or TGDSMELLS).
 
 Currently, the match communication system, or match comms, is only supported by Python bots. See [RLBot/wiki/Matchcomms](https://github.com/RLBot/RLBot/wiki/Matchcomms) for more information on how to use it.
 
@@ -172,6 +172,15 @@ class MyBot(BaseAgent):
         # Or you can create them and send them more directly:
         my_message = TMCPMessage.ball_action(self.team, self.index, estimated_time_of_arrival)
         self.tmcp_handler.send(my_message)
+```
+
+## TGDSMELLS Handler
+
+The [TGDSMELLS Handler](https://pypi.org/project/tgdsmells/) is very similar in usage to Will's TMCP Handler.
+
+Can be installed with
+```
+pip install tgdsmells
 ```
 
 ## Under the hood
