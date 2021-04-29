@@ -48,11 +48,11 @@ Q: Can I use Reinforcement Learning to make a bot?
 
 A: This is the holy grail for many ML enthusiasts in the RLBot community.
 
-With the recent release of the Python library and Bakkesmod plugin [RLGym](https://github.com/lucas-emery/rocket-league-gym), Reinforcement Learning can now be used to train models directly in the game. 
+With the recent release of the Python library and Bakkesmod plugin [RLGym](https://rlgym.github.io/), Reinforcement Learning can now be used to train models directly in the game. 
 Some promising results have already been achieved, like [Rhobot](https://www.youtube.com/watch?v=0PZ89WIr3xw) and [Element](https://imgur.com/a/DQSUAWA). 
 These models take quite a lot of compute power and time to train, but they are achievable with consumer-grade hardware.
 
-Reinforcement can also be used to train specific mechanics, like [Eagle](https://www.twitch.tv/videos/488777173) and [ElementAerial](https://imgur.com/a/kleC2Jc)
+Reinforcement Learning can also be used to train specific mechanics, like [Eagle](https://www.twitch.tv/videos/488777173) and [ElementAerial](https://imgur.com/a/kleC2Jc)
 
 ***
 
