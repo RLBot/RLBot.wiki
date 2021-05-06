@@ -92,11 +92,12 @@ This is where the math gets into approximations. What we need to do is cause the
 ```c
 int side_of_approach_direction = sign(dotProduct(crossProduct(direction_of_approach, [0, 0, 1]), ball_location - car_location))
 Vector car_to_ball_perpendicular = normalize(crossProduct(car_to_ball, [0, 0, side_of_approach_direction]))
-Vector adjustment = angle(flatten(car_to_ball), flatten(direction_of_approach)) * 2560
+Vector adjustment = abs(angle(flatten(car_to_ball), flatten(direction_of_approach))) * 2560
 Vector final_target = offset_ball_location + (car_to_ball_perpendicular * adjustment)
 ```
 
-* You will need to implement your own sign. This returns -1 if the value is negative, 0 is the value is 0, and 1 if the value is positive.
+* You will need to implement your own sign. This returns -1 if the value is negative, 0 if the value is 0, and 1 if the value is positive.
+* Most languages have their own abs (absolute value) function built-in. [See here to learn what absolute value is](https://www.mathsisfun.com/numbers/absolute-value.html).
 * You will also need to implement your own flatten and angle functions. Flatten makes the z value of a vector equal to 0. [See here to learn how to find the angle between two vectors](https://onlinemschool.com/math/library/vector/angl/). *Many example bots, including the ones for Python and Java, already have vector classes that have implemented this for you!*
 
 ### Driving
