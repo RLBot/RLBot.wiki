@@ -66,6 +66,7 @@ You will also have to implement your own dotProduct and crossProduct functions. 
 
 * Similar to integer clamping, clamp2D forces a direction between `start` and `end`, such that `start` < `direction` < `end` in terms of clockwise rotation.
 * Note that this is only in the x-axis and y-axis - clamping the z-axis isn't necessary for this problem.
+* For the math nerds: Why does this work? This function relies on Rocket League's inverted X-axis (positive X is left and negative X is right). [See this page](https://github.com/RLBot/RLBot/wiki/Useful-Game-Values#basic-dimensions) for a top-down view of the Rocket League field and different coordinates pertaining to the field.
 
 Now we can use the `clamp2D` function.
 
