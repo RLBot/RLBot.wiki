@@ -12,4 +12,14 @@ There are several forces that can be acting on a Rocket League car at any moment
 
 **Throttle Acceleration:** Believe it or not, throttle still has an effect on your car even while airborne. Forward throttle while airborne exerts a force of 66.667 uu/s^2 in your car's relative forward direction. Reverse throttle's effect is halved with a force of 33.334 uu/s^2 in the relative backwards direction.
 
+### Implementing A jump Simulation
+The following code snippet provides a naïve implementation of a jump simulation .
+`
+def naive_jump_simulation()->float:
+`
+
+### Useful Considerations For Implementing Jumping Simulations And Mechanics
+* The second jump remains viable for 1.25s after first jump is released or 0.2s after it was first pressed, whichever is soonest
+* The maximum speed of a car in Rocket League is 2300. Any forces applied that would result in a magnitude exceeding 2300 will be applied as per usual but then normalized back down to the limit of 2300.
+
 Note: Rocket League's physics engine runs at 120hz so all calculations provided are based on that number as the base of a time step (1/120). 
