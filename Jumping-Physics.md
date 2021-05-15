@@ -1,6 +1,6 @@
 # **The Physics Of Jumping**
 
-There are several forces that can be acting on a Rocket League car at any moment and understanding their influence is an important step towards giving your bot the accurate and dependable utilities. This section will be focused on the mechanics of jumping and how these forces interact to allow you to accurately simulate a jump and provide useful information such as how high your bot can reach and at what time they'll get there. So let's get started by first declaring these "_forces_" I've been referring to thus far.
+There are several forces that can be acting on a Rocket League car at any moment and understanding their influence is an important step towards giving your bot accurate and dependable utilities. This section will be focused on the mechanics of jumping and how these forces interact to allow you to accurately simulate a jump and provide useful information such as how high your bot can reach and at what time they'll get there. So let's get started by first declaring these "_forces_" I've been referring to thus far.
 
 **Gravity:** Under normal circumstances gravity functions much like you'd expect. It constantly applies a force downwards towards the floor. By default the force is 650 uu/s^2 but that's not a given. Luckily the current gravity value is supplied within the GameTickPacket (GameTickPacket.game_info.world_gravity_z) passed to your bot's get_output() every frame.
 
@@ -12,7 +12,7 @@ There are several forces that can be acting on a Rocket League car at any moment
 
 **Throttle Acceleration:** Believe it or not, throttle still has an effect on your car even while airborne. Forward throttle while airborne exerts a force of 66.667 uu/s^2 in your car's relative forward direction. Reverse throttle's effect is halved with a force of 33.334 uu/s^2 in the relative rear direction.
 
-### Implementing A jump Simulation
+### Implementing A Jump Simulation
 The following code snippet provides an implementation of a jump simulation naively assuming the bot is perfectly flat on the ground with no initial velocity, gravity is at default settings and the bot executes a frame perfect jump sequence.
 
 ```python
