@@ -8,7 +8,7 @@ There are several forces that can be acting on a Rocket League car at any moment
 
 **Jump Impulse:** the instantaneous force applied in the relative up direction (towards your car's ceiling) of 292 when the jump button is first pressed. This force is the same for the first jump as well second jump without a flip.
 
-**Jump Hold Bonus:** This is the upwards velocity bonus granted for holding down the jump button on the first jump. It can grant a total additional 1458 force in the relative upwards direction over 0.2s. Holding jump longer than 0.2s grants no additional bonus. A minimum of 3 ticks of jump bonus is applied to the first jump resulting in an additional 36.45 ((1/120)*3*1458) force over the first 3 frames of a jump.
+**Jump Hold Bonus:** This is the upwards velocity bonus granted for holding down the jump button on the first jump. It can grant a total additional 292 force in the relative upwards direction over 0.2s. Holding jump longer than 0.2s grants no additional bonus. A minimum of 3 ticks of jump bonus is applied to the first jump resulting in an additional 36.5 ((1/120)*3*1460) force over the first 3 frames of a jump.
 
 **Throttle Acceleration:** Believe it or not, throttle still has an effect on your car even while airborne. Forward throttle while airborne exerts a force of 66.667 uu/s^2 in your car's relative forward direction. Reverse throttle's effect is halved with a force of 33.334 uu/s^2 in the relative backwards direction.
 
@@ -22,7 +22,7 @@ def naive_doublejump_simulation(time_allowed: float) -> list:
     time_increment = 1 / 120
     sticky_force = -325
     sticky_timer = time_increment * 3
-    hold_bonus_increment = (1458 * 5) * time_increment
+    hold_bonus_increment = (292 * 5) * time_increment
     max_hold_time = 0.2
     simulated_z_velocity = 0
     simulated_height = 17.01  # default sitting height of octane
@@ -51,6 +51,7 @@ def naive_doublejump_simulation(time_allowed: float) -> list:
 
     return jump_slices
 ```
+Calling naive_doublejump_simulation(2.0) will return a list showing the simulated height of the car at every increment from 0 to 2 seconds into the future. 
 
 ### Useful Considerations For Implementing Jumping Simulations And Mechanics
 * The second jump remains viable for 1.25s after first jump is released or 0.2s after it was first pressed, whichever is soonest
