@@ -10,7 +10,7 @@ There are several forces that can be acting on a Rocket League car at any moment
 
 **Jump Hold Bonus:** This is the upwards velocity bonus granted for holding down the jump button on the first jump. It can grant a total additional 292 force in the relative upwards direction over 0.2s. Holding jump longer than 0.2s grants no additional bonus. A minimum of 3 ticks of jump bonus is applied to the first jump resulting in an additional 36.5 ((1/120) * 3 * 1460) force over the first 3 frames of a jump.
 
-**Throttle Acceleration:** Believe it or not, throttle still has an effect on your car even while airborne. Forward throttle while airborne exerts a force of 66.667 uu/s^2 in your car's relative forward direction. Reverse throttle's effect is halved with a force of 33.334 uu/s^2 in the relative backwards direction.
+**Throttle Acceleration:** Believe it or not, throttle still has an effect on your car even while airborne. Forward throttle while airborne exerts a force of 66.667 uu/s^2 in your car's relative forward direction. Reverse throttle's effect is halved with a force of 33.334 uu/s^2 in the relative rear direction.
 
 ### Implementing A jump Simulation
 The following code snippet provides an implementation of a jump simulation naively assuming the bot is perfectly flat on the ground with no initial velocity, gravity is at default settings and the bot executes a frame perfect jump sequence.
