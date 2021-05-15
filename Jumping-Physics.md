@@ -51,7 +51,7 @@ def naive_doublejump_simulation(time_allowed: float) -> list:
 
     return jump_slices
 ```
-Calling naive_doublejump_simulation(2.0) will return a list showing the simulated height of the car at every increment from 0 to 2 seconds into the future. 
+Calling naive_doublejump_simulation(2.0) will return a list showing the simulated height of the car at every increment from 0 to 2 seconds into the future. A more robust solution should account for more variability in circumstances such as the car's current relative up direction as well as current velocity. 
 
 ### Useful Considerations For Implementing Jumping Simulations And Mechanics
 * The second jump remains viable for 1.25s after first jump is released or 0.2s after it was first pressed, whichever is soonest
