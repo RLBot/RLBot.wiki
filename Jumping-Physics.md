@@ -15,7 +15,7 @@ There are several forces that can be acting on a Rocket League car at any moment
 ### Implementing A jump Simulation
 The following code snippet provides an implementation of a jump simulation naively assuming the bot is perfectly flat on the ground with no initial velocity and gravity is at default settings and executes a frame perfect jump sequence.
 
-`
+```python
 def naive_double-jump_simulation(time_allowed:float)->list:
     gravity = -650
     jump_impulse = 292
@@ -50,7 +50,7 @@ def naive_double-jump_simulation(time_allowed:float)->list:
         jump_slices.append(simulated_height)
 
     return jump_slices
-`
+```
 
 ### Useful Considerations For Implementing Jumping Simulations And Mechanics
 * The second jump remains viable for 1.25s after first jump is released or 0.2s after it was first pressed, whichever is soonest
