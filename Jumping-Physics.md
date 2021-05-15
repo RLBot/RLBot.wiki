@@ -4,7 +4,7 @@ There are several forces that can be acting on a Rocket League car at any moment
 
 **Gravity:** Under normal circumstances gravity functions much like you'd expect. It constantly applies a force downwards towards the floor. By default the force is 650 uu/s^2 but that's not a given. Luckily the current gravity value is supplied within the GameTickPacket (GameTickPacket.game_info.world_gravity_z) passed to your bot's get_output() every frame.
 
-**Sticky Force:** This force is responsible for the magnet like effect pulling your wheels to walls and other surfaces. This force unlike gravity is applied in the relative down direction pushing the car's wheels towards a surface in the immediate vicinity with the force of 325 uu/s^2. This effect only persists for a short time after jumping thankfully and is no longer a consideration after 3 frames in the air after a jump. This results in a force of 8.125 ((1/120)*3*325) being negated from jumps. 
+**Sticky Force:** This force is responsible for the magnet like effect pulling your wheels to walls and other surfaces. This force unlike gravity is applied in the relative down direction pushing the car's wheels towards a surface in the immediate vicinity with the force of 325 uu/s^2. This effect only persists for a short time after jumping thankfully and is no longer a consideration after 3 frames in the air after a jump. This results in a force of 8.125 ((1/120) * 3 * 325) being negated from jumps. 
 
 **Jump Impulse:** the instantaneous force applied in the relative up direction (towards your car's ceiling) of 292 when the jump button is first pressed. This force is the same for the first jump as well second jump without a flip.
 
