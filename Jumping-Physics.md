@@ -13,23 +13,23 @@ There are several forces that can be acting on a Rocket League car at any moment
 **Throttle Acceleration:** Believe it or not, throttle still has an effect on your car even while airborne. Forward throttle while airborne exerts a force of 66.667 uu/s^2 in your car's relative forward direction. Reverse throttle's effect is halved with a force of 33.334 uu/s^2 in the relative backwards direction.
 
 ### Implementing A jump Simulation
-The following code snippet provides an implementation of a jump simulation naively assuming the bot is perfectly flat on the ground with no initial velocity and gravity is at default settings and executes a frame perfect jump sequence.
+The following code snippet provides an implementation of a jump simulation naively assuming the bot is perfectly flat on the ground with no initial velocity, gravity is at default settings and the bot executes a frame perfect jump sequence.
 
 ```python
-def naive_double-jump_simulation(time_allowed:float)->list:
+def naive_doublejump_simulation(time_allowed: float) -> list:
     gravity = -650
     jump_impulse = 292
-    time_increment = 1/120
+    time_increment = 1 / 120
     sticky_force = -325
-    sticky_timer = time_increment *3
-    hold_bonus_increment = (1458*5)*time_increment
+    sticky_timer = time_increment * 3
+    hold_bonus_increment = (1458 * 5) * time_increment
     max_hold_time = 0.2
     simulated_z_velocity = 0
-    simulated_height = 17.01 #default sitting height of octane
+    simulated_height = 17.01  # default sitting height of octane
     simulation_time = 0
     double_jumped = False
     jump_slices = []
-    
+
     while simulation_time < time_allowed:
         if simulation_time == 0:
             simulated_z_velocity += jump_impulse
@@ -42,10 +42,10 @@ def naive_double-jump_simulation(time_allowed:float)->list:
             simulated_z_velocity += hold_bonus_increment
 
         if simulation_time < sticky_timer:
-            simulated_z_velocity += sticky_force*time_increment
+            simulated_z_velocity += sticky_force * time_increment
 
-        simulated_z_velocity += gravity*time_increment
-        simulated_height+= simulated_z_velocity * time_increment
+        simulated_z_velocity += gravity * time_increment
+        simulated_height += simulated_z_velocity * time_increment
         simulation_time += time_increment
         jump_slices.append(simulated_height)
 
