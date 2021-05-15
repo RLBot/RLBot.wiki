@@ -47,6 +47,7 @@ Join our [Discord server](https://discord.gg/rlbot) to get bot help, discuss str
 - [Aerial ball intercept/hit by @Chip](https://samuelpmish.github.io/notes/RocketLeague/aerial_hit/)
 - [How Car and Ball Interact by @Chip](https://samuelpmish.github.io/notes/RocketLeague/car_ball_interaction/)
 - [How to Analyze Drivable Paths by @Chip](https://samuelpmish.github.io/notes/RocketLeague/path_analysis/)
+- [The Physics Of Jumping by Impossibum](https://github.com/RLBot/RLBot/wiki/Jumping-Physics)
 
 # Unofficial but Helpful Code Repositories
 - [Utilities by @Chip](https://github.com/samuelpmish/RLUtilities) 
