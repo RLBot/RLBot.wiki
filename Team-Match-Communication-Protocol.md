@@ -2,7 +2,7 @@
 
 ## About
 
-*TMCP* stands for the *Team Match Communication Protocol*. It is an attempt at standardizing inter-bot communication. It is also known as the Team Group Data Sharing Medium & Electronic Local Link System (or TGDSMELLS).
+*TMCP* stands for the *Team Match Communication Protocol*. It is an attempt at standardizing inter-bot communication.
 
 Currently, the match communication system, or match comms, is only supported by Python bots. See [RLBot/wiki/Matchcomms](https://github.com/RLBot/RLBot/wiki/Matchcomms) for more information on how to use it.
 
