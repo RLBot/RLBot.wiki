@@ -36,6 +36,7 @@ This configuration controls which bots are in the game, what arena to play on, w
 - Match Configuration:  Configurations for a specific match
 - Mutator Configuration:  Mutators for a specific match
 - Participant Configuration:  What participants are playing
+- Scripts: What scripts should be ran
 
 ### RLBot Configuration
 - extensions_path:  A path to the extension file used later on for extra game controlling needs
@@ -102,4 +103,15 @@ participant_type_1 = rlbot
 
 participant_bot_skill_0 = 1.0
 participant_bot_skill_1 = 1.0
+```
+
+### Scripts
+This field is optional, by default no scripts will be ran.
+
+- script_config_NUMBER: The path to the script configuration
+
+Example contents:
+```
+script_config_0 = src/test/python/agents/script/sample_script.cfg
+script_config_1 = src/test/python/agents/script/sample_script.cfg
 ```
