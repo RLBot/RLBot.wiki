@@ -67,7 +67,7 @@ def naive_double_jump_simulation(time_allowed: float) -> list:
 Calling naive_doublejump_simulation(2.0) will return a list showing the simulated height of the car at every increment from 0 to 2 seconds into the future. A more robust solution should account for more variability in circumstances such as the car's current relative up direction as well as current velocity. 
 
 ### Useful Considerations For Implementing Jumping Simulations And Mechanics
-* The second jump remains viable for `1.25s` starting from after the first jump is released or `0.2s` after it was first pressed, whichever happened first.
+* The second jump remains viable for between 1.25 and 1.45 seconds with the potential 0.2s time extension provided by holding the first jump for the maximum bonus duration.
 * The maximum speed of a car in Rocket League is `2300`. Any forces applied that would result in a magnitude exceeding `2300` will be applied as per usual but then normalized back down to the limit of `2300`.
 
 Note: Rocket League's physics engine runs at 120hz so all calculations provided are based on that number as the base of a time step (`1/120`). 
