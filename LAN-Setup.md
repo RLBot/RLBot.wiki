@@ -2,21 +2,24 @@
 ### Requirements
 - [Hamachi](https://www.vpn.net/)
 - [BakkesMod](http://www.bakkesmod.com/)
-- [BakkesMod Rocket Plugin](https://bakkesplugins.com/plugins/view/26)
+- [Rocket Plugin](https://bakkesplugins.com/plugins/view/26) installed in Bakkesmod
 - [RLBotGUI](http://rlbot.org/) (only needed for the host)
 
-Quick Note: If the host can forward port 7777 / configure their firewall, then neither the host nor the clients need to use Hamachi. Then the host only has to provide their ip to the clients who enter it into rocket plugin to connect. This allows more connections than the free version of Hamachi.
+Quick Note: If the host can forward port 7777 / configure their firewall, then neither the host nor the clients need to use Hamachi. Then the host only has to provide their IP address to the clients who enter it into Rocket Plugin to connect. This allows more connections than the free version of Hamachi.
 
 ### Instructions for Host
 
 Only the host can load bots into the game!
 
-1. Create a room in Hamachi and note the network id (tutorials can be found online).
-1. Start Rocket League with RLBotGUI (launch a match, then quit the match to the lobby).
+1. Create a network in Hamachi and note the network ID (tutorials can be found online).
+1. Make sure that BakkesMod is running.
+1. Start Rocket League with RLBotGUI (start a match, then quit the match to the menu).
 1. Use the Rocket Plugin to host a LAN match
-   - Press the "home" key to open the Rocket Plugin menu.
+   - Press the "Home" key to open the Rocket Plugin menu.
    - Setting a large team size helps, otherwise bots may de-spawn after demos.
+   - Click Host after setting the game options (and password if desired).
 1. Tell your friends to join the match via Hamachi + Rocket Plugin (see below for details).
+   - If they get a message saying that they could not connect to the host, make sure that you're using the same password for the match as your password for private matches or delete your private match password. See [this post](https://www.reddit.com/r/bakkesmod/comments/iuyqyc/rocket_plugin_not_working_with_multiplayer/g67kiti/) for details.
 1. In RLBotGUI, set Extra -> Existing Match Behaviour -> Continue And Spawn.
 1. Drag desired bots onto teams in RLBotGUI.
    - Don't worry about adding human players, the bots will just be added to the existing teams. Adding human players here may actually cause problems.
@@ -27,11 +30,12 @@ Only the host can load bots into the game!
 
 Use the standard procedure for joining a LAN match via Rocket Plugin. You can find more detailed tutorials elsewhere, here's a short summary:
 
-1. Open Hamachi and join the host's network via the network id they tell you.
-1. Right click on the host and click "Copy IPv4 Address".
+1. Open Hamachi and join the host's network via the network ID they tell you.
+1. Right-click on the host and click "Copy IPv4 Address".
 1. Open Rocket League
-1. Open the Rocket Plugin menu with the "home" key.
-1. Paste the address into the "join" menu and click join.
+1. Open the Rocket Plugin menu with the "Home" key.
+1. Under the Multiplayer tab in the "Join a local game" section, paste the host's address into the IP Address field and click Join.
+   - The port can be left at its default of 7777. 
 
 ## Option 2 - online splitscreen (Steam or Epic)
 ### Requirements
