@@ -15,6 +15,7 @@ RLBotGUI (not the RLBot Framework!) gained full support for Debian-based Linux d
 
 2020-9-23 - Running Rocket League Mac and Linux is not possible if you have Rocket League on the Epic Games Launcher. Therefore in order to use Rocket League (and RLBot), you must have bought Rocket League before this date on Steam.
 
+- Mac Big Sur is currently incompatible as of 2021-07-07.
 - Tested in Ubuntu 20.04 and Mac High Sierra with basic python bots.
 - Many bots and languages don't work yet.
 - Our Mac and Linux binaries may not be updated as frequently as the Windows ones.
