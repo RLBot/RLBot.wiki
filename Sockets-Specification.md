@@ -35,7 +35,7 @@ Prerequisites (handled automatically by RLBotGUI / the RLBot framework):
 - RLBot.exe must be running. After it successfully connects to Rocket League, it will start listening on TCP port 23234.
 
 1. As a client, connect to TCP port 23234. **Note: please expect to receive the port as a parameter in the future rather than hard coding**
-2. Send a 'ready' message, as defined [here](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L806-L816). Be sure to use the data format explained above (two bytes for data type, two bytes for size...)
+2. Send a 'ready' message, as defined [here](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L818-L825). Be sure to use the data format explained above (two bytes for data type, two bytes for size...)
 
 Some attributes in the ready message are not used yet. Once you're connected, you will start receiving data on the socket, with one of the data types specified above.
 
