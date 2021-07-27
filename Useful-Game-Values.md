@@ -186,17 +186,18 @@ def curvature(v):
     return 0.0
 ```
   * Accelerating while turning (starting from a standstill with throttle and steer set to 1)
-    * While turning with steer set to 1 (or -1), the maximum forwards velocity the car can reach is around 1230. It reaches this after 5 seconds.
-    * The speed of the car after x time can be estimated with a polynomial equation. If x is greater than 5, assume the forward velocity will be 1230 uu/s - Using this equation with an x value beyond 5 or less than 0 may result in inaccuracies!
-      `-0.000101145 * x^10 + 0.00477886 * x^9 - 0.0990822 * x^8 + 1.19299 * x^7 - 9.33216 * x^6 + 50.4783 * x^5 - 196.789 * x^4 + 566.433 * x^3 - 1192.6 * x^2 + 1692.41 * x`
+    * While turning with steer set to 1 (or -1), the maximum forwards velocity the car can reach is around 1234. It reaches this after 5 seconds.
+    * The speed of the car after x time can be estimated with the following equation: `1234 * (1 - e ^ [-{time / 0.74704}])`
 
-      ![Graph of the polynomial equation](https://i.imgur.com/BgZJeZ3.png)
+      ![Graph of the acceleration while turning](https://i.imgur.com/zgTA2Kh.png)
 
       Example Python implementation:
 ```python
-def get_speed_from_time_turning(time):
-    # cap time between 0 and 5
-    time = 0 if time < 0 else (5 if time > 5 else time)
+import math
 
-    return -0.000101145 * x ** 10 + 0.00477886 * x ** 9 - 0.0990822 * x ** 8 + 1.19299 * x ** 7 - 9.33216 * x ** 6 + 50.4783 * x ** 5 - 196.789 * x ** 4 + 566.433 * x ** 3 - 1192.6 * x ** 2 + 1692.41 * x
+VMAX = 1234
+TAU = 0.74704
+
+def get_speed_from_time_turning(time):
+    return VMAX * (1 - math.exp(-(time / TAU)))
 ```
