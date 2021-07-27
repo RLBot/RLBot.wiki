@@ -161,7 +161,9 @@ More information on car bodies [in this spreadsheet](https://onedrive.live.com/v
   * Pitch: 12.46 radians/s^2
   * Roll: 38.34 radians/s^2
 * Maximum car angular velocity: 5.5 radians/s
-* Turn radius: https://samuelpmish.github.io/notes/RocketLeague/ground_control/#turning. Python implementation:
+* Turning
+  * Turning in Rocket League is very complex and not a lot is known. Hopefully, the numbers below can help you out a bit!
+  * Turn radius: https://samuelpmish.github.io/notes/RocketLeague/ground_control/#turning. Python implementation:
 ```python
 def turn_radius(v):
     if v == 0:
@@ -182,4 +184,19 @@ def curvature(v):
         return 0.001800 - 4e-7 * v
 
     return 0.0
+```
+  * Accelerating while turning (starting from a standstill with throttle and steer set to 1)
+    * While turning with steer set to 1 (or -1), the maximum forwards velocity the car can reach is around 1230. It reaches this after 5 seconds.
+    * The speed of the car after x time can be estimated with a polynomial equation. If x is greater than 5, assume the forward velocity will be 1230 uu/s - Using this equation with an x value beyond 5 or less than 0 may result in inaccuracies!
+      `-0.000101145 * x^10 + 0.00477886 * x^9 - 0.0990822 * x^8 + 1.19299 * x^7 - 9.33216 * x^6 + 50.4783 * x^5 - 196.789 * x^4 + 566.433 * x^3 - 1192.6 * x^2 + 1692.41 * x`
+
+      ![Graph of the polynomial equation](https://i.imgur.com/BgZJeZ3.png)
+
+      Example Python implementation:
+```python
+def get_speed_from_time_turning(time):
+    # cap time between 0 and 5
+    time = 0 if time < 0 else (5 if time > 5 else time)
+
+    return -0.000101145 * x ** 10 + 0.00477886 * x ** 9 - 0.0990822 * x ** 8 + 1.19299 * x ** 7 - 9.33216 * x ** 6 + 50.4783 * x ** 5 - 196.789 * x ** 4 + 566.433 * x ** 3 - 1192.6 * x ** 2 + 1692.41 * x
 ```
