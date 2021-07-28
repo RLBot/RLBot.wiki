@@ -200,4 +200,9 @@ TAU = 0.74704
 
 def get_speed_from_time_turning(time):
     return VMAX * (1 - math.exp(-(time / TAU)))
+
+def get_turn_time_from_speed(speed):
+    speed_adj = -(speed / VMAX - 1)
+    return -math.log(speed_adj, math.e) * TAU
+
 ```
