@@ -189,7 +189,7 @@ def curvature(v):
     * While turning with steer set to 1 (or -1), the maximum forwards velocity the car can reach is around 1234. It reaches this after 5 seconds.
     * The speed of the car after x time can be estimated with the following equation: `1234 * (1 - e ^ [-{time / 0.74704}])`
 
-      ![Graph of the acceleration while turning](https://i.imgur.com/zgTA2Kh.png)
+      ![Graph of the velocity while turning starting from 0](https://i.imgur.com/zgTA2Kh.png)
 
       Example Python implementation:
 ```python
@@ -205,4 +205,74 @@ def get_turn_time_from_speed(speed):
     speed_adj = -(speed / VMAX - 1)
     return -math.log(speed_adj, math.e) * TAU
 
+```
+
+  * Decelerating while turning (starting from the top speed with throttle and steer set to 1)
+    * While turning with steer set to 1 (or -1), the minimum forward velocity the car can reach is around 1234. It reaches this after 7.5 seconds.
+    * The speed and time can both be estimated with linear piecewise functions. The blue lines is the real velocity, and the orange line is the velocity that is predicted by the piecewise.
+
+      ![Graph of the velocity while turning starting from 2300](https://i.imgur.com/N5kyz3Y.png)
+
+      Example Python implementation:
+
+```python
+def get_speed_from_time_turning(time):
+    if time >= 7.5:
+        return 1234
+
+    if time >= 4.5:
+        return 1272.889 - 5.185 * time
+
+    if time >= 4:
+        return 1380 - 27.5 * time
+
+    if time >= 3.2:
+        return 1530 - 65 * time
+
+    if time >= 2.6:
+        return 1743.333 - 131.667 * time
+
+    if time >= 1.3:
+        return 2247 - 325.384615 * time
+
+    if time >= 0.3:
+        return 2344 - 400 * time
+
+    if time >= 0.1:
+        return 2323 - 330 * time
+
+    if time > 0:
+        return 2300 - 100 * time
+
+    return 2300
+
+def get_time_turning_from_speed(speed):
+    if speed <= 1234:
+        return 7.5
+
+    if speed <= 1248:
+        return 245.4857 - 0.192857 * speed
+
+    if speed <= 1270:
+        return 50.18 - 0.03636 * speed
+
+    if speed <= 1322:
+        return 23.53846 - 0.01538 * speed
+
+    if speed <= 1401:
+        return 13.24 - 0.007595 * speed
+
+    if speed <= 1824:
+        return 6.9 - 0.00307 * speed
+    
+    if speed <= 2224:
+        return 5.86 - 0.0025 * speed
+
+    if speed <= 2290:
+        return 7.039 - 0.00303 * speed
+
+    if speed <= 2300:
+        return 23 - 0.01 * speed
+
+    return 0
 ```
