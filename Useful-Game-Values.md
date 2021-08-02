@@ -185,6 +185,7 @@ def curvature(v):
 
     return 0.0
 ```
+  * No matter if you're accelerating, decelerating, or your velocity is constant, the car's turn radius and velocity balance out so the car turns 90 degrees in about 0.775 seconds, 180 degrees in 1.55 seconds, and 360 degrees in 3.1 seconds.
   * Accelerating while turning (starting from a standstill with throttle and steer set to 1)
     * While turning with steer set to 1 (or -1), the maximum forwards velocity the car can reach is around 1234. It reaches this after 5 seconds.
     * The speed of the car after x time can be estimated with the following equation: `1234 * (1 - e ^ [-{time / 0.74704}])`
