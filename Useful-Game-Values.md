@@ -145,11 +145,7 @@ More information on car bodies [in this spreadsheet](https://onedrive.live.com/v
   * due to boost: 991.666 uu/s^2
   * due to braking (any amount): -3500.0 uu/s^2
   * due to slowing during zero-throttle coasting: -525.0 uu/s^2
-* Jumping
-  * Jumping results in acceleration towards the roof of your car, whatever its orientation. This only applies to the first jump, not the double jump (see below)
-  * On the first physics tick, an instantaneous velocity increase of ~291.667 uu/s
-  * As long as the button is held (up to 0.2s), continuous acceleration of ~1458.333374 uu/s^2 (not including gravity)
-  * 1.25s after releasing the button, you can no longer do a second jump/dodge.
+* Jumping - https://github.com/RLBot/RLBot/wiki/Jumping-Physics
 * Double jump
   * An instantaneous velocity increase of ~291.667 uu/s in the direction of your roof.
 * Minimum and maximum rotation (in radians):
