@@ -40,6 +40,7 @@ This configuration controls which bots are in the game, what arena to play on, w
 
 ### RLBot Configuration
 - extensions_path:  A path to the extension file used later on for extra game controlling needs
+- launcher_preference: 'steam' or 'epic'. For people who have the game on both, determines which launcher is preferred for opening Rocket League.
 
 ### Team Configuration
 NOTE:  None of these take an effect currently
