@@ -22,7 +22,7 @@ Only the host can load bots into the game!
    - If they get a message saying that they could not connect to the host, make sure that you're using the same password for the match as your password for private matches or delete your private match password. See [this post](https://www.reddit.com/r/bakkesmod/comments/iuyqyc/rocket_plugin_not_working_with_multiplayer/g67kiti/) for details.
 1. In RLBotGUI, set Extra -> Existing Match Behaviour -> Continue And Spawn.
 1. Drag desired bots onto teams in RLBotGUI.
-   - Don't worry about adding human players, the bots will just be added to the existing teams. Adding human players here may actually cause problems.
+   - Don't worry about adding Human players in RLBotGUI. Human players can simply join ingame.
 1. Click Start Match in RLBotGUI. Expect the bots to join the teams.
 
 
