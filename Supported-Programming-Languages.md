@@ -1,6 +1,6 @@
 ## Main Languages
 
-These are supported by core developers of the RLBot framework, or have reached a very high level of documentation and support from the community. They are featured on rlbot.org.
+The following list of languages are supported by core developers of the RLBot framework, or have reached a very high level of documentation and support from the community. They are featured on rlbot.org.
 
 ### Python
 https://github.com/RLBot/RLBotPythonExample
@@ -29,8 +29,10 @@ https://github.com/RLBot/RLBotScratchInterface
 
 ## Community Supported Languages
 
-If you want to use a language not listed, Nim uses a socket intermediate bot as a bridge between the game and the Nim executable. This can be used by any other language (that can use sockets).
+What follows is a list of languages, that the community have also made support for, however, their frameworks may be less documented and maintained. If you want to use a language not listed, Nim uses a socket intermediate bot as a bridge between the game and the Nim executable. This can be used by any other language (that can use sockets).
 
+### Clojure
+https://github.com/Lambeaux/Clojure-Bot
 
 ### Nim
 https://github.com/RecruitMain707/NimExampleBot
