@@ -16,10 +16,10 @@ https://github.com/kipje13/CPPExampleBot
 
 ### Rust
 https://crates.io/crates/rlbot
-
 https://github.com/NicEastvillage/RLBotRustTemplateBot
 
 ### Javascript
+https://github.com/swz-gh/EasyRLBot
 https://github.com/RLBot/EasyRLBotExample
 
 ### Scratch
@@ -34,6 +34,7 @@ If you want to use a language not listed, Nim uses a socket intermediate bot as 
 https://github.com/RecruitMain707/NimExampleBot
 
 ### Go
+https://github.com/Trey2k/RLBotGo
 https://github.com/Trey2k/RLBotGoExample
 
 ### Lua
