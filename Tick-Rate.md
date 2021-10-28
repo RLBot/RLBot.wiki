@@ -1,7 +1,7 @@
 Bots have a function like `get_output(packet)` or something similar, depending on language. This gets called some number of times per second, I will refer to this as the tick rate.
 
 There are several factors which influence tick rate:
-1. The frame rate of Rocket League. If Rocket League is running at 60 FPS, the tick rate will get capped at 60, regardless of any other settings.
+1. The frame rate of Rocket League. If Rocket League is running at 60 FPS, the tick rate will get capped at 60, regardless of any other settings. Note that enabled VSync also limits FPS.
 2. The desired tick rate that you've configured for your bot. Most languages allow you to add an additional cap.
 3. The tick rate can never be higher than 120, since this is the rate at which Rocket League simulates its physics.
 
