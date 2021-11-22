@@ -136,15 +136,15 @@ More information on car bodies [in this spreadsheet](https://onedrive.live.com/v
 ## Car
 * Max car speed (boosting): 2300 uu/s
 * Supersonic speed threshold: 2200 uu/s
-* Max driving speed (Forward and backward) with no boost: 1410 uu/s
+* Max driving speed (forward and backward) with no boost: 1410 uu/s
 * Car mass: 180.0 (unit is arbitrary)
 * Boost consumption rate: 33.3/s
-* Acceleration due to throttle while in the air: ~66.667 uu/s^2
+* Boost acceleration: 991.666 uu/s^2
 * Acceleration in the ground:
   * due to throttle: depends on velocity - https://samuelpmish.github.io/notes/RocketLeague/ground_control/#throttle
-  * due to boost: 991.666 uu/s^2
   * due to braking (any amount): -3500.0 uu/s^2
   * due to slowing during zero-throttle coasting: -525.0 uu/s^2
+* Acceleration in the air due to throttle: ~66.667 uu/s^2   (yes, throttling accelerates the car in the air)
 * Jumping - https://github.com/RLBot/RLBot/wiki/Jumping-Physics
 * Double jump
   * An instantaneous velocity increase of ~291.667 uu/s in the direction of your roof.
