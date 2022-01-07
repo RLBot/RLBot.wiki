@@ -15,7 +15,7 @@ Types expected to flow from RLBot to the client are in bold. Some are bi-directi
 
 1. **[Game tick packet](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L205-L212)** (arrives at a high rate according to https://github.com/RLBot/RLBot/wiki/Tick-Rate except "desired tick rate" is not relevant here)
 2. **[Field info](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L260-L263)** (sent once when a match starts, or when you first connect)
-3. **[Match settings](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L788-L800)** (sent once when a match starts, or when you first connect)
+3. **[Match settings](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L807-L825)** (sent once when a match starts, or when you first connect)
 4. [Player input](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L33-L36)
 5. Actor mapping data (deprecated, related to https://github.com/RLBot/RLBot/wiki/Remote-RLBot)
 6. Computer id (deprecated, related to https://github.com/RLBot/RLBot/wiki/Remote-RLBot)
@@ -23,11 +23,11 @@ Types expected to flow from RLBot to the client are in bold. Some are bi-directi
 8. [Render group](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L371-L375)
 9. **[Quick chat](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L466-L478)**
 10. **[Ball prediction](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L514-L519)** (sent every time the ball diverges from the previous prediction, or when the previous prediction no longer gives a full 6 seconds into the future).
-11. [Ready Message](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L806-L816) (clients must send this after connecting to the socket)
+11. [Ready Message](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L831-L841) (clients must send this after connecting to the socket)
 12. [Message Packet](https://github.com/RLBot/RLBot/blob/d0c8031f0b2e4bbb5156b26cd74113f526c68bc9/src/main/flatbuffers/rlbot.fbs#L879-L886): List of messages, having one of the following types:
-    - [PlayerStatEvent](https://github.com/RLBot/RLBot/blob/d0c8031f0b2e4bbb5156b26cd74113f526c68bc9/src/main/flatbuffers/rlbot.fbs#L826-L844) - Event when a player performs an action or earns an accolade recognized in statistics, e.g. BicycleHit, HatTrick, MostBoostPickups.
+    - [PlayerStatEvent](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L843-L861) - Event when a player performs an action or earns an accolade recognized in statistics, e.g. BicycleHit, HatTrick, MostBoostPickups.
     - [PlayerSpectate](https://github.com/RLBot/RLBot/blob/d0c8031f0b2e4bbb5156b26cd74113f526c68bc9/src/main/flatbuffers/rlbot.fbs#L846-L851) - Spectator camera is now focusing on a new player.
-    - [PlayerInputChange](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L853-L863) - Human or bot has touched their controller, e.g. turned on boost, changed steering, etc.
+    - [PlayerInputChange](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L870-L880) - Human or bot has touched their controller, e.g. turned on boost, changed steering, etc.
 
 ## Connecting
 Prerequisites (handled automatically by RLBotGUI / the RLBot framework):
