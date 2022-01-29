@@ -24,7 +24,7 @@ Types expected to flow from RLBot to the client are in bold. Some are bi-directi
 9. **[Quick chat](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L466-L478)**
 10. **[Ball prediction](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L514-L519)** (sent every time the ball diverges from the previous prediction, or when the previous prediction no longer gives a full 6 seconds into the future).
 11. [Ready Message](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L831-L841) (clients must send this after connecting to the socket)
-12. [Message Packet](https://github.com/RLBot/RLBot/blob/d0c8031f0b2e4bbb5156b26cd74113f526c68bc9/src/main/flatbuffers/rlbot.fbs#L879-L886): List of messages, having one of the following types:
+12. **[Message Packet](https://github.com/RLBot/RLBot/blob/d0c8031f0b2e4bbb5156b26cd74113f526c68bc9/src/main/flatbuffers/rlbot.fbs#L879-L886)**: List of messages, having one of the following types:
     - [PlayerStatEvent](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L843-L861) - Event when a player performs an action or earns an accolade recognized in statistics, e.g. BicycleHit, HatTrick, MostBoostPickups.
     - [PlayerSpectate](https://github.com/RLBot/RLBot/blob/d0c8031f0b2e4bbb5156b26cd74113f526c68bc9/src/main/flatbuffers/rlbot.fbs#L846-L851) - Spectator camera is now focusing on a new player.
     - [PlayerInputChange](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L870-L880) - Human or bot has touched their controller, e.g. turned on boost, changed steering, etc.
