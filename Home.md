@@ -19,6 +19,7 @@ Join our [Discord server](https://discord.gg/rlbot) to get bot help, discuss str
 - [Machine Learning FAQ](https://github.com/RLBot/RLBot/wiki/Machine-Learning-FAQ)
 - [Frequently Asked Questions](https://github.com/RLBot/RLBot/wiki/Frequently-Asked-Questions)
 - [Troubleshooting](https://github.com/RLBot/RLBot/wiki/Troubleshooting)
+- [Team Match Communication Protocol (TMCP)](https://github.com/RLBot/RLBot/wiki/Team-Match-Communication-Protocol)
 
 **Language-specific wikis:**
 * [Supported Programming Languages](https://github.com/RLBot/RLBot/wiki/Supported-Programming-Languages)
