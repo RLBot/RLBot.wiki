@@ -63,7 +63,7 @@ NOTE:  None of these take an effect currently
 ### Mutator Configuration
 All of these default to the "normal" value (the first in the list) if you don't specify them.
 
-- Match Length: Changes the length of the match. '5 minutes', '10 minutes', '20 minutes', 'Unlimited'
+- Match Length: Changes the length of the match. '5 Minutes', '10 Minutes', '20 Minutes', 'Unlimited'
 - Max Score: Changes the number of goals needed to win. 'Unlimited', '1 Goal', '3 Goals', '5 Goals'
 - Game Speed: 'Default', 'Slo-Mo', 'Time Warp'
 - Overtime: 'Unlimited', '+5 Max, First Score', '+5 Max, Random Team'
