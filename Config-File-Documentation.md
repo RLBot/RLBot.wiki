@@ -54,6 +54,8 @@ NOTE:  None of these take an effect currently
 - num_participants: The total number of cars that will be spawned into the match.
 - game_mode: 'Soccer', 'Hoops', 'Dropshot', 'Hockey', 'Rumble'
 - game_map, e.g. "Mannfield". [All possible values](https://github.com/RLBot/RLBot/blob/master/src/main/python/rlbot/parsing/match_settings_config_parser.py#L40-L78)
+- skip_replays: If True, replays are automatically skipped after a goal. However, also prevents match replays from being saved.
+- start_without_countdown: If True, skips kickoff countdown
 - existing_match_behavior: 'Restart If Different', 'Restart', 'Continue And Spawn'
 - enable_lockstep: If True, the framework will wait for outputs from all bots before advancing to the next frame.
 - enable_rendering: If True, bots' debug rendering is turned on at the start of a match (toggle it with page up/down).
