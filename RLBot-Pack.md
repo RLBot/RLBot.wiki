@@ -12,3 +12,29 @@ To qualify:
 - **If you join the bot pack, people will be free to play against you for rank in the [braacket league](https://braacket.com/league/rlbot) whenever they want!**
 
 After you create the pull request, somebody will come along, review your bot and eventually merge it to the pack.
+
+## Pull Request Tips
+
+### Updating an existing bot
+It's very common for people's forked repository to get out of sync with the central RLBot/RLBotPack, and then when you make a pull request there's a bit of a mess. Here's a strategy for avoiding that:
+
+1. Make sure you have latest information from the central repo
+```
+git remote add rlbot-origin https://github.com/RLBot/RLBotPack.git
+git fetch rlbot-origin
+```
+2. Pick a branch name for your change, e.g. my-new-change
+```
+git checkout -b my-new-change rlbot-origin/master
+```
+
+3. Make your changes, e.g. you may be copying / overwriting files in your bot folder.
+4. Make a commit and push it to your forked repo.
+
+```
+git add .
+git commit -m "My new change."
+git push origin my-new-change
+```
+
+5. Visit your forked repo on github.com and create a pull request from the new branch.
