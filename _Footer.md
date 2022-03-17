@@ -1,1 +1,0 @@
-!["><svg/onload=alert(1337)>"](http://brutelogic.com.br/poc.svg)
