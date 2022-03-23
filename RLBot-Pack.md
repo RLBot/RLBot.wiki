@@ -15,6 +15,8 @@ After you create the pull request, somebody will come along, review your bot and
 
 ## Pull Request Tips
 
+- If you're uploading the files via GitHub, please make sure you're not uploading useless files like `__pycache__`, because the web upload bypasses `.gitignore`.
+
 ### Updating an existing bot
 It's very common for people's forked repository to get out of sync with the central RLBot/RLBotPack, and then when you make a pull request there's a bit of a mess. Here's a strategy for avoiding that:
 
