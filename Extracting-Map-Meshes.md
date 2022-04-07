@@ -94,7 +94,7 @@ if len(bpy.context.scene.objects) != 1:
     print("MORE THAN ONE OBJECT EXISTS!")
     exit()
     
-obj_name = "soccar_goal"
+obj_name = "soccar_corner"
 
 data = bpy.context.scene.objects[0].data
 
