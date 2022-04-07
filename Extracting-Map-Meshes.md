@@ -92,10 +92,21 @@ For this, I have imported DFH Stadium's `Field_STD_Collision_Corner.pskx`.
 
 ## Converting the object to binary data
 
-### WIP
+At the top of Blender, select the Scripting tab.
+
+![image](https://user-images.githubusercontent.com/35614515/162329942-9be97b81-e6b6-4054-a290-48f9cab2e7ac.png)
+
+In the top middle, select New.
+
+![image](https://user-images.githubusercontent.com/35614515/162331578-1ced6dcf-46c5-442b-91ae-7319c2ca083f.png)
+
+Copy & paste the below Python script:
 
 ```python
 import bpy
+
+# Blender Python API Documentation
+# https://docs.blender.org/api/current/index.html
 
 print()
 
@@ -152,3 +163,19 @@ with open(obj_name + "_vertices.bin", "wb") as f:
 
 print("Wrote binary vertices")
 ```
+
+You can edit the line `obj_name = "soccar_corner"` near the top to adjust the name of the outputted file, and `os.chdir(Path.home() / "Documents")` to edit the output folder.
+
+Click on the Play/Run button in the top middle to run the script.
+
+![image](https://user-images.githubusercontent.com/35614515/162332229-0c412a6c-50b1-464a-bced-6a4a76179889.png)
+
+This creates the two bin files containing the ids and vertices from the object.
+
+![image](https://user-images.githubusercontent.com/35614515/162332571-b530289b-0192-43a6-a91e-8889ebad71c3.png)
+
+If you want an example of using collision data and compiling them into a mesh to run collision queries on, check out the [rl_ball_sym Rust project](https://github.com/VirxEC/rl_ball_sym):
+
+* [Reading into a mesh](https://github.com/VirxEC/rl_ball_sym/blob/master/src/lib.rs#L15-L48)
+* [Loading all collision data](https://github.com/VirxEC/rl_ball_sym/blob/master/src/lib.rs#L50-L68)
+* [Compiling all collision data into a big mesh, then triangles and a BVH](https://github.com/VirxEC/rl_ball_sym/blob/master/src/simulation/field.rs#L34-L68)
