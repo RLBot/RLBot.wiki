@@ -5,7 +5,16 @@
 * [U-Model](https://www.gildor.org/en/projects/umodel#files)
 * [Blender 2.9+](https://www.blender.org/)
 * [Blender .psk addon](https://github.com/Befzz/blender3d_import_psk_psa)
-* Basic programming knowledge
+
+## Additional notes before getting started
+
+This tutorial was tested on Blender 3.1.
+
+Python knowledge is preferred for this tutorial, but you can get by without it.
+
+Python does not need to be installed for this to work.
+
+The resulting `.bin` files can be imported into any language that can read binary numbers from a file. The id files are a chain of 32-bit integers in little-endian format, and the vertices are stored at 3 32-bit floats in a row (x, y, z), also stored in little-endian format. Each ID in ids corresponds to the index of the vertex if you parsed the vertices in the order that they appear in the file. (By default.)
 
 ## Overview
 
