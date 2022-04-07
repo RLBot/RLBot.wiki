@@ -56,3 +56,60 @@ All files are extracted to the `UmodelExport` folder in whatever folder you save
 ## Converting the object to binary data
 
 ```python
+import bpy
+
+print()
+
+if len(bpy.context.scene.objects) != 1:
+    print("MORE THAN ONE OBJECT EXISTS!")
+    exit()
+    
+obj_name = "soccar_goal"
+
+data = bpy.context.scene.objects[0].data
+
+ids = []
+verts = []
+
+for tri in data.polygons:
+    for id in tri.vertices:
+        ids.append(id)
+
+for vert in data.vertices:
+    for coord in vert.co:
+        verts.append(coord)
+
+print(f"Number of ids: {len(ids)}")
+print(f"Number of triangles: {len(ids) / 3}")
+print(f"Number of coordinates: {len(verts)}")
+print(f"Number of vertices: {len(verts) / 3}")
+
+import os
+from pathlib import Path
+
+os.chdir(Path.home() / "Documents")
+
+#import json
+
+#with open(obj_name + "_ids.json", "w") as f:
+#    json.dump(ids, f)
+
+#print("Wrote json ids")
+
+#with open(obj_name + "_vertices.json", "w") as f:
+#    json.dump(verts, f)
+#    
+#print("Wrote json vertices")
+
+import struct
+
+with open(obj_name + "_ids.bin", "wb") as f:
+    f.write(struct.pack("<" + "i" * len(ids), *ids))
+
+print("Wrote binary ids")
+
+with open(obj_name + "_vertices.bin", "wb") as f:
+    f.write(struct.pack("<" + "f" * len(verts), *verts))
+
+print("Wrote binary vertices")
+```
