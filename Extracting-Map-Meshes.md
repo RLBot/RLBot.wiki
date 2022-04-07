@@ -51,9 +51,39 @@ Right-click on the map you want to export, click `Export`, and all of the map da
 
 All files are extracted to the `UmodelExport` folder in whatever folder you saved U-Model to. For me, this is `C:\Program Files (x86)\umodel_win32\UmodelExport`.
 
-## WIP
+## Identifying collision files
+
+Inside the folder of the map you extracted, there should be 5 more folders - the one that you want is called `StaticMesh3`. In this folder, simply look for any `.pskx` files that have the word `collision` in them. For DFH Stadium, there are 4 files:
+* `Goal_STD_Collision.pskx`
+* `Field_STD_Collision_Corner.pskx`
+* `Field_STD_Collision_SideTop.pskx`
+* `Field_STD_Collision_SideBot.pskx`
+
+These files contain all of the available field collision information.
+
+## Importing to Blender
+
+Open Blender, and select "General." This will load a default 3D scene, with a cube, light source, and camera.
+
+![image](https://user-images.githubusercontent.com/35614515/162287261-7567c757-f9a3-4198-b2a2-4042efac3c04.png)
+
+Next, in the top right, delete all three of these things. (Right-click -> Delete)
+
+![image](https://user-images.githubusercontent.com/35614515/162287403-80882602-bb14-437d-95bb-c53973e88f9e.png)
+
+Now, we import ONE of our objects. This is important - we can only convert one at a time unless changes are made to the script in the next section. When you want to convert another object, delete the only one in the scene first. The process is the same as deleting the cube, as we did previously.
+
+To import an object, go to the top right -> Files -> Import -> Skeleton Mesh (.psk). Use this to import one of the `.pskx` collision files that we got earlier.
+
+![image](https://user-images.githubusercontent.com/35614515/162287842-90452ef8-1045-4dfd-b9cc-5a74845a2f50.png)
+
+For this, I have imported DFH Stadium's `Field_STD_Collision_Corner.pskx`.
+
+![image](https://user-images.githubusercontent.com/35614515/162288280-3f42ba69-af52-421b-aab3-0c17902d7e3a.png)
 
 ## Converting the object to binary data
+
+### WIP
 
 ```python
 import bpy
