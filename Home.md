@@ -49,6 +49,7 @@ Join our [Discord server](https://discord.gg/rlbot) to get bot help, discuss str
 - [How Car and Ball Interact by @Chip](https://samuelpmish.github.io/notes/RocketLeague/car_ball_interaction/)
 - [How to Analyze Drivable Paths by @Chip](https://samuelpmish.github.io/notes/RocketLeague/path_analysis/)
 - [The Physics Of Jumping by Impossibum](https://github.com/RLBot/RLBot/wiki/Jumping-Physics)
+- [Extracting Map Meshes by Virx](https://github.com/RLBot/RLBot/wiki/Extracting-Map-Meshes)
 
 # Unofficial but Helpful Code Repositories
 - [Utilities by @Chip](https://github.com/samuelpmish/RLUtilities) 
