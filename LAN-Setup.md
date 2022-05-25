@@ -25,6 +25,7 @@ Only the host can load bots into the game!
    - Don't worry about adding Human players in RLBotGUI. Human players can simply join ingame.
 1. Click Start Match in RLBotGUI. Expect the bots to join the teams.
 
+The setup is basically the same as playing custom maps. If the instructions above are not clear enough, see [this video tutorial by Lethamyr](https://youtu.be/vfIIa2cUZSE).
 
 ### Instructions for Clients
 
