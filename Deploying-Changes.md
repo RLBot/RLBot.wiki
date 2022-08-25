@@ -6,8 +6,6 @@ The RLBot framework has a presence in several package repositories, e.g. [PyPI](
 
 This is the most important one, because it affects all bot makers regardless of their language of choice. This includes changes to the DLLs, the GUI, and all Python framework code. When you push a change to PyPI, everybody will get it ***automatically*** the next time they run one of their .bat files, so it's important that your changes not break any bot code or config files that were previously working.
 
-Publishing PyPI is done with the `publishToPyPI` gradle task.
-
 ### First time setup
 
 Create a .pypirc file in your home directory, e.g. `C:\Users\Tyler\.pypirc`. You'll need the password. See the sample file below. You can also read [the documentation](https://docs.python.org/3.6/distutils/packageindex.html#pypirc).
@@ -27,6 +25,23 @@ repository=https://test.pypi.org/legacy/
 username=RLBotOfficial
 password=****
 ```
+
+### Preparing the closed source branch
+
+RLBot currently has:
+- A private, closed source git branch with a complete version of the code.
+- A public, open source git branch that has certain files and folders redacted.
+
+Currently when deploying, we always use the private branch because it tends to be more up-to-date. Also, deploying from the public branch hasn't been tested in years.
+
+So, check out the private closed source branch!
+
+#### Cherry picking changes from the public branch
+
+These days, most changes come from pull requests on the public branch. The easiest way to handle this is:
+1. Approve and merge the pull request into the public branch.
+2. git pull the public branch to get the change locally.
+3. git cherry-pick the change onto the private branch.
 
 ### Updating the version and release notes
 
