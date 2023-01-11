@@ -28,6 +28,8 @@ A: Training controls directly from replays has not been very successful.
 
 The reason for this may be that not all conditions the bot will encounter are present in replays, leading to a model being unable to handle certain conditions that were not present in the replays it was trained with.
 
+The most successful attempt is documented [here](https://github.com/Rolv-Arild/replay-pretraining).
+
 ***
 
 Q: Can I make a clone of Rocket League for training and then transfer it to the real game?
