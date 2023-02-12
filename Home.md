@@ -36,6 +36,7 @@ Welcome to the RLBot wiki!
 - [Troubleshooting](https://github.com/RLBot/RLBot/wiki/Troubleshooting)
 
 ## Physics
+- [RocketSim by Zealan](https://github.com/ZealanL/RocketSim)
 - [Ball Physics by @Chip](https://samuelpmish.github.io/notes/RocketLeague/ball_bouncing/)
 - [Ball Collision by @Chip](https://samuelpmish.github.io/notes/RocketLeague/field_geometry/)
 - [Ground Car Control by @Chip](https://samuelpmish.github.io/notes/RocketLeague/ground_control/)
