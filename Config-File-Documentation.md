@@ -18,7 +18,13 @@ This section is poorly named at this point, but oh well. It includes:
 This is mainly for bot makers to add arbitrary config values useful to them. Generally the framework doesn't care what you put here, except in the case of Scratch bots.
 
 ### Details
-This section is for metadata about your bot which can be displayed to people in RLBotGUI, tournament overlays, etc.
+This section is for metadata about your bot which can be displayed to people in RLBotGUI, tournament overlays, etc. Common details included:
+- developer: The name of the developer(s) of the bot.
+- description: Textual description of the bot, its playstyle, how to use it, etc.
+- fun_fact: A short fun fact about the bot. Sometimes displayed on stream during tournaments.
+- github: A github link
+- language: Which language/technology the bots was made with
+- tags: A comma separated list of tags. Primarily used by the RLBotGUI to put the bot in the correct tabs. Common tags include: 1v1, teamplay, goalie, hoops, dropshot, snow-day, rumble, spike-rush, heatseeker, memebot
 
 ## Early Start System
 If a bot adds `supports_early_start = True` then it will be started up before the Rocket League match loads, which gives it lots of extra time. To live happily in this situation the bot MUST be able to deal with weird game tick packets, e.g.:
