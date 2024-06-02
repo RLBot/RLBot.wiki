@@ -60,7 +60,7 @@ You can skip this step if you're confident.
 
 Open a terminal in the root directory and run `publish-to-pypi-prod.bat`.
 
-***REMARK (2024-06-02)***: You may need to run `pip install build` and `pip install twine` to run the above script. This is due to Python 3.7 deprecation and [setup.py deprecation](https://blog.ganssle.io/articles/2021/10/setup-py-deprecated.html) as a CLI tool.
+***REMARK (2024-06-02)***: You may need to run `pip install build` and `pip install twine` to run the above script. This is due to Python 3.7 deprecation and [setup.py deprecation](https://blog.ganssle.io/articles/2021/10/setup-py-deprecated.html) as a CLI tool. Not all scripts have been updated to account for this.
 
 ## Publishing Java to bintray
 
