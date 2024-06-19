@@ -139,7 +139,9 @@ More information on car bodies [in this spreadsheet](https://onedrive.live.com/v
 * Max driving speed (forward and backward) with no boost: 1410 uu/s
 * Car mass: 180.0 (unit is arbitrary)
 * Boost consumption rate: 33.3/s
-* Boost acceleration: 991.666 uu/s^2
+* Boost acceleration: 
+  * on the ground: 991.666 uu/s^2
+  * in the air: 1058.333 uu/s^2
 * Acceleration in the ground:
   * due to throttle: depends on velocity - https://samuelpmish.github.io/notes/RocketLeague/ground_control/#throttle
   * due to braking (any amount): -3500.0 uu/s^2
